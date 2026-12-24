@@ -5,6 +5,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## Unreleased
 ### Phone research
 
+Added [6 public photo pilots](docs/public_pilots.md), reviewed labels, leaf polygons, validation summaries and checkpoint inference.
+
 Added frozen MobileNetV3 training, rice pair audit and segmentation pilot, local annotation review, grouped choy sum regression and offline checkpoint inference. See [reproduction notes](docs/phone.md).
 
 

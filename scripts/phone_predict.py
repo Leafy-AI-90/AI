@@ -49,7 +49,7 @@ def predict(task, photo, folder, output):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("task", choices=["rice", "plantvillage"])
+    parser.add_argument("task", choices=["rice", "plantvillage", "archive"])
     parser.add_argument("photo", type=Path)
     parser.add_argument("folder", type=Path)
     parser.add_argument("output", type=Path)

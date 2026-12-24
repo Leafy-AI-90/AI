@@ -1,5 +1,7 @@
 # Phone experiments
 
+See [follow up training results](public_pilots.md) for PlantDoc, greens, lettuce, visible yellowing, leaf outlines and expanded rice segmentation.
+
 Base commit `be2e3057f50486ae5d82d2922e191dff4a080d60`. Existing presets stay intact. Main contained dataset preparation and backbone loading. Phase 5 and 7 branches contained EfficientNet pretraining for different experiments. This branch uses existing ArchiveDataset, image_transform, load_backbone and grouped_folds. No sensor fusion or label remapping.
 
 ## Reproduce from repository root
