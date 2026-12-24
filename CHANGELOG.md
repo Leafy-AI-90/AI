@@ -5,6 +5,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## Unreleased
 ### Phone research
 
+Added [external rice validation](docs/datasets.md#external-rice-images) with source checksums, mask conversion checks and split filtering.
+
 Added [rice segmentation training and comparison](docs/rice_transfer.md) with MobileNetV3 features, reviewed training polygons and offline inference.
 
 Added [6 public photo pilots](docs/public_pilots.md), reviewed labels, leaf polygons, validation summaries and checkpoint inference.

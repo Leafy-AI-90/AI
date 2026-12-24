@@ -123,3 +123,23 @@ Only metadata and setup code are published; dataset images stay local.
 ## Rice segmentation
 
 [Photo samples](https://doi.org/10.17632/fwcj7stb8r.1) by P K Sethy and [RiceSeg masks](https://doi.org/10.17632/92jc6w6mcy.1) by K M S Zinsou and V R Houndji use CC BY 4.0. [Transfer pilot](rice_transfer.md) uses resized images, binary masks and visual overlays. [Review records](../data/rice_refinement.csv) contain approximate polygons traced on resized training photos. Retain attribution and identify modifications.
+
+## External rice images
+
+Keep photos, annotations and checkpoints local. Treat collection labels as source claims. None of these files establish tissue chemistry or physical spot diameter.
+
+* X. Yang, C. Jin et al., [RBNet preview](https://huggingface.co/datasets/little-king/RiceBlast-Lesion-Segmentation/tree/e3bf9653ce635f9f32fda84c66410feb552cc3ff), CC BY 4.0. Use lesion pairs under `datasets/`. Separate COCO annotations describe whole leaves.
+* Wei et al., [PlantSeg](https://doi.org/10.5281/zenodo.17719108), CC BY NC 4.0. Local subset uses rice blast records from [XuVV/plantsegv3](https://huggingface.co/datasets/XuVV/plantsegv3). Mirror contents can differ from published versions. Restrict to noncommercial research and check original image rights.
+* M. M. Hasan Munna et al., [RiceLeafDiseaseBD v3](https://doi.org/10.17632/86s4jzj2m4.3), CC BY 4.0. Blast folder uses YOLO class 0 despite upstream README listing 1. Preserve raw labels and isolate as single category pending verification. Boxes cannot supply pixel boundaries. Keep any traced crops with parent photos.
+* M. Hasan et al., [Rice Leaf Bacterial and Fungal Disease Dataset v2](https://doi.org/10.17632/hx6f852hw4.2) via [AgML](https://huggingface.co/datasets/Project-AgML/rice_leaf_bacterial_fungal/tree/93ebe1ce70883e140a4387622231a59b85598add), and D. Chaudhari, [Rice Leaf Disease Dataset v2](https://doi.org/10.17632/z4hx2v3ywc.2), CC BY 4.0. Image labels only. Local copies remove camera metadata, omit exact repeats in Hasan and resize Chaudhari previews.
+* Liang et al. (2019), [Figure 1](https://doi.org/10.1038/s41598-019-38966-0), CC BY 4.0. Reference panels only. Crops may share parent images.
+
+### Validation procedure
+
+Use extracted Rice_masks.zip or supply equivalent local `masks.csv`. Required columns are `id,source,split,image,raw_mask,binary_mask,image_sha256,mask_sha256`. File paths are relative to dataset root. Hash original photo and raw mask bytes with SHA256. Encode nonzero mask pixels as 255, all others as 0. Raw foreground codes include 1, 82 and 255. Preserve original partitions. RB uses train, valid and test. PS uses train, validation and test.
+
+```bash
+python scripts/rice_external.py data/raw/external runs/rice_pyramid runs/rice_external/validation.csv
+```
+
+Only source validation rows enter inference. Script uses one view, checkpoint threshold, square 256 pixel inputs and 128 pixel evaluation masks. Pooled IoU uses summed pixel counts. Output must be new. Never tune on these diagnostics. Source splits lack verified plant identifiers and may contain related scenes. Check near repeats across sources before fitting. Reserve independent plants for formal evaluation.
