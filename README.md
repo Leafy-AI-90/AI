@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/Leafy-AI-90/AI/actions/workflows/ci.yml/badge.svg)](https://github.com/Leafy-AI-90/AI/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[Phone experiments, review workflow and validation results](docs/phone.md)
+
 
 Open-source model foundations for paired RGB images, 18-band AS7265x reflectance,
 and 660/710/940 nm transmission measurements of Choy Sum.
@@ -26,7 +28,7 @@ Real paired measurements and independently established labels are still required
 | F1 | Grouped out-of-fold logistic stacking | Trainable fusion component |
 | F2 / proposed | PCA image embeddings + spectral/positional features + XGBoost | Trainable fusion pipeline |
 | F3 | Gated cross-attention head | Untrained comparison implementation |
-| B4 | PlantVillage-trained CNN | Deferred: requires a documented PlantVillage training run and label mapping |
+| B4 | MobileNetV3 Large | PlantVillage classifier trained on archive labels. See [run report](docs/phone.md) |
 
 The document does not identify a specific B4 checkpoint. ImageNet weights are
 not a substitute for PlantVillage-trained weights. No unverified third-party

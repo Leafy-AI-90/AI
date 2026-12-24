@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leafy • image review</title><style>
+body{background:#edf3ef;color:#143a32;font:16px system-ui;margin:auto;max-width:980px;padding:20px}header,section{display:flex;gap:12px;flex-wrap:wrap;align-items:center}header{justify-content:space-between}img{width:100%;object-fit:contain;max-height:48vh;background:#15332b;border-radius:12px}figure{flex:1;min-width:230px;margin:0}button,select,input{border:1px solid #9ebbb1;background:white;border-radius:8px;padding:10px;font:inherit;color:inherit}button{cursor:pointer}button:hover,button.primary{background:#006954;color:white}label{display:grid;gap:4px}small{color:#42665a}#state{font-weight:bold}input{max-width:94%}p{overflow-wrap:anywhere}</style>
+<header><h2>Leafy &nbsp; / &nbsp; Observation review</h2><section><button id="back">Previous</button><b id="num"></b><button id="next">Next</button></section></header>
+<p id="source"></p><section><figure><img id="original" alt="Original"><figcaption>Original</figcaption></figure><figure><img id="overlay" alt="Overlay"><figcaption>Pink spots · teal leaf</figcaption></figure></section>
+<p id="state"></p><section id="tags"></section><p><input id="note" placeholder="Review notes" size="64"></p>
+<section id="actions"></section><hr><p>Save each decision before moving. Export history before closing. Import saved history to resume.</p>
+<section><button id="save">Export history</button><input type="file" id="restore" accept=".json" aria-label="Import history"></section>
+<p><small>Photos by P K Sethy. Rice masks by K M S Zinsou and V R Houndji. CC BY 4.0. Colour overlays and resized views. Decisions describe visible traits only.</small></p>
+<script>
+const rows=/*ROWS*/, el=id=>document.getElementById(id), fields=['yellowing','visible_spots','blur','glare'];
+let idx=0, historyLog=[];
+for(const f of fields){let label=document.createElement('label');label.textContent=f.replace('_',' ');let prop=document.createElement('small');prop.id='p'+f;label.append(prop);let select=document.createElement('select');select.id=f;for(const v of ['uncertain','present','absent'])select.add(new Option(v,v));label.append(select);el('tags').append(label)}
+function show(){
+let r=rows[idx],meta=r.info,last=historyLog.filter(x=>x.image_id===meta.image_id).at(-1);
+el('original').src='data:image/jpeg;base64,'+r.photo;el('overlay').src='data:image/jpeg;base64,'+r.marked;
+el('num').textContent=(idx+1)+' / '+rows.length;el('source').textContent=[meta.image_id,meta.source_label,meta.source].join('   ·   ');
+el('state').textContent=(last?.reviewer_status||'Pending')+'   ·   '+historyLog.length+' saved decisions';
+for(const f of fields){const proposal=meta['proposed_'+f]||'uncertain';el('p'+f).textContent='Proposed '+proposal;el(f).value=last?.['approved_'+f]||proposal}
+el('note').value=last?.note||''}
+el('next').onclick=()=>{idx=Math.min(rows.length-1,idx+1);show()};el('back').onclick=()=>{idx=Math.max(0,idx-1);show()};
+for(const choice of ['Accept','Edit','Reject','Uncertain']){const b=document.createElement('button');b.textContent=choice;if(choice==='Accept')b.className='primary';b.onclick=()=>{
+const rec={...rows[idx].info,reviewer_status:choice,note:el('note').value,time:new Date().toISOString()};
+for(const f of fields)rec['approved_'+f]=choice==='Reject'?'':choice==='Uncertain'?'uncertain':el(f).value;
+historyLog.push(rec);el('next').click()};el('actions').append(b)}
+el('save').onclick=()=>{let link=document.createElement('a');link.href=URL.createObjectURL(new Blob([JSON.stringify(historyLog,null,2)],{type:'application/json'}));link.download='review_history.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),5000)};
+el('restore').onchange=async e=>{let arr=JSON.parse(await e.target.files[0].text());if(!Array.isArray(arr)||!arr.every(r=>rows.some(x=>x.info.image_id===r.image_id)))return alert('Check queue identity');historyLog.push(...arr);show()};show();
+</script></html>

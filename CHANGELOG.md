@@ -3,6 +3,10 @@
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## Unreleased
+### Phone research
+
+Added frozen MobileNetV3 training, rice pair audit and segmentation pilot, local annotation review, grouped choy sum regression and offline checkpoint inference. See [reproduction notes](docs/phone.md).
+
 
 ### Added (Phase 3: feature engineering)
 - `features.py`: W970 = A970 - A940; thermal ΔT, CWSI, temperature spread; FAO-56 VPD; `positional_contrasts` for 3 or 4 positions; `baseline_change` (vs day -1) and causal `recent_slope` (last 3 measurement days)
