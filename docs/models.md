@@ -32,3 +32,7 @@ The downloaded weights remain local; only their source manifest is versioned.
 The spectral and fusion models require study-specific training; there are no
 downloadable pretrained weights for this proposed paired dataset. No training
 performance or scientific validity is implied by installation.
+
+## Rice transfer pilot
+
+[Segmentation models](rice_transfer.md) use frozen MobileNetV3 Large ImageNet V2 features from TorchVision. Source weight SHA256 is 5c1a416349c4cf298f2a6a5e2600ed0ee55e604713578f5e74e6bc8bcaef7997. TorchVision code uses BSD 3 Clause. Check separate upstream weight and dataset terms before deployment.

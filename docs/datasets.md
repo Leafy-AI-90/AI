@@ -119,3 +119,7 @@ near-duplicate auditing is still required before combined-data experiments.
 
 The repository's MIT license covers our code, not these third-party datasets.
 Only metadata and setup code are published; dataset images stay local.
+
+## Rice segmentation
+
+[Photo samples](https://doi.org/10.17632/fwcj7stb8r.1) by P K Sethy and [RiceSeg masks](https://doi.org/10.17632/92jc6w6mcy.1) by K M S Zinsou and V R Houndji use CC BY 4.0. [Transfer pilot](rice_transfer.md) uses resized images, binary masks and visual overlays. [Review records](../data/rice_refinement.csv) contain approximate polygons traced on resized training photos. Retain attribution and identify modifications.

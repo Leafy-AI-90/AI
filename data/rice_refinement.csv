@@ -1,0 +1,39 @@
+pair,sha256,action,reason,polygons_xy_360
+Blast/BLAST2_013.jpg,2f2fa375103b593fe88f64c44a74a532b0be27d27538c1f125d6cd31fb76a43e,skip,uncertain boundary or visibility,
+Blast/BLAST2_014.jpg,5190f78ba3a6304e9498a43ef53b5fd952ff536bd7fbc98bb3feb8370df63f61,source,visible spots in source overlay,
+Blast/BLAST2_015.jpg,401dbd3485c5e54f537237723dc5816c5a7941f020205b79fd7b43858faee030,skip,uncertain boundary or visibility,
+Blast/BLAST2_022.jpg,6b6b864a9280a44650ab01b7e46f9447ee53205900df51fc8005dde6f12a0fd5,trace,approximate visible boundaries,103 182 123 202 143 221 157 226 167 210 175 205 173 238 188 236 207 240 215 249 195 264 174 272 166 286 151 275 134 269 123 280 110 266 94 241 108 245 121 252 123 236 118 207|230 224 244 216 268 214 286 206 296 216 310 210 322 214 310 223 303 246 308 259 281 260 250 267 248 252 240 248 248 235 230 230|339 249 345 252 347 264 341 262
+Blast/BLAST2_025.jpg,670c08c2d101cc3edb00beea5067df9f0d66594a1072168e0b544387bb11baa4,trace,approximate visible boundaries,1 87 28 95 54 108 80 121 91 130 65 126 47 120 59 130 91 146 74 144 44 135 26 122 0 104|10 139 71 163 107 180 168 200 188 206 230 211 258 219 288 243 305 255 320 262 339 274 344 296 309 276 282 268 307 293 317 318 279 283 242 258 195 240 167 220 99 188 64 171 10 145
+Blast/BLAST2_032.jpg,6e08575b249b5d554d76e00c2162c93edaed55945042725355887f3941e7f8f3,skip,uncertain boundary or visibility,
+Blast/BLAST2_038.jpg,cfdc9e7ce97d87cd3ae0de0a7778b2b9215c2d064db7634f44e9593368e73857,skip,uncertain boundary or visibility,
+Blast/BLAST2_042.jpg,08d8ee591009b053e35c91f836804d87bd86b8c6560bd74f42efe1ce4482ba9a,source,visible spots in source overlay,
+Blast/BLAST2_048.JPG,aa230093adb1b6646b43d7a1d3cee0b5813a6dbbbc95316704b9b7b81ebd6e03,skip,similar scene to validation Blast 049,
+Blast/BLAST2_050.JPG,6ff59dc5775fc23648f1fbb42692f92420abd346d4e939ce93e410c6952e4584,skip,similar scene to validation Blast 049,
+Blast/BLAST2_052.jpg,494048bde0a67cb222e9427cd12faa5eaeb7b2d077f74f791ce9de4900d3d6b4,source,visible spots in source overlay,
+Blast/BLAST2_064.JPG,bdd247fe482e113899286c616ad966b2ebdf890f86f5cdab5448cd0a47ec653b,source,visible spots in source overlay,
+Blast/BLAST2_065.JPG,7b9bd5c8d17ee4a064e0737033a447f4d68fff950d2a9e9bf4f85868c5ff828e,skip,similar to accepted Blast 064,
+Blast/BLAST2_066.JPG,ec5aba25be5a8665ca66bdeb93e9d33a03d1503d8a0c894a877253adf5c8fd47,source,visible spots in source overlay,
+Blast/BLAST2_067.JPG,f5872fe13891a3926da4cbef0477e4416cb486ff9c543d8f1ae744d626c0156d,trace,approximate visible boundaries,134 120 142 123 150 126 157 136 166 139 162 146 149 138|251 211 260 197 268 200 271 212 279 224 261 221 252 217|107 209 123 216 134 212 140 240 134 244 127 234 113 224|156 177 161 176 169 189 166 193 159 187
+Blast/BLAST2_069.JPG,c52d74432ff42018266e566fe7745824e6870511452a767c1c001ad1ca321366,trace,approximate visible boundaries,211 166 243 138 271 107 293 88 308 71 333 39 347 35 339 71 319 106 298 140 278 168 262 193 237 201 245 187 263 170 276 142 251 153 224 167|47 325 73 316 94 287 104 279 122 276 108 298 100 313 78 325 42 344
+Blast/BLAST2_070.JPG,d966a64c180d9714ad091b267c2bff498ee78cb73bef86615e5705f7723658db,trace,approximate visible boundaries,145 116 161 86 181 62 208 39 223 17 236 15 231 37 204 69 179 95 160 114|251 94 265 69 296 39 318 29 300 58 292 75 264 101|0 252 29 226 54 206 79 176 93 160 90 187 69 219 52 245 15 275 0 289|35 340 41 327 72 299 89 278 86 295 64 321
+Blast/BLAST2_071.JPG,986c26a9f46a0d65da2562c4695799b1ccbea4df1f58c158d051e6bfbb16b44f,trace,approximate visible boundaries,73 215 105 183 127 146 151 109 146 133 131 167 107 201 87 229|44 359 54 321 64 288 92 251 110 234 101 255 78 294 62 321 50 359|83 359 97 331 114 293 126 251 132 283 124 297 142 285 121 316 95 359|202 119 213 96 227 74 225 94 211 121|249 130 267 83 288 45 311 22 330 23 335 58 308 66 293 81 281 92 265 128
+Blast/BLAST2_077.jpg,2e032a728353d695911404627709f854b823cd8d35e6b9df0814dcb314ced00b,source,visible spots in source overlay,
+Brownspot/BROWNSPOT2_001.jpg,f605d03b6d07655e0dc3a51bd314cea98c19f0416d1f7171469b83dc3a61c67c,skip,uncertain boundary or visibility,
+Brownspot/BROWNSPOT2_003.jpg,5969ecb1bb770eab2fd2b5a1e170ce74254950e868eac6f34153fc79aa42876d,skip,uncertain boundary or visibility,
+Brownspot/BROWNSPOT2_005.jpg,78366716e1ba8f11d4acd461174b232ac085f340ec897c2bd578ef999602d9de,skip,uncertain boundary or visibility,
+Brownspot/BROWNSPOT2_008.jpg,e1b182fd8be2d5b55b58ae57e7bda0722e381d25f6820fc8d17b1adfc7b9b2fa,skip,uncertain boundary or visibility,
+Brownspot/BROWNSPOT2_013.jpg,72c1e8fed6b3923ffce07542a7a51b8641aaedcf917d672bfa43756574ca9d30,skip,uncertain boundary or visibility,
+Brownspot/BROWNSPOT2_014.jpg,94a98e465fc10b396d94ecb6c6bc788dcfecb9303dcb7af141c1bd43f34a7f0b,skip,uncertain boundary or visibility,
+Brownspot/BROWNSPOT2_015.jpg,42a49b0686b8f9e64a9307e5b891bbf646b8e71bad9922983d6dd7515c067ace,skip,uncertain boundary or visibility,
+Brownspot/BROWNSPOT2_022.jpg,2372c30b750dee5a28363f4e9e41b7e3b51031d33c09a916a94a0f63ed07caaf,skip,uncertain boundary or visibility,
+Brownspot/BROWNSPOT2_067.jpg,f5b8c263289a5eb649b2373be20b5f08ef0813459298eb8630875054654e70fc,skip,uncertain boundary or visibility,
+Brownspot/BROWNSPOT2_076.jpg,ec9f460b25282e583ddc6dec957708622e4699b45ea105483bc710a322fb0e66,skip,uncertain boundary or visibility,
+Brownspot/BROWNSPOT2_178.jpg,3936dd91e8662ff8faae7e3b3e5861ce75031775ac3191749143cc4f4d1d8320,skip,uncertain boundary or visibility,
+Blast/BLAST2_005.jpg,abb4dd4243d6d94121a02c567b849ccfc7ac9c0e1446b331d38a34938f75a9b4,exclude,conservative removal for similar scene to validation,
+Blast/BLAST2_009.jpg,671e316a97829d0ee6856ba697e122e098252059e479fac406bb6d36e952d98b,exclude,conservative removal for similar scene to validation,
+Blast/BLAST2_021.jpg,d84a57f9926601e3f7abacbf4e52fec7d1ed3e82636753410c5846e274aafc31,exclude,conservative removal for similar scene to validation,
+Blast/BLAST2_062.jpg,c2623ec675f8958f115c01c57acf8e6bd9cdfc31ae0756207478f432a1c85382,exclude,conservative removal for similar scene to validation,
+Blast/BLAST2_138.JPG,f379a3841346178c63e8f7399145772161be01d1be80f083aa1f145a3a41a178,exclude,conservative removal for similar scene to validation,
+Blast/BLAST8_058.JPG,a4f58e10f83809fb23bac4517d4ea33266d9254ab60475b3424b6e5a150ccb9d,exclude,conservative removal for similar scene to validation,
+Blast/BLAST8_060.JPG,02e3319ba9dc98561ce1c62efdd38141e87390511ff1e559f34bd32658cc1825,exclude,conservative removal for similar scene to validation,
+Blast/BLAST9_057.JPG,f4b7537e49de6858710fafde942a6cb2fae4119d6b2a6b41b399578614b78bb0,exclude,conservative removal for similar scene to validation,

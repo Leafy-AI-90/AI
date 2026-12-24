@@ -25,6 +25,8 @@ Each run starts independently with frozen ImageNet V2 MobileNetV3 Large convolut
 
 ### Rice spots
 
+See [follow up model comparison](rice_transfer.md) for stronger models on same validation images.
+
 We inspected [140 further pairs](../data/rice_extra.csv) from Rice Leaf Disease Image Samples and RiceSeg, using original spot selection criteria. We accepted 94 visually and excluded 6 sharing filename families with validation records. Final training included 176 distinct photos in 110 similarity groups. Related views can occur inside training groups. Original 25 validation photos stayed fixed. See [original provenance](phone.md) for grouping limits, source credits and licences.
 
 Expanded run used original 128 × 128 dilated CNN with independent paired horizontal and vertical flips, AdamW and 30 epochs. Validation selected epoch 30 and threshold 0.30 across 4 thresholds. Pooled pixel IoU reached 50.26% versus 48.15% previously. TP 7673, FP 3931, FN 3663, TN 394333. Pixel sensitivity reached 67.69% and specificity 99.01%. Background dominates pixel counts. These figures cannot establish detection of 1.5 mm lesions, plant level sensitivity or disease identity. Repeated validation use limits interpretation of improvement.
