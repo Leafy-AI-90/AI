@@ -5,6 +5,8 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ## Unreleased
 ### Phone research
 
+Added [rice handoff instructions](docs/rice_handoff.md) and CPU replay checks for shared checkpoints.
+
 Added [external rice validation](docs/datasets.md#external-rice-images) with source checksums, mask conversion checks and split filtering.
 
 Added [rice segmentation training and comparison](docs/rice_transfer.md) with MobileNetV3 features, reviewed training polygons and offline inference.
