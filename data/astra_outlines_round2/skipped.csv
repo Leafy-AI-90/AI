@@ -1,0 +1,882 @@
+photo_id,approx_x,approx_y,reason
+blast_402,569,109,dust or soil
+blast_402,565,94,dust or soil
+blast_402,514,473,dust or soil
+blast_402,379,589,below minimum size
+blast_402,458,744,below minimum size
+blast_698,422,231,below minimum size
+blast_698,390,506,below minimum size
+blast_220,312,650,below minimum size
+blast_887,707,415,leaf fold or scratch
+blast_90,464,492,below minimum size
+blast_90,567,619,below minimum size
+blast_90,526,529,dust or soil
+blast_90,478,331,dust or soil
+blast_90,576,750,leaf fold or scratch
+blast_244,292,374,below minimum size
+blast_1213,1016,862,out of focus
+blast_1213,294,751,below minimum size
+blast_686,411,246,leaf fold or scratch
+blast_686,492,553,below minimum size
+blast_686,514,698,below minimum size
+blast_686,431,879,below minimum size
+blast_686,155,311,out of focus
+blast_332,357,463,below minimum size
+blast_332,241,808,below minimum size
+blast_216,698,3,below minimum size
+blast_216,417,247,below minimum size
+blast_216,397,231,out of focus
+blast_216,695,618,leaf fold or scratch
+blast_717,784,413,dust or soil
+blast_141,330,742,leaf fold or scratch
+blast_141,543,661,dust or soil
+blast_431,570,458,below minimum size
+blast_431,408,649,leaf fold or scratch
+blast_249,557,989,dust or soil
+blast_146,487,912,below minimum size
+blast_572,338,394,below minimum size
+blast_99,467,466,below minimum size
+blast_99,460,460,below minimum size
+blast_99,509,375,shadow
+blast_99,695,414,shadow
+blast_99,310,692,leaf fold or scratch
+blast_221,529,751,dust or soil
+blast_221,65,200,below minimum size
+blast_192,284,575,below minimum size
+blast_192,362,801,below minimum size
+blast_192,308,962,leaf fold or scratch
+blast_94,340,261,shadow
+blast_94,480,406,below minimum size
+blast_125,642,931,out of focus
+blast_125,537,419,out of focus
+blast_125,414,573,below minimum size
+blast_222,112,791,out of focus
+blast_222,895,307,out of focus
+blast_434,297,131,leaf fold or scratch
+blast_725,448,786,dust or soil
+blast_91,753,829,below minimum size
+blast_91,481,61,dust or soil
+blast_337,761,406,below minimum size
+blast_385,656,952,below minimum size
+blast_385,380,77,below minimum size
+blast_385,717,915,below minimum size
+blast_385,339,100,leaf fold or scratch
+blast_143,402,399,out of focus
+blast_143,823,1022,out of focus
+blast_405,695,476,leaf fold or scratch
+blast_405,515,120,leaf fold or scratch
+blast_405,720,17,below minimum size
+blast_65,305,356,leaf fold or scratch
+blast_65,280,757,below minimum size
+blast_752,562,937,below minimum size
+blast_1112,439,818,below minimum size
+blast_1112,355,204,below minimum size
+blast_1112,311,993,below minimum size
+blast_1112,260,964,below minimum size
+blast_1112,273,698,below minimum size
+blast_250,282,666,below minimum size
+blast_25,281,746,below minimum size
+blast_25,284,765,below minimum size
+blast_25,287,785,below minimum size
+blast_25,777,815,below minimum size
+blast_25,309,402,below minimum size
+blast_25,271,820,leaf fold or scratch
+blast_25,423,671,dust or soil
+blast_73,539,423,below minimum size
+blast_73,553,416,below minimum size
+blast_73,448,535,below minimum size
+blast_73,529,987,below minimum size
+blast_73,186,879,out of focus
+blast_73,550,785,leaf fold or scratch
+blast_73,390,97,shadow
+blast_73,580,649,shadow
+blast_100,526,397,below minimum size
+blast_100,548,894,below minimum size
+blast_100,560,330,shadow
+blast_100,575,898,shadow
+blast_314,312,497,below minimum size
+blast_314,245,617,below minimum size
+blast_314,393,568,leaf fold or scratch
+blast_314,362,484,leaf fold or scratch
+blast_343,936,641,leaf fold or scratch
+blast_343,995,549,leaf fold or scratch
+blast_472,331,544,shadow
+blast_472,726,583,shadow
+blast_472,750,607,leaf fold or scratch
+blast_239,558,344,leaf fold or scratch
+blast_239,701,499,below minimum size
+blast_317,824,675,below minimum size
+blast_317,892,435,below minimum size
+blast_406,804,907,below minimum size
+blast_406,75,305,below minimum size
+blast_406,408,656,below minimum size
+blast_406,5,492,out of focus
+blast_253,125,96,out of focus
+blast_253,459,312,below minimum size
+blast_414,334,467,leaf fold or scratch
+blast_414,585,254,leaf fold or scratch
+blast_31,332,319,below minimum size
+blast_31,437,816,below minimum size
+blast_121,662,665,below minimum size
+blast_232,344,584,below minimum size
+blast_232,602,415,below minimum size
+blast_164,76,591,out of focus
+blast_304,827,957,below minimum size
+blast_304,364,709,below minimum size
+blast_304,210,762,leaf fold or scratch
+blast_360,409,472,below minimum size
+blast_360,529,441,below minimum size
+blast_360,173,893,out of focus
+blast_85,897,900,below minimum size
+blast_85,898,820,below minimum size
+blast_85,476,395,below minimum size
+blast_85,469,390,below minimum size
+blast_85,810,1005,leaf fold or scratch
+blast_310,343,508,below minimum size
+blast_310,262,725,below minimum size
+blast_310,290,0,below minimum size
+blast_212,187,171,below minimum size
+blast_212,195,181,below minimum size
+blast_212,268,1002,below minimum size
+blast_212,404,70,below minimum size
+blast_167,454,131,below minimum size
+blast_167,489,478,leaf fold or scratch
+blast_257,701,281,dust or soil
+blast_102,622,263,shadow
+blast_102,181,858,below minimum size
+blast_93,358,905,below minimum size
+blast_93,526,649,below minimum size
+blast_93,493,593,below minimum size
+blast_93,413,431,below minimum size
+blast_93,400,726,below minimum size
+blast_93,410,881,below minimum size
+blast_93,363,18,below minimum size
+blast_118,688,253,below minimum size
+blast_118,512,358,below minimum size
+blast_88,632,501,shadow
+blast_33,201,782,out of focus
+blast_33,235,830,out of focus
+blast_33,51,725,below minimum size
+blast_92,532,941,below minimum size
+blast_92,670,851,below minimum size
+blast_92,578,506,below minimum size
+blast_39,957,139,below minimum size
+blast_39,769,146,below minimum size
+blast_101,532,149,below minimum size
+blast_101,584,560,shadow
+blast_627,569,595,leaf fold or scratch
+blast_627,327,517,dust or soil
+blast_207,614,187,dust or soil
+blast_382,406,998,below minimum size
+blast_150,557,171,dust or soil
+blast_105,531,545,leaf fold or scratch
+blast_105,582,853,shadow
+blast_38,430,425,below minimum size
+blast_38,413,912,below minimum size
+blast_38,359,840,dust or soil
+blast_38,575,510,shadow
+blast_287,375,340,leaf fold or scratch
+blast_117,618,274,below minimum size
+blast_117,629,328,below minimum size
+blast_117,684,337,below minimum size
+blast_117,694,645,below minimum size
+blast_117,549,945,below minimum size
+blast_117,627,296,out of focus
+blast_117,676,544,out of focus
+blast_267,259,5,below minimum size
+blast_267,328,388,below minimum size
+blast_267,504,529,below minimum size
+blast_267,631,969,below minimum size
+blast_66,425,601,below minimum size
+blast_32,321,954,below minimum size
+blast_1301,315,457,out of focus
+blast_1301,319,469,out of focus
+blast_1301,485,104,out of focus
+blast_1301,484,111,out of focus
+blast_869,609,472,below minimum size
+blast_869,490,469,shadow
+blast_20,294,880,leaf fold or scratch
+blast_20,435,185,shadow
+blast_297,506,562,below minimum size
+blast_297,806,479,out of focus
+blast_22,542,494,below minimum size
+blast_22,669,50,below minimum size
+blast_22,508,805,below minimum size
+blast_209,198,505,below minimum size
+blast_209,194,210,leaf fold or scratch
+blast_209,183,397,leaf fold or scratch
+blast_209,356,231,leaf fold or scratch
+blast_315,603,484,below minimum size
+blast_3,495,486,below minimum size
+blast_63,524,165,below minimum size
+blast_116,525,906,below minimum size
+blast_36,319,209,below minimum size
+blast_36,406,342,below minimum size
+blast_36,379,270,shadow
+blast_34,427,92,below minimum size
+blast_34,346,682,below minimum size
+blast_34,678,613,below minimum size
+blast_35,490,370,shadow
+blast_59,473,474,below minimum size
+blast_59,648,361,below minimum size
+blast_59,479,54,below minimum size
+blast_467,640,135,below minimum size
+blast_467,693,294,dust or soil
+blast_467,313,721,leaf fold or scratch
+blast_1223,516,533,below minimum size
+blast_1223,540,563,below minimum size
+blast_1223,590,551,below minimum size
+blast_1223,865,566,below minimum size
+blast_1223,1,678,below minimum size
+blast_1223,959,674,out of focus
+blast_1223,171,551,out of focus
+blast_764,800,673,out of focus
+blast_764,600,1009,out of focus
+blast_208,387,789,below minimum size
+blast_208,61,250,leaf fold or scratch
+blast_208,68,654,leaf fold or scratch
+blast_1296,365,416,leaf fold or scratch
+blast_1296,781,863,below minimum size
+blast_440,431,630,leaf fold or scratch
+blast_440,416,624,below minimum size
+blast_1299,335,363,out of focus
+blast_1299,340,376,out of focus
+blast_1299,163,946,below minimum size
+blast_9,732,399,below minimum size
+blast_9,744,418,below minimum size
+blast_9,706,585,below minimum size
+blast_9,795,637,below minimum size
+blast_9,648,360,leaf fold or scratch
+blast_211,943,873,out of focus
+blast_300,297,584,below minimum size
+blast_11,534,838,out of focus
+blast_176,616,257,below minimum size
+blast_107,572,101,shadow
+blast_107,477,920,leaf fold or scratch
+blast_259,710,160,out of focus
+blast_259,468,160,leaf fold or scratch
+blast_49,507,423,dust or soil
+blast_49,540,421,below minimum size
+blast_471,401,597,below minimum size
+blast_312,663,146,below minimum size
+blast_58,504,725,below minimum size
+blast_403,454,169,dust or soil
+blast_403,441,154,dust or soil
+blast_279,407,530,below minimum size
+blast_24,314,895,below minimum size
+blast_29,473,728,below minimum size
+blast_497,478,125,leaf fold or scratch
+blast_387,1021,532,below minimum size
+blast_387,979,331,leaf fold or scratch
+blast_26,541,489,below minimum size
+blast_44,508,706,leaf fold or scratch
+blast_1185,381,862,below minimum size
+blast_1185,590,976,below minimum size
+blast_17,417,1015,below minimum size
+blast_364,401,239,below minimum size
+blast_364,405,587,dust or soil
+blast_364,383,248,dust or soil
+blast_1300,333,420,out of focus
+blast_1300,338,432,out of focus
+blast_278,474,461,below minimum size
+blast_881,494,417,out of focus
+blast_1230,483,942,below minimum size
+blast_789,468,795,shadow
+blast_789,529,654,below minimum size
+blast_763,466,22,out of focus
+blast_763,582,1007,out of focus
+blast_763,345,26,below minimum size
+blast_177,447,1005,out of focus
+blast_177,463,974,out of focus
+blast_177,477,978,below minimum size
+blast_838,278,890,out of focus
+blast_838,241,507,below minimum size
+blast_562,728,303,out of focus
+blast_562,613,514,below minimum size
+blast_562,473,829,below minimum size
+blast_562,510,833,below minimum size
+blast_562,676,486,below minimum size
+blast_562,715,339,below minimum size
+blast_562,673,462,leaf fold or scratch
+blast_410,502,344,below minimum size
+blast_410,585,970,below minimum size
+blast_183,426,862,below minimum size
+blast_461,480,341,leaf fold or scratch
+blast_234,676,678,out of focus
+blast_234,693,657,out of focus
+blast_379,526,531,below minimum size
+blast_74,462,358,leaf fold or scratch
+blast_74,397,21,leaf fold or scratch
+blast_74,983,427,out of focus
+blast_301,354,918,below minimum size
+blast_301,667,363,below minimum size
+blast_301,679,363,below minimum size
+blast_301,702,359,below minimum size
+blast_301,679,225,below minimum size
+blast_301,529,323,below minimum size
+blast_762,280,116,below minimum size
+blast_187,413,830,leaf fold or scratch
+blast_187,279,949,below minimum size
+blast_215,686,615,below minimum size
+blast_704,82,414,out of focus
+blast_704,80,399,below minimum size
+blast_704,692,291,out of focus
+blast_864,203,427,below minimum size
+blast_229,424,252,below minimum size
+blast_870,594,461,dust or soil
+blast_870,603,474,dust or soil
+blast_696,529,538,below minimum size
+blast_696,572,720,leaf fold or scratch
+blast_96,512,490,below minimum size
+blast_96,515,503,below minimum size
+blast_748,437,399,leaf fold or scratch
+blast_464,449,900,below minimum size
+blast_464,396,328,leaf fold or scratch
+blast_87,420,438,below minimum size
+blast_127,585,911,below minimum size
+blast_127,508,997,out of focus
+blast_95,551,345,below minimum size
+blast_95,600,802,below minimum size
+blast_95,526,408,below minimum size
+blast_550,610,990,out of focus
+blast_550,560,584,leaf fold or scratch
+blast_550,519,551,below minimum size
+blast_376,154,297,below minimum size
+blast_376,389,65,leaf fold or scratch
+blast_376,418,670,leaf fold or scratch
+blast_654,573,524,dust or soil
+blast_124,368,666,below minimum size
+blast_114,209,115,out of focus
+blast_114,308,161,out of focus
+blast_922,680,433,below minimum size
+blast_922,629,614,leaf fold or scratch
+blast_922,538,526,leaf fold or scratch
+blast_597,568,444,below minimum size
+blast_378,517,517,below minimum size
+blast_839,335,620,out of focus
+blast_678,851,715,below minimum size
+blast_678,149,485,leaf fold or scratch
+blast_292,337,40,dust or soil
+blast_142,940,245,below minimum size
+blast_142,847,426,out of focus
+blast_814,493,617,below minimum size
+blast_814,760,609,below minimum size
+blast_814,753,430,out of focus
+blast_814,790,493,shadow
+blast_169,918,329,dust or soil
+blast_157,404,506,below minimum size
+blast_157,410,481,below minimum size
+blast_153,527,134,below minimum size
+blast_153,546,153,out of focus
+blast_145,695,498,below minimum size
+blast_703,54,430,below minimum size
+blast_703,51,443,out of focus
+blast_703,640,370,out of focus
+blast_435,568,385,leaf fold or scratch
+blast_213,480,874,below minimum size
+blast_1236,735,764,below minimum size
+blast_1236,617,875,below minimum size
+blast_1236,721,373,below minimum size
+blast_1236,691,400,below minimum size
+blast_1236,713,452,below minimum size
+blast_1261,575,614,below minimum size
+blast_1261,522,558,below minimum size
+blast_1261,575,630,out of focus
+blast_1261,745,601,out of focus
+blast_1261,804,615,out of focus
+blast_1261,855,638,out of focus
+blast_1261,892,637,out of focus
+blast_1261,865,568,out of focus
+blast_656,443,569,dust or soil
+blast_616,895,557,below minimum size
+blast_616,996,486,below minimum size
+blast_195,289,870,below minimum size
+blast_128,331,590,below minimum size
+blast_165,770,730,below minimum size
+blast_149,556,174,below minimum size
+blast_149,961,441,below minimum size
+blast_149,652,506,below minimum size
+blast_149,720,512,below minimum size
+blast_149,685,573,below minimum size
+blast_149,536,154,dust or soil
+blast_89,490,189,leaf fold or scratch
+blast_75,602,82,below minimum size
+blast_75,603,496,below minimum size
+blast_75,562,801,below minimum size
+blast_72,325,551,below minimum size
+blast_72,422,447,below minimum size
+blast_72,437,440,below minimum size
+blast_72,402,788,leaf fold or scratch
+blast_316,201,397,below minimum size
+blast_316,240,311,below minimum size
+blast_316,478,557,below minimum size
+blast_433,675,680,below minimum size
+blast_238,533,268,leaf fold or scratch
+blast_795,579,673,below minimum size
+blast_79,490,360,below minimum size
+blast_919,353,534,below minimum size
+blast_525,667,467,below minimum size
+blast_525,684,772,below minimum size
+blast_342,448,816,below minimum size
+blast_342,487,682,below minimum size
+blast_342,997,748,below minimum size
+blast_1242,477,429,out of focus
+blast_1242,566,621,out of focus
+blast_1242,514,283,below minimum size
+blast_1242,614,48,below minimum size
+blast_135,581,614,below minimum size
+blast_23,603,107,below minimum size
+blast_23,493,982,below minimum size
+blast_1200,449,225,below minimum size
+blast_1200,489,259,below minimum size
+blast_386,462,813,out of focus
+blast_386,598,107,below minimum size
+blast_236,207,550,out of focus
+blast_236,247,507,out of focus
+blast_418,604,285,below minimum size
+blast_418,551,412,below minimum size
+blast_418,593,163,below minimum size
+blast_418,601,939,below minimum size
+blast_71,569,79,below minimum size
+blast_71,561,84,below minimum size
+blast_71,564,190,below minimum size
+blast_71,569,201,below minimum size
+blast_71,575,202,below minimum size
+blast_71,539,206,below minimum size
+blast_71,687,92,shadow
+blast_416,639,246,below minimum size
+blast_416,536,291,below minimum size
+blast_277,489,590,leaf fold or scratch
+blast_484,288,487,below minimum size
+blast_484,754,339,out of focus
+blast_484,727,349,out of focus
+blast_644,482,2,below minimum size
+blast_1231,406,191,below minimum size
+blast_1231,594,673,below minimum size
+blast_1231,565,699,below minimum size
+blast_1231,584,753,below minimum size
+blast_1231,542,335,leaf fold or scratch
+blast_451,425,527,below minimum size
+blast_451,552,427,leaf fold or scratch
+blast_178,400,1018,out of focus
+blast_273,542,553,below minimum size
+blast_273,541,565,below minimum size
+blast_273,521,550,below minimum size
+blast_273,606,400,leaf fold or scratch
+blast_474,559,630,dust or soil
+blast_474,386,860,below minimum size
+blast_474,405,882,below minimum size
+blast_474,255,484,below minimum size
+blast_495,426,275,below minimum size
+blast_495,433,329,below minimum size
+blast_495,423,322,below minimum size
+blast_685,473,154,below minimum size
+blast_539,509,813,below minimum size
+blast_783,549,905,shadow
+blast_783,626,787,out of focus
+blast_661,536,126,dust or soil
+blast_760,516,404,below minimum size
+blast_86,594,54,below minimum size
+blast_86,598,87,below minimum size
+blast_86,589,59,below minimum size
+blast_86,686,673,below minimum size
+blast_86,660,45,below minimum size
+blast_848,393,172,shadow
+blast_197,503,432,below minimum size
+blast_400,580,756,dust or soil
+blast_400,552,760,dust or soil
+blast_400,563,812,dust or soil
+blast_400,555,840,dust or soil
+blast_460,298,308,below minimum size
+blast_595,579,440,below minimum size
+blast_608,77,508,below minimum size
+blast_608,233,484,below minimum size
+blast_672,991,568,below minimum size
+blast_84,482,952,shadow
+blast_84,712,802,below minimum size
+blast_84,726,879,below minimum size
+blast_1135,452,569,below minimum size
+blast_1135,520,645,below minimum size
+blast_1135,497,684,below minimum size
+blast_653,495,480,dust or soil
+blast_653,575,638,dust or soil
+blast_653,513,680,dust or soil
+blast_40,492,194,below minimum size
+blast_40,610,630,below minimum size
+blast_160,452,361,below minimum size
+blast_160,633,430,below minimum size
+blast_160,555,596,below minimum size
+blast_43,547,612,below minimum size
+blast_43,683,403,below minimum size
+blast_43,576,120,leaf fold or scratch
+blast_43,582,182,leaf fold or scratch
+blast_1228,535,616,below minimum size
+blast_1228,571,801,below minimum size
+blast_1228,503,969,below minimum size
+blast_1228,597,1012,below minimum size
+blast_786,552,493,below minimum size
+blast_786,431,534,leaf fold or scratch
+blast_853,396,479,below minimum size
+blast_52,624,201,below minimum size
+blast_52,665,675,below minimum size
+blast_52,599,891,shadow
+blast_76,455,354,leaf fold or scratch
+blast_76,385,441,leaf fold or scratch
+blast_76,245,734,below minimum size
+blast_366,527,680,leaf fold or scratch
+blast_83,512,356,below minimum size
+blast_83,379,598,leaf fold or scratch
+blast_659,653,434,dust or soil
+blast_482,498,087,below minimum size
+blast_48,492,628,below minimum size
+blast_702,127,467,out of focus
+blast_702,127,482,out of focus
+blast_702,809,393,out of focus
+blast_662,689,840,below minimum size
+blast_662,828,815,below minimum size
+blast_522,865,310,below minimum size
+blast_398,546,643,below minimum size
+blast_398,564,656,below minimum size
+blast_398,596,021,below minimum size
+blast_398,693,086,below minimum size
+blast_174,501,102,out of focus
+blast_174,485,673,out of focus
+blast_1113,411,150,below minimum size
+blast_1113,420,302,below minimum size
+blast_1113,560,1022,below minimum size
+blast_657,507,595,dust or soil
+blast_787,439,200,below minimum size
+blast_787,565,183,below minimum size
+blast_57,580,140,out of focus
+blast_849,343,088,out of focus
+blast_1248,479,372,below minimum size
+blast_842,401,090,out of focus
+blast_365,634,535,below minimum size
+blast_660,487,190,leaf fold or scratch
+blast_132,489,963,out of focus
+blast_55,465,869,below minimum size
+blast_604,096,490,below minimum size
+blast_673,935,773,below minimum size
+blast_851,530,566,below minimum size
+blast_851,547,728,out of focus
+blast_527,756,429,below minimum size
+blast_527,550,689,below minimum size
+blast_527,347,669,below minimum size
+blast_541,560,720,below minimum size
+blast_541,248,583,below minimum size
+blast_541,241,585,below minimum size
+blast_658,483,486,dust or soil
+blast_80,549,972,below minimum size
+blast_1129,450,567,below minimum size
+blast_1129,528,654,below minimum size
+blast_1129,502,698,below minimum size
+blast_619,551,612,leaf fold or scratch
+blast_652,479,425,dust or soil
+blast_857,912,620,out of focus
+blast_593,524,473,below minimum size
+blast_339,441,601,leaf fold or scratch
+blast_655,419,508,dust or soil
+blast_1315,484,750,out of focus
+blast_1315,497,761,out of focus
+blast_1315,528,763,out of focus
+blast_1315,545,812,out of focus
+blast_1315,511,812,out of focus
+blast_1315,493,912,out of focus
+blast_1315,502,984,out of focus
+blast_1315,471,986,out of focus
+blast_1315,471,1008,out of focus
+blast_1315,474,755,below minimum size
+blast_1315,545,778,below minimum size
+blast_1315,550,839,below minimum size
+blast_1315,492,840,below minimum size
+blast_1315,514,841,below minimum size
+blast_468,588,367,leaf fold or scratch
+blast_1131,428,567,below minimum size
+blast_1131,502,648,below minimum size
+blast_1131,478,689,below minimum size
+blast_280,623,561,below minimum size
+blast_280,337,779,below minimum size
+blast_280,339,788,below minimum size
+blast_785,438,396,below minimum size
+blast_1227,542,928,below minimum size
+blast_1227,643,966,below minimum size
+blast_1227,512,878,below minimum size
+blast_1309,440,458,below minimum size
+blast_1309,442,476,below minimum size
+blast_1309,456,499,below minimum size
+blast_1309,457,510,below minimum size
+blast_1309,463,565,below minimum size
+blast_1309,508,573,below minimum size
+blast_1309,448,585,below minimum size
+blast_1309,450,614,below minimum size
+blast_1309,489,626,below minimum size
+blast_1309,495,635,below minimum size
+blast_1309,514,640,below minimum size
+blast_1309,471,648,below minimum size
+blast_1309,485,670,below minimum size
+blast_1309,425,674,below minimum size
+blast_1309,453,677,below minimum size
+blast_1309,470,691,below minimum size
+blast_1309,413,690,below minimum size
+blast_1309,418,637,below minimum size
+blast_1309,505,787,below minimum size
+blast_1309,436,812,below minimum size
+blast_1309,465,832,below minimum size
+blast_1309,416,868,below minimum size
+blast_1309,440,959,below minimum size
+blast_1309,498,991,below minimum size
+blast_1326,312,315,below minimum size
+blast_1326,345,325,below minimum size
+blast_1326,585,388,below minimum size
+blast_168,457,306,below minimum size
+blast_168,322,802,below minimum size
+blast_168,315,950,below minimum size
+blast_755,757,289,below minimum size
+blast_755,727,1022,below minimum size
+blast_755,758,269,out of focus
+blast_356,536,391,below minimum size
+blast_356,278,445,below minimum size
+blast_465,795,577,below minimum size
+blast_411,368,686,leaf fold or scratch
+blast_411,317,705,leaf fold or scratch
+blast_1031,697,759,below minimum size
+blast_1031,644,793,below minimum size
+blast_1031,633,808,below minimum size
+blast_1031,658,874,below minimum size
+blast_1031,708,215,leaf fold or scratch
+blast_170,394,601,below minimum size
+blast_170,389,732,below minimum size
+blast_170,375,1002,below minimum size
+blast_170,419,839,below minimum size
+blast_170,446,846,out of focus
+blast_409,644,825,below minimum size
+blast_138,596,700,leaf fold or scratch
+blast_138,637,19,below minimum size
+blast_219,239,788,out of focus
+blast_205,305,552,out of focus
+blast_205,476,850,out of focus
+blast_396,473,570,below minimum size
+blast_396,344,598,out of focus
+blast_225,598,547,leaf fold or scratch
+blast_225,603,489,below minimum size
+blast_392,323,132,below minimum size
+blast_392,426,141,below minimum size
+blast_832,587,683,out of focus
+blast_227,245,205,out of focus
+blast_227,719,786,below minimum size
+blast_227,745,1007,shadow
+blast_640,728,412,below minimum size
+blast_640,759,424,below minimum size
+blast_161,502,360,out of focus
+blast_161,429,640,below minimum size
+blast_161,453,336,below minimum size
+blast_161,580,39,leaf fold or scratch
+blast_284,546,519,below minimum size
+blast_284,422,466,below minimum size
+blast_284,535,832,leaf fold or scratch
+blast_284,714,125,out of focus
+blast_284,797,145,out of focus
+blast_357,826,358,below minimum size
+blast_331,229,590,out of focus
+blast_395,515,790,below minimum size
+blast_395,338,828,below minimum size
+blast_133,816,537,below minimum size
+blast_133,604,192,below minimum size
+blast_136,422,211,below minimum size
+blast_136,420,264,leaf fold or scratch
+blast_344,521,695,below minimum size
+blast_67,916,903,below minimum size
+blast_69,520,724,below minimum size
+blast_69,522,706,below minimum size
+blast_809,528,915,below minimum size
+blast_818,613,476,out of focus
+blast_818,407,458,out of focus
+blast_818,944,463,out of focus
+blast_1294,783,390,out of focus
+blast_1294,382,545,out of focus
+blast_1294,392,555,out of focus
+blast_1294,294,587,out of focus
+blast_1294,297,594,out of focus
+blast_1294,305,605,out of focus
+blast_1294,595,189,out of focus
+blast_517,904,564,below minimum size
+blast_517,942,594,below minimum size
+blast_517,851,587,below minimum size
+blast_517,767,578,below minimum size
+blast_517,754,586,below minimum size
+blast_517,815,624,below minimum size
+blast_517,876,402,below minimum size
+blast_517,655,446,below minimum size
+blast_517,715,482,below minimum size
+blast_517,745,492,below minimum size
+blast_517,679,504,below minimum size
+blast_517,1005,403,below minimum size
+blast_441,562,641,below minimum size
+blast_441,570,617,below minimum size
+blast_441,389,380,below minimum size
+blast_350,757,434,below minimum size
+blast_350,578,577,below minimum size
+blast_901,312,398,out of focus
+blast_282,625,473,below minimum size
+blast_542,394,226,below minimum size
+blast_542,400,451,below minimum size
+blast_1206,12,475,below minimum size
+blast_1206,142,402,below minimum size
+blast_1206,391,434,below minimum size
+blast_335,527,752,leaf fold or scratch
+blast_206,355,375,below minimum size
+blast_206,488,858,below minimum size
+blast_404,771,732,below minimum size
+blast_707,583,377,out of focus
+blast_264,474,491,below minimum size
+blast_264,468,416,below minimum size
+blast_827,248,261,out of focus
+blast_827,276,175,out of focus
+blast_827,560,482,below minimum size
+blast_323,74,3,out of focus
+blast_323,366,759,below minimum size
+blast_224,473,592,leaf fold or scratch
+blast_295,339,717,below minimum size
+blast_553,447,779,below minimum size
+blast_553,452,798,below minimum size
+blast_553,562,974,below minimum size
+blast_553,583,267,below minimum size
+blast_548,409,431,below minimum size
+blast_548,15,467,below minimum size
+blast_548,690,736,below minimum size
+blast_708,495,473,below minimum size
+blast_1237,558,70,below minimum size
+blast_1237,777,560,below minimum size
+blast_1237,747,589,below minimum size
+blast_1237,769,644,below minimum size
+blast_1237,792,968,below minimum size
+blast_523,3,720,out of focus
+blast_1226,622,569,below minimum size
+blast_1226,649,760,below minimum size
+blast_485,152,792,out of focus
+blast_540,326,279,below minimum size
+blast_540,441,907,below minimum size
+blast_540,430,915,below minimum size
+blast_540,459,1,out of focus
+blast_540,424,130,out of focus
+blast_753,707,140,out of focus
+blast_348,302,642,below minimum size
+blast_348,394,580,below minimum size
+blast_348,403,568,below minimum size
+blast_424,663,757,below minimum size
+blast_424,725,770,below minimum size
+blast_424,446,599,below minimum size
+blast_359,571,733,below minimum size
+blast_120,351,596,below minimum size
+blast_60,529,371,below minimum size
+blast_1316,422,718,out of focus
+blast_1316,460,729,out of focus
+blast_1316,444,764,out of focus
+blast_1316,425,844,out of focus
+blast_1316,431,899,out of focus
+blast_1316,4501017,4331022,out of focus
+blast_1316,450,765,below minimum size
+blast_1316,409,722,below minimum size
+blast_1316,433,727,below minimum size
+blast_1316,479,713,below minimum size
+blast_1316,474,739,below minimum size
+blast_1316,477,786,below minimum size
+blast_303,400,050,below minimum size
+blast_303,486,089,below minimum size
+blast_303,297,875,below minimum size
+blast_1089,442,120,below minimum size
+blast_1089,382,814,below minimum size
+blast_1089,434,336,below minimum size
+blast_21,390,959,below minimum size
+blast_21,434,327,below minimum size
+blast_21,456,355,below minimum size
+blast_21,558,734,below minimum size
+blast_137,446,169,shadow
+blast_64,316,535,below minimum size
+blast_64,470,381,below minimum size
+blast_506,342,466,below minimum size
+blast_473,533,238,below minimum size
+blast_473,332,270,below minimum size
+blast_432,316,761,below minimum size
+blast_269,508,574,below minimum size
+blast_269,504,212,below minimum size
+blast_269,550,842,below minimum size
+blast_272,530,510,below minimum size
+blast_272,493,223,below minimum size
+blast_272,492,235,below minimum size
+blast_1209,531,216,below minimum size
+blast_1209,530,509,below minimum size
+blast_1209,574,209,below minimum size
+blast_1209,469,950,below minimum size
+blast_699,890,436,out of focus
+blast_275,322,1009,below minimum size
+blast_275,323,1022,below minimum size
+blast_275,499,559,below minimum size
+blast_505,479,774,below minimum size
+blast_505,383,761,below minimum size
+blast_505,326,957,below minimum size
+blast_505,375,677,below minimum size
+blast_505,390,902,below minimum size
+blast_505,430,774,leaf fold or scratch
+blast_494,416,573,below minimum size
+blast_1210,302,119,below minimum size
+blast_1210,440,411,below minimum size
+blast_1210,443,689,below minimum size
+blast_1210,313,691,below minimum size
+blast_1210,430,634,below minimum size
+blast_1250,471,126,below minimum size
+blast_1250,432,292,out of focus
+blast_327,196,815,below minimum size
+blast_327,192,829,below minimum size
+blast_327,585,5,out of focus
+blast_327,612,84,below minimum size
+blast_327,487,603,below minimum size
+blast_758,635,282,out of focus
+blast_612,950,505,below minimum size
+blast_1033,705,755,below minimum size
+blast_1033,648,791,below minimum size
+blast_1033,636,807,below minimum size
+blast_1033,662,877,below minimum size
+blast_1033,810,601,below minimum size
+blast_1033,899,194,below minimum size
+blast_1033,907,216,below minimum size
+blast_1033,856,239,below minimum size
+blast_1251,906,450,out of focus
+blast_1251,757,482,dust or soil
+blast_1251,807,484,out of focus
+blast_1251,853,548,out of focus
+blast_322,479,707,leaf fold or scratch
+blast_322,473,955,below minimum size
+blast_983,372,793,below minimum size
+blast_983,531,303,below minimum size
+blast_983,510,482,below minimum size
+blast_1071,597,153,below minimum size
+blast_1071,527,417,below minimum size
+blast_1071,497,612,below minimum size
+blast_1071,475,701,below minimum size
+blast_1266,404,217,below minimum size
+blast_1266,457,637,below minimum size
+blast_1266,393,388,below minimum size
+blast_1266,440,707,below minimum size
+blast_1266,483,727,below minimum size
+blast_1266,513,717,shadow
+blast_1266,475,845,below minimum size
+blast_1266,553,841,out of focus
+blast_1266,515,936,out of focus
+blast_1266,370,252,below minimum size
+blast_1266,510,371,below minimum size
+blast_1266,523,377,below minimum size
+blast_599,593,469,below minimum size
+blast_1029,669,760,below minimum size
+blast_1029,622,791,below minimum size
+blast_1029,611,805,below minimum size
+blast_1029,635,865,below minimum size
+blast_1029,680,278,leaf fold or scratch
+blast_1207,30,439,below minimum size
+blast_1207,281,471,below minimum size
+blast_1207,764,492,below minimum size
+blast_641,681,384,below minimum size
+blast_641,685,398,below minimum size
+blast_641,648,373,below minimum size
+blast_641,656,402,below minimum size
+blast_613,956,508,below minimum size
