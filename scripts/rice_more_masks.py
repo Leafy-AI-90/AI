@@ -4,7 +4,7 @@ A  existing 180 photos
 B  A plus screened PlantSeg and RBNet training masks
 C  B at 384 pixels
 D  B with later encoder blocks trained at a lower rate
-E  B plus unreviewed draft spots. Pixels outside checked boxes carry no loss.
+E  B plus reviewed spots or explicitly requested historical drafts. Pixels outside checked boxes carry no loss.
 """
 
 import argparse
@@ -70,10 +70,19 @@ def screened():
     return [base / p for p in c.image], [base / p for p in c.binary_mask]
 
 
-def drafts(table, folder, size=384):
+def drafts(table, folder, size=384, allow_unreviewed=False):
     """Return photos, masks and loss weights. Human decisions replace AI checks once present."""
     photos, masks, weights = [], [], []
     rows = pd.read_csv(table)
+    if "independent" in set(rows.ai_check):
+        raise ValueError("Independent sample belongs in agreement checks only")
+    if not allow_unreviewed:
+        if not rows.decision.isin(["accept", "redrawn", "reject", "uncertain"]).all():
+            raise ValueError("Finish human review before training")
+        if "reviewer" not in rows or rows.reviewer.fillna("").astype(str).str.strip().eq("").any():
+            raise ValueError("Every decision needs a reviewer")
+        if not rows.decision.isin(["accept", "redrawn"]).any():
+            raise ValueError("No approved spots")
     if (rows.decision != "pending").any():
         rows["use"] = rows.decision.isin(["accept", "redrawn"])
     else:
@@ -95,7 +104,7 @@ def drafts(table, folder, size=384):
                 max(0, int(x - w / 2)) : int(x + w / 2) + 1,
             ] = 0
         for p in good.polygon.map(json.loads):
-            cv2.fillPoly(mask, [np.array(p, np.int32).reshape(-1, 2)], 255)
+            cv2.fillPoly(mask, [np.rint(p).astype(np.int32).reshape(-1, 2)], 255)
         photos.append(folder / f"{name}.png")
         masks.append(Image.fromarray(mask))
         weights.append(Image.fromarray(weight))
@@ -159,6 +168,7 @@ def main():
     p.add_argument("--seeds", type=int, nargs="+", default=[0, 1, 2])
     p.add_argument("--drafts", type=Path, help="spot table, needed for E")
     p.add_argument("--draft-photos", type=Path, help="folder of ID.png photos, needed for E")
+    p.add_argument("--allow-unreviewed", action="store_true", help="Reproduce historical E only")
     args = p.parse_args()
     d = refine(read_records())
     inside = d[d.split == "validation"]
@@ -176,7 +186,7 @@ def main():
     b = (a[0] + more[0], a[1] + more[1])
     plans = dict(A=(a, 256, {}), B=(b, 256, {}), C=(b, 384, {}), D=(b, 256, dict(tune=True)))
     if "E" in args.setups:
-        extra = drafts(args.drafts, args.draft_photos)
+        extra = drafts(args.drafts, args.draft_photos, allow_unreviewed=args.allow_unreviewed)
         plans["E"] = ((b[0] + extra[0], b[1] + extra[1]), 256, dict(weights=extra[2]))
     rows = []
     for seed in args.seeds:
