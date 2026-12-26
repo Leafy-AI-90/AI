@@ -33,31 +33,20 @@ Run training inside extracted Rice_handoff folder with `PYTHONPATH=src:scripts`.
 
 Photos and boxes come from Mohammad Mehedi Hasan Munna et al., [RiceLeafDiseaseBD v3](https://doi.org/10.17632/86s4jzj2m4.3), CC BY 4.0. Photos and weights stay outside Git.
 
-## Bangladesh human review
+## Bangladesh single reviewer workflow
 
-[255 visual drafts](../data/astra_spots.csv) cover 94 photos. All decisions remain pending. Review 114 good, 55 redraw, 85 uncertain and 1 misplaced. [42 extra candidates](../data/extra_spots.csv) bring total to 297. These are visible marks without confirmed diagnosis. BD0490 line 1 falls on skin. Reject that placeholder.
+[Revised proposals](../data/rice_proposals_v2.csv) cover 94 photos. 255 source boxes and 42 extra proposals had 138 redraw flags and 3 split requests. Visual review separated 3 further pairs, giving 303 polygons. Each second component uses parent_line plus 2000. Audit pass means unchanged geometry. All public decisions remain pending. Private review page preserves prior decisions and notes.
 
-Use Photos from Astra_rice_spots.zip. Keep original orientation. New [PNG hashes](../data/rice_review_png_sha256.csv) identify exact copies used for tracing. Earlier compact_sha256 came from upstream metadata and did not match supplied PNG bytes. These new hashes verify local copies only.
+Use Leafy_review.html from private review package. One reviewer checks pending outlines and downloads Leafy_reviewed.csv. Check dark rim and pale centre without yellow halo. H toggles outlines. Hold O for prior geometry. Resolve redraw requests before training. Never use public proposals as approved labels. Reject and uncertain rows stay excluded. No diagnosis follows from these visual marks.
 
-From repository root, run with Python 3 and replace PATH_TO_PHOTOS with extracted Photos folder.
-
-```bash
-python scripts/rice_spot_review.py data/astra_spots.csv PATH_TO_PHOTOS Cai_Gui.html --extras data/extra_spots.csv --manifest data/rice_review_png_sha256.csv
-python scripts/rice_spot_review.py data/astra_spots.csv PATH_TO_PHOTOS Jun_Kai.html --sample 50 --manifest data/rice_review_png_sha256.csv
-```
-
-1. Open local HTML in desktop browser. Enter reviewer name. Press H to inspect clean pixels and H again to restore outline
-2. Accept accurate outlines. Include dark rim and enclosed pale centre. Exclude yellow halo. Press D to redraw, click along edge, then press D again to save and advance. Reject unrelated marks or mark uncertain
-3. Download CSV regularly. Browser saves progress locally. Keep same file path and browser profile. Extra candidates use box_line equal to 1000 plus spot number
-4. Compare independent export with primary export on id and box_line. Both reviewers see proposed traces. Secondary reviewer sees no first reviewer decisions or draft ratings. Resolve disagreements before training. Never append those 50 rows as new examples
-5. Verify revised polygons and remove any overlap with reserved validation or test photos. Keep near duplicates together, including possible pairs BD0382 with BD0386 and BD0532 with BD0538
+Verify [PNG hashes](../data/rice_review_png_sha256.csv) against supplied Photos folder. Keep original orientation. Check overlap with reserved validation and test photos. Keep near duplicates together, including possible pairs BD0382 with BD0386 and BD0532 with BD0538.
 
 ## Next experiment
 
 After review, run from Rice_handoff environment with updated scripts. Use fresh output path.
 
 ```bash
-PYTHONPATH=src:scripts python scripts/rice_more_masks.py reviewed_results.csv --setups BE --drafts rice_spot_review.csv --draft-photos PATH_TO_PHOTOS
+PYTHONPATH=src:scripts python scripts/rice_more_masks.py reviewed_results.csv --setups BE --drafts Leafy_reviewed.csv --draft-photos PATH_TO_PHOTOS
 ```
 
 B uses 221 training photos. E adds photos with accepted or manually redrawn spots. Training compares predicted pixel masks against filled outlines and updates model weights. Bangladesh loss only counts selected regions around approved spots. Rejected and uncertain boxes are masked out. Check missing spots near accepted ones before training.
