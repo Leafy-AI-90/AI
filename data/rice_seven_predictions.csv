@@ -1,0 +1,149 @@
+id,source_label,predicted,max_softmax
+BD0484,Blast,Brown spot,0.42108
+BD0229,Blast,Rice Tungro,0.93942
+BD0410,Blast,Blast,0.96291
+BD0721,Blast,Blast,0.84047
+BD0416,Blast,Blast,0.54136
+BD0657,Blast,Blast,0.33231
+BD1250,Blast,Sheath blight,0.43396
+BD1305,Blast,Sheath blight,0.40261
+BD0407,Blast,Blast,0.81192
+BD1261,Blast,Blast,0.79545
+BD0451,Blast,Blast,0.99497
+BD0373,Blast,Blast,0.91842
+BD0398,Blast,Leaf smut,0.31673
+BD0388,Blast,Brown spot,0.47676
+BD0047,Blast,Blast,0.49801
+BD0664,Blast,Brown spot,0.56659
+BD0731,Blast,Blast,0.84477
+BD3373,Brown spot,Brown spot,0.74179
+BD3123,Brown spot,Healthy,0.55088
+BD2403,Brown spot,Bacterial blight,0.4115
+BD2787,Brown spot,Brown spot,0.5514
+BD2532,Brown spot,Brown spot,0.88178
+BD2381,Brown spot,Rice Tungro,0.51141
+BD3339,Brown spot,Healthy,0.38139
+BD1774,Brown spot,Rice Tungro,0.96018
+BD2867,Brown spot,Rice Tungro,0.60781
+BD2652,Brown spot,Healthy,0.30976
+BD1852,Brown spot,Leaf smut,0.2954
+BD3380,Brown spot,Brown spot,0.74545
+BD2792,Brown spot,Leaf smut,0.34754
+BD3241,Brown spot,Brown spot,0.42135
+BD5595,Leaf smut,Leaf smut,0.78538
+BD5325,Leaf smut,Blast,0.24064
+BD5278,Leaf smut,Brown spot,0.32181
+BD5152,Leaf smut,Leaf smut,0.44834
+BD5149,Leaf smut,Leaf smut,0.46901
+BD5283,Leaf smut,Leaf smut,0.47089
+BD5593,Leaf smut,Leaf smut,0.36078
+BD5143,Leaf smut,Leaf smut,0.50811
+BD5635,Leaf smut,Leaf smut,0.69028
+BD5358,Leaf smut,Healthy,0.40982
+BD5232,Leaf smut,Brown spot,0.6976
+BD5281,Leaf smut,Blast,0.53694
+BD5524,Leaf smut,Blast,0.42211
+BD5153,Leaf smut,Leaf smut,0.52894
+BD5285,Leaf smut,Rice Tungro,0.25463
+BD5284,Leaf smut,Blast,0.35009
+BD5227,Leaf smut,Brown spot,0.36081
+BD5228,Leaf smut,Rice Tungro,0.7025
+BD5114,Leaf smut,Leaf smut,0.358
+BD7399,Rice Tungro,Brown spot,0.54965
+BD7289,Rice Tungro,Rice Tungro,0.37654
+BD7392,Rice Tungro,Rice Tungro,0.44502
+BD7807,Rice Tungro,Rice Tungro,0.99125
+BD7742,Rice Tungro,Rice Tungro,0.98055
+BD5914,Rice Tungro,Sheath blight,0.3221
+BD6162,Rice Tungro,Rice Tungro,0.23198
+BD7769,Rice Tungro,Rice Tungro,0.39966
+BD7819,Rice Tungro,Rice Tungro,0.52267
+BD7475,Rice Tungro,Rice Tungro,0.98536
+BD8038,Rice Tungro,Brown spot,0.27981
+BD7483,Rice Tungro,Rice Tungro,0.40306
+BD6424,Rice Tungro,Rice Tungro,0.88439
+RS4741,Rice Tungro,Rice Tungro,0.94074
+RS4755,Rice Tungro,Rice Tungro,0.81459
+RS4775,Rice Tungro,Rice Tungro,0.532
+RS4735,Rice Tungro,Rice Tungro,0.80526
+BD9178,Sheath blight,Sheath blight,0.9009
+BD9701,Sheath blight,Rice Tungro,0.64819
+BD8389,Sheath blight,Sheath blight,0.99436
+BD9261,Sheath blight,Sheath blight,0.93963
+BD8374,Sheath blight,Sheath blight,0.94369
+BD9115,Sheath blight,Sheath blight,0.58327
+BD9665,Sheath blight,Sheath blight,0.9857
+BD9714,Sheath blight,Sheath blight,0.64163
+BD8072,Sheath blight,Sheath blight,0.3806
+BD9114,Sheath blight,Sheath blight,0.52139
+BD8483,Sheath blight,Sheath blight,0.88048
+BD8064,Sheath blight,Rice Tungro,0.63587
+BD9664,Sheath blight,Sheath blight,0.97208
+BD8946,Sheath blight,Healthy,0.41049
+BD8164,Sheath blight,Sheath blight,0.92765
+BD8959,Sheath blight,Sheath blight,0.72967
+BD8068,Sheath blight,Rice Tungro,0.57498
+BD4417,Healthy,Leaf smut,0.48537
+BD4486,Healthy,Healthy,0.903
+BD5045,Healthy,Healthy,0.60783
+BD4816,Healthy,Healthy,0.72303
+BD3788,Healthy,Healthy,0.79016
+BD4599,Healthy,Healthy,0.82641
+BD3817,Healthy,Healthy,0.42072
+BD4512,Healthy,Healthy,0.72288
+BD4410,Healthy,Healthy,0.77653
+BD4423,Healthy,Healthy,0.34524
+BD4427,Healthy,Healthy,0.58159
+BD3741,Healthy,Healthy,0.39617
+RS1209,Bacterial blight,Rice Tungro,0.70312
+RS1316,Bacterial blight,Bacterial blight,0.86673
+RS1206,Bacterial blight,Bacterial blight,0.48299
+RS1067,Bacterial blight,Bacterial blight,0.82934
+RS1171,Bacterial blight,Bacterial blight,0.99582
+RS1166,Bacterial blight,Sheath blight,0.55678
+RS1207,Bacterial blight,Bacterial blight,0.98524
+RS1314,Bacterial blight,Bacterial blight,0.84703
+RS1060,Bacterial blight,Bacterial blight,0.84701
+RS1175,Bacterial blight,Bacterial blight,0.94537
+BD0403,Blast,Sheath blight,0.23225
+BD0883,Blast,Leaf smut,0.55562
+BD0723,Blast,Blast,0.86295
+BD2790,Brown spot,Brown spot,0.32447
+BD5391,Leaf smut,Rice Tungro,0.4223
+BD5125,Leaf smut,Leaf smut,0.60626
+BD5918,Rice Tungro,Rice Tungro,0.3447
+BD7184,Rice Tungro,Rice Tungro,0.44643
+BD5927,Rice Tungro,Rice Tungro,0.98457
+BD8963,Sheath blight,Healthy,0.49331
+BD8955,Sheath blight,Sheath blight,0.79776
+BD8066,Sheath blight,Rice Tungro,0.77951
+BD9707,Sheath blight,Sheath blight,0.94665
+BD9564,Sheath blight,Sheath blight,0.53982
+BD3880,Healthy,Healthy,0.4509
+BD4435,Healthy,Healthy,0.78137
+BD4418,Healthy,Healthy,0.96793
+BD4772,Healthy,Leaf smut,0.29608
+BD3873,Healthy,Healthy,0.92557
+BD0719,Blast,Blast,0.5337
+BD1028,Blast,Blast,0.30748
+BD0028,Blast,Leaf smut,0.32254
+BD0666,Blast,Blast,0.87669
+BD0895,Blast,Blast,0.5546
+BD0517,Blast,Leaf smut,0.5316
+BD2878,Brown spot,Blast,0.64149
+BD2268,Brown spot,Brown spot,0.79708
+BD3446,Brown spot,Brown spot,0.61069
+BD2522,Brown spot,Rice Tungro,0.73079
+BD3385,Brown spot,Leaf smut,0.28807
+BD5151,Leaf smut,Blast,0.85266
+BD5081,Leaf smut,Leaf smut,0.80629
+BD5229,Leaf smut,Brown spot,0.44607
+BD7479,Rice Tungro,Rice Tungro,0.83508
+BD8957,Sheath blight,Brown spot,0.38138
+BD8473,Sheath blight,Sheath blight,0.93132
+BD9128,Sheath blight,Sheath blight,0.87617
+BD8964,Sheath blight,Brown spot,0.56667
+BD4506,Healthy,Leaf smut,0.46652
+BD3667,Healthy,Healthy,0.56111
+BD4408,Healthy,Healthy,0.8934
+BD4776,Healthy,Healthy,0.57917

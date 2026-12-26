@@ -1,0 +1,1036 @@
+id,category,group,block,sheet,tile,choice,split
+BD0790,Blast,BD0790,BDBlast34,0,0,hold,hold
+BD1011,Blast,BD1011,BDBlast47,0,1,candidate,train
+BD0771,Blast,BD0771,BDBlast33,0,2,hold,hold
+BD0575,Blast,BD0575,BDBlast21,0,3,candidate,train
+BD0621,Blast,BD0621,BDBlast24,0,4,candidate,train
+BD0520,Blast,BD0520,BDBlast18,0,5,candidate,train
+BD0728,Blast,BD0728,BDBlast3,0,6,candidate,train
+BD0748,Blast,BD0748,BDBlast31,0,7,candidate,train
+BD0793,Blast,BD0793,BDBlast34,0,8,hold,hold
+BD0466,Blast,BD0466,BDBlast14,0,9,candidate,train
+BD0757,Blast,BD0757,BDBlast32,0,10,hold,hold
+BD1171,Blast,BD1168,BDBlast57,0,11,candidate,train
+BD0484,Blast,BD0484,BDBlast1,0,12,candidate,validation
+BD0516,Blast,BD0516,BDBlast17,0,13,candidate,train
+BD0826,Blast,BD0826,BDBlast36,0,14,candidate,train
+BD0229,Blast,BD0229,BDBlast80,0,15,candidate,validation
+BD0381,Blast,BD0381,BDBlast9,0,16,candidate,train
+BD0026,Blast,BD0026,BDBlast67,0,17,hold,hold
+BD0571,Blast,BD0571,BDBlast21,0,18,candidate,train
+BD0410,Blast,BD0410,BDBlast11,0,19,candidate,validation
+BD0794,Blast,BD0794,BDBlast34,0,20,hold,hold
+BD0689,Blast,BD0689,BDBlast28,0,21,candidate,train
+BD0972,Blast,BD0972,BDBlast4,0,22,hold,hold
+BD0698,Blast,BD0698,BDBlast28,0,23,candidate,train
+BD0818,Blast,BD0818,BDBlast35,0,24,candidate,train
+BD0953,Blast,BD0953,BDBlast44,0,25,candidate,train
+BD0942,Blast,BD0941,BDBlast43,0,26,hold,hold
+BD1072,Blast,BD1072,BDBlast5,0,27,candidate,train
+BD1217,Blast,BD1217,BDBlast5,0,28,candidate,train
+BD0721,Blast,BD0721,BDBlast30,0,29,candidate,validation
+BD1037,Blast,BD1036,BDBlast49,0,30,candidate,train
+BD0492,Blast,BD0492,BDBlast16,0,31,candidate,train
+BD0531,Blast,BD0531,BDBlast18,0,32,candidate,train
+BD0770,Blast,BD0770,BDBlast33,0,33,hold,hold
+BD0788,Blast,BD0788,BDBlast34,0,34,hold,hold
+BD0884,Blast,BD0884,BDBlast3,0,35,candidate,train
+BD0828,Blast,BD0828,BDBlast3,0,36,candidate,train
+BD1220,Blast,BD1220,BDBlast60,0,37,candidate,train
+BD0605,Blast,BD0605,BDBlast23,0,38,candidate,train
+BD0832,Blast,BD0832,BDBlast36,0,39,candidate,train
+BD1018,Blast,BD1015,BDBlast47,0,40,hold,hold
+BD0991,Blast,BD0991,BDBlast46,0,41,hold,hold
+BD0416,Blast,BD0416,BDBlast11,0,42,candidate,validation
+BD0795,Blast,BD0795,BDBlast3,0,43,candidate,train
+BD0460,Blast,BD0460,BDBlast14,0,44,candidate,train
+BD0549,Blast,BD0549,BDBlast19,0,45,candidate,train
+BD0070,Blast,BD0070,BDBlast70,0,46,candidate,train
+BD0908,Blast,BD0907,BDBlast41,0,47,candidate,train
+BD0929,Blast,BD0929,BDBlast42,0,48,candidate,train
+BD0618,Blast,BD0618,BDBlast23,0,49,candidate,train
+BD0213,Blast,BD0213,BDBlast7,0,50,candidate,train
+BD0951,Blast,BD0951,BDBlast43,0,51,hold,hold
+BD0657,Blast,BD0657,BDBlast26,0,52,candidate,validation
+BD0987,Blast,BD0987,BDBlast46,0,53,hold,hold
+BD0430,Blast,BD0430,BDBlast12,0,54,candidate,train
+BD0487,Blast,BD0487,BDBlast16,0,55,hold,hold
+BD0766,Blast,BD0766,BDBlast32,0,56,hold,hold
+BD1250,Blast,BD1250,BDBlast6,0,57,candidate,validation
+BD0963,Blast,BD0963,BDBlast44,0,58,candidate,train
+BD0468,Blast,BD0468,BDBlast14,0,59,candidate,train
+BD0382,Blast,BD0382,BDBlast9,0,60,candidate,train
+BD1305,Blast,BD1305,BDBlast6,0,61,candidate,validation
+BD0490,Blast,BD0490,BDBlast16,0,62,candidate,train
+BD0122,Blast,BD0122,BDBlast73,0,63,hold,hold
+BD0554,Blast,BD0554,BDBlast20,0,64,hold,hold
+BD1061,Blast,BD1061,BDBlast5,0,65,candidate,train
+BD0574,Blast,BD0574,BDBlast21,0,66,candidate,train
+BD0703,Blast,BD0703,BDBlast29,0,67,candidate,train
+BD0739,Blast,BD0739,BDBlast3,0,68,candidate,train
+BD0753,Blast,BD0753,BDBlast32,0,69,candidate,train
+BD0502,Blast,BD0502,BDBlast17,0,70,candidate,train
+BD0776,Blast,BD0776,BDBlast33,0,71,candidate,train
+BD0445,Blast,BD0445,BDBlast13,0,72,candidate,train
+BD0423,Blast,BD0423,BDBlast12,0,73,candidate,train
+BD0799,Blast,BD0799,BDBlast34,0,74,candidate,train
+BD0741,Blast,BD0741,BDBlast31,0,75,hold,hold
+BD0407,Blast,BD0407,BDBlast11,0,76,candidate,validation
+BD0366,Blast,BD0366,BDBlast8,0,77,candidate,train
+BD0125,Blast,BD0125,BDBlast7,0,78,hold,hold
+BD0774,Blast,BD0774,BDBlast33,0,79,hold,hold
+BD0587,Blast,BD0587,BDBlast22,0,80,candidate,train
+BD1261,Blast,BD1261,BDBlast6,0,81,candidate,validation
+BD0438,Blast,BD0438,BDBlast13,0,82,candidate,train
+BD0451,Blast,BD0451,BDBlast1,0,83,candidate,validation
+BD0118,Blast,BD0104,BDBlast73,0,84,hold,hold
+BD1012,Blast,BD1012,BDBlast47,0,85,hold,hold
+BD0377,Blast,BD0377,BDBlast9,0,86,candidate,train
+BD0612,Blast,BD0612,BDBlast23,0,87,candidate,train
+BD0455,Blast,BD0455,BDBlast14,0,88,candidate,train
+BD0373,Blast,BD0373,BDBlast0,0,89,candidate,validation
+BD1148,Blast,BD1148,BDBlast55,0,90,hold,hold
+BD0147,Blast,BD0147,BDBlast7,0,91,candidate,train
+BD0662,Blast,BD0662,BDBlast2,0,92,candidate,train
+BD0422,Blast,BD0422,BDBlast12,0,93,candidate,train
+BD0642,Blast,BD0642,BDBlast25,0,94,candidate,train
+BD0489,Blast,BD0489,BDBlast16,0,95,hold,hold
+BD1213,Blast,BD1213,BDBlast59,0,96,hold,hold
+BD0840,Blast,BD0840,BDBlast37,0,97,hold,hold
+BD0760,Blast,BD0760,BDBlast32,0,98,candidate,train
+BD1206,Blast,BD1206,BDBlast59,0,99,hold,hold
+BD0564,Blast,BD0564,BDBlast20,0,100,candidate,train
+BD0398,Blast,BD0398,BDBlast10,0,101,candidate,validation
+BD0946,Blast,BD0946,BDBlast43,0,102,hold,hold
+BD0754,Blast,BD0754,BDBlast32,0,103,candidate,train
+BD0989,Blast,BD0989,BDBlast46,0,104,hold,hold
+BD0388,Blast,BD0388,BDBlast10,0,105,candidate,validation
+BD0682,Blast,BD0682,BDBlast27,0,106,candidate,train
+BD0767,Blast,BD0767,BDBlast32,0,107,candidate,train
+BD0691,Blast,BD0691,BDBlast28,0,108,hold,hold
+BD0638,Blast,BD0638,BDBlast25,0,109,candidate,train
+BD0367,Blast,BD0367,BDBlast8,0,110,candidate,train
+BD0047,Blast,BD0047,BDBlast6,0,111,candidate,validation
+BD0664,Blast,BD0664,BDBlast26,0,112,candidate,validation
+BD0510,Blast,BD0510,BDBlast17,0,113,candidate,train
+BD0711,Blast,BD0711,BDBlast29,0,114,candidate,train
+BD0432,Blast,BD0432,BDBlast12,0,115,candidate,train
+BD0731,Blast,BD0731,BDBlast30,0,116,candidate,validation
+BD0814,Blast,BD0814,BDBlast35,0,117,candidate,train
+BD0024,Blast,BD0007,BDBlast67,0,118,hold,hold
+BD0765,Blast,BD0765,BDBlast32,0,119,candidate,train
+BD2689,Brown spot,BD2689,BDBrown spot17,1,0,hold,hold
+BD1658,Brown spot,BD1658,BDBrown spot86,1,1,candidate,train
+BD2506,Brown spot,BD2506,BDBrown spot13,1,2,candidate,train
+BD3373,Brown spot,BD3373,BDBrown spot58,1,3,candidate,validation
+BD3084,Brown spot,BD3084,BDBrown spot4,1,4,hold,hold
+BD1353,Brown spot,BD1352,BDBrown spot68,1,5,hold,hold
+BD1872,Brown spot,BD1872,BDBrown spot9,1,6,candidate,train
+BD2126,Brown spot,BD2126,BDBrown spot114,1,7,candidate,train
+BD2552,Brown spot,BD2552,BDBrown spot139,1,8,hold,hold
+BD2553,Brown spot,BD2553,BDBrown spot140,1,9,hold,hold
+BD2462,Brown spot,BD2462,BDBrown spot13,1,10,candidate,train
+BD2660,Brown spot,BD2660,BDBrown spot15,1,11,hold,hold
+BD3123,Brown spot,BD3123,BDBrown spot43,1,12,candidate,validation
+BD1597,Brown spot,BD1597,BDBrown spot82,1,13,candidate,train
+BD1700,Brown spot,BD1697,BDBrown spot88,1,14,candidate,train
+BD1735,Brown spot,BD1735,BDBrown spot91,1,15,hold,hold
+BD1473,Brown spot,BD1473,BDBrown spot7,1,16,candidate,train
+BD1531,Brown spot,BD1531,BDBrown spot78,1,17,hold,hold
+BD2083,Brown spot,BD2083,BDBrown spot11,1,18,candidate,train
+BD3134,Brown spot,BD3134,BDBrown spot44,1,19,candidate,train
+BD2403,Brown spot,BD2403,BDBrown spot131,1,20,candidate,validation
+BD2675,Brown spot,BD2674,BDBrown spot16,1,21,candidate,train
+BD2787,Brown spot,BD2787,BDBrown spot23,1,22,candidate,validation
+BD2414,Brown spot,BD2413,BDBrown spot131,1,23,hold,hold
+BD2973,Brown spot,BD2973,BDBrown spot3,1,24,candidate,train
+BD3092,Brown spot,BD3092,BDBrown spot41,1,25,hold,hold
+BD2491,Brown spot,BD2491,BDBrown spot136,1,26,hold,hold
+BD1504,Brown spot,BD1503,BDBrown spot77,1,27,hold,hold
+BD3062,Brown spot,BD3062,BDBrown spot3,1,28,candidate,train
+BD2122,Brown spot,BD2121,BDBrown spot114,1,29,hold,hold
+BD2532,Brown spot,BD2532,BDBrown spot138,1,30,candidate,validation
+BD2434,Brown spot,BD2434,BDBrown spot133,1,31,hold,hold
+BD2372,Brown spot,BD2372,BDBrown spot12,1,32,candidate,train
+BD3298,Brown spot,BD3298,BDBrown spot54,1,33,hold,hold
+BD2841,Brown spot,BD2841,BDBrown spot26,1,34,candidate,train
+BD1585,Brown spot,BD1585,BDBrown spot81,1,35,hold,hold
+BD1849,Brown spot,BD1848,BDBrown spot97,1,36,hold,hold
+BD2386,Brown spot,BD2386,BDBrown spot130,1,37,hold,hold
+BD3183,Brown spot,BD3176,BDBrown spot47,1,38,hold,hold
+BD2645,Brown spot,BD2645,BDBrown spot14,1,39,candidate,train
+BD3434,Brown spot,BD3434,BDBrown spot62,1,40,hold,hold
+BD2746,Brown spot,BD2746,BDBrown spot20,1,41,candidate,train
+BD1739,Brown spot,BD1739,BDBrown spot9,1,42,candidate,train
+BD2833,Brown spot,BD2833,BDBrown spot26,1,43,candidate,train
+BD3393,Brown spot,BD3393,BDBrown spot59,1,44,hold,hold
+BD2340,Brown spot,BD2340,BDBrown spot127,1,45,hold,hold
+BD2381,Brown spot,BD2379,BDBrown spot129,1,46,candidate,validation
+BD3178,Brown spot,BD3177,BDBrown spot46,1,47,hold,hold
+BD3136,Brown spot,BD3136,BDBrown spot44,1,48,hold,hold
+BD1398,Brown spot,BD1398,BDBrown spot70,1,49,hold,hold
+BD1368,Brown spot,BD1368,BDBrown spot68,1,50,hold,hold
+BD1610,Brown spot,BD1610,BDBrown spot83,1,51,candidate,train
+BD2603,Brown spot,BD2603,BDBrown spot143,1,52,hold,hold
+BD2926,Brown spot,BD2926,BDBrown spot31,1,53,candidate,train
+BD1631,Brown spot,BD1631,BDBrown spot84,1,54,candidate,train
+BD3339,Brown spot,BD3339,BDBrown spot5,1,55,candidate,validation
+BD3064,Brown spot,BD3064,BDBrown spot40,1,56,candidate,train
+BD3191,Brown spot,BD3191,BDBrown spot47,1,57,hold,hold
+BD2921,Brown spot,BD2921,BDBrown spot31,1,58,candidate,train
+BD1373,Brown spot,BD1373,BDBrown spot6,1,59,candidate,train
+BD1637,Brown spot,BD1635,BDBrown spot85,1,60,hold,hold
+BD1774,Brown spot,BD1771,BDBrown spot93,1,61,candidate,validation
+BD2028,Brown spot,BD2028,BDBrown spot10,1,62,candidate,train
+BD3195,Brown spot,BD3195,BDBrown spot4,1,63,candidate,train
+BD1871,Brown spot,BD1871,BDBrown spot99,1,64,candidate,train
+BD2788,Brown spot,BD2788,BDBrown spot23,1,65,hold,hold
+BD1508,Brown spot,BD1508,BDBrown spot77,1,66,hold,hold
+BD2721,Brown spot,BD2721,BDBrown spot19,1,67,candidate,train
+BD1543,Brown spot,BD1543,BDBrown spot79,1,68,candidate,train
+BD2808,Brown spot,BD2808,BDBrown spot24,1,69,candidate,train
+BD2891,Brown spot,BD2891,BDBrown spot29,1,70,candidate,train
+BD1412,Brown spot,BD1409,BDBrown spot71,1,71,candidate,train
+BD2806,Brown spot,BD2806,BDBrown spot2,1,72,candidate,train
+BD2914,Brown spot,BD2914,BDBrown spot31,1,73,hold,hold
+BD3061,Brown spot,BD3061,BDBrown spot0,1,74,candidate,train
+BD1481,Brown spot,BD1481,BDBrown spot75,1,75,hold,hold
+BD2867,Brown spot,BD2867,BDBrown spot28,1,76,candidate,validation
+BD1879,Brown spot,BD1879,BDBrown spot99,1,77,candidate,train
+BD2775,Brown spot,BD2775,BDBrown spot22,1,78,candidate,train
+BD3418,Brown spot,BD3418,BDBrown spot61,1,79,hold,hold
+BD2928,Brown spot,BD2928,BDBrown spot3,1,80,candidate,train
+BD2831,Brown spot,BD2831,BDBrown spot26,1,81,candidate,train
+BD1760,Brown spot,BD1744,BDBrown spot92,1,82,hold,hold
+BD2339,Brown spot,BD2339,BDBrown spot12,1,83,candidate,train
+BD2331,Brown spot,BD2331,BDBrown spot126,1,84,hold,hold
+BD3135,Brown spot,BD3135,BDBrown spot44,1,85,hold,hold
+BD2665,Brown spot,BD2665,BDBrown spot16,1,86,candidate,train
+BD2997,Brown spot,BD2997,BDBrown spot36,1,87,candidate,train
+BD2209,Brown spot,BD2209,BDBrown spot119,1,88,candidate,train
+BD2617,Brown spot,BD2617,BDBrown spot14,1,89,candidate,train
+BD2761,Brown spot,BD2761,BDBrown spot21,1,90,candidate,train
+BD3346,Brown spot,BD3346,BDBrown spot57,1,91,candidate,train
+BD2652,Brown spot,BD2652,BDBrown spot15,1,92,candidate,validation
+BD3396,Brown spot,BD3396,BDBrown spot59,1,93,hold,hold
+BD2677,Brown spot,BD2677,BDBrown spot16,1,94,hold,hold
+BD3198,Brown spot,BD3198,BDBrown spot48,1,95,hold,hold
+BD1539,Brown spot,BD1539,BDBrown spot7,1,96,candidate,train
+BD1852,Brown spot,BD1851,BDBrown spot98,1,97,candidate,validation
+BD2968,Brown spot,BD2968,BDBrown spot34,1,98,candidate,train
+BD2411,Brown spot,BD2411,BDBrown spot131,1,99,hold,hold
+BD1775,Brown spot,BD1775,BDBrown spot93,1,100,hold,hold
+BD2978,Brown spot,BD2978,BDBrown spot34,1,101,candidate,train
+BD3200,Brown spot,BD3200,BDBrown spot48,1,102,candidate,train
+BD3293,Brown spot,BD3293,BDBrown spot53,1,103,candidate,train
+BD2530,Brown spot,BD2530,BDBrown spot138,1,104,hold,hold
+BD1898,Brown spot,BD1898,BDBrown spot100,1,105,hold,hold
+BD1523,Brown spot,BD1523,BDBrown spot78,1,106,candidate,train
+BD3380,Brown spot,BD3380,BDBrown spot59,1,107,candidate,validation
+BD2798,Brown spot,BD2798,BDBrown spot24,1,108,candidate,train
+BD2792,Brown spot,BD2792,BDBrown spot23,1,109,candidate,validation
+BD2991,Brown spot,BD2991,BDBrown spot35,1,110,candidate,train
+BD3241,Brown spot,BD3241,BDBrown spot50,1,111,candidate,validation
+BD2763,Brown spot,BD2763,BDBrown spot21,1,112,candidate,train
+BD2093,Brown spot,BD2093,BDBrown spot112,1,113,candidate,train
+BD2738,Brown spot,BD2738,BDBrown spot20,1,114,candidate,train
+BD2725,Brown spot,BD2725,BDBrown spot19,1,115,candidate,train
+BD3094,Brown spot,BD3094,BDBrown spot41,1,116,hold,hold
+BD3044,Brown spot,BD3044,BDBrown spot38,1,117,candidate,train
+BD3068,Brown spot,BD3068,BDBrown spot40,1,118,hold,hold
+BD2454,Brown spot,BD2454,BDBrown spot134,1,119,candidate,train
+BD5259,Leaf smut,BD5259,BDLeaf smut17,2,0,candidate,train
+BD5269,Leaf smut,BD5269,BDLeaf smut1,2,1,hold,hold
+BD5239,Leaf smut,BD5239,BDLeaf smut16,2,2,candidate,train
+BD5487,Leaf smut,BD5487,BDLeaf smut31,2,3,candidate,train
+BD5311,Leaf smut,BD5311,BDLeaf smut20,2,4,hold,hold
+BD5124,Leaf smut,BD5124,BDLeaf smut9,2,5,candidate,train
+BD5164,Leaf smut,BD5164,BDLeaf smut11,2,6,candidate,train
+BD5595,Leaf smut,BD5595,BDLeaf smut37,2,7,candidate,validation
+BD5325,Leaf smut,BD5325,BDLeaf smut2,2,8,candidate,validation
+BD5292,Leaf smut,BD5292,BDLeaf smut19,2,9,candidate,train
+BD5278,Leaf smut,BD5278,BDLeaf smut18,2,10,candidate,validation
+BD5686,Leaf smut,BD5685,BDLeaf smut42,2,11,candidate,train
+BD5112,Leaf smut,BD5112,BDLeaf smut8,2,12,candidate,train
+BD5467,Leaf smut,BD5467,BDLeaf smut29,2,13,hold,hold
+BD5099,Leaf smut,BD5099,BDLeaf smut7,2,14,candidate,train
+BD5645,Leaf smut,BD5643,BDLeaf smut40,2,15,candidate,train
+BD5434,Leaf smut,BD5434,BDLeaf smut27,2,16,hold,hold
+BD5128,Leaf smut,BD5128,BDLeaf smut9,2,17,candidate,train
+BD5323,Leaf smut,BD5323,BDLeaf smut21,2,18,hold,hold
+BD5280,Leaf smut,BD5280,BDLeaf smut1,2,19,hold,hold
+BD5474,Leaf smut,BD5463,BDLeaf smut30,2,20,hold,hold
+BD5748,Leaf smut,BD5748,BDLeaf smut46,2,21,hold,hold
+BD5131,Leaf smut,BD5131,BDLeaf smut9,2,22,candidate,train
+BD5376,Leaf smut,BD5376,BDLeaf smut24,2,23,hold,hold
+BD5482,Leaf smut,BD5482,BDLeaf smut30,2,24,hold,hold
+BD5105,Leaf smut,BD5105,BDLeaf smut8,2,25,candidate,train
+BD5094,Leaf smut,BD5094,BDLeaf smut7,2,26,candidate,train
+BD5087,Leaf smut,BD5087,BDLeaf smut6,2,27,candidate,train
+BD5095,Leaf smut,BD5095,BDLeaf smut7,2,28,candidate,train
+BD5675,Leaf smut,BD5675,BDLeaf smut42,2,29,candidate,train
+BD5243,Leaf smut,BD5243,BDLeaf smut16,2,30,hold,hold
+BD5263,Leaf smut,BD5263,BDLeaf smut17,2,31,candidate,train
+BD5501,Leaf smut,BD5501,BDLeaf smut31,2,32,hold,hold
+BD5340,Leaf smut,BD5340,BDLeaf smut22,2,33,hold,hold
+BD5206,Leaf smut,BD5206,BDLeaf smut14,2,34,candidate,train
+BD5606,Leaf smut,BD5605,BDLeaf smut38,2,35,hold,hold
+BD5205,Leaf smut,BD5205,BDLeaf smut14,2,36,candidate,train
+BD5668,Leaf smut,BD5668,BDLeaf smut41,2,37,candidate,train
+BD5708,Leaf smut,BD5708,BDLeaf smut44,2,38,hold,hold
+BD5152,Leaf smut,BD5152,BDLeaf smut10,2,39,candidate,validation
+BD5654,Leaf smut,BD5654,BDLeaf smut41,2,40,candidate,train
+BD5149,Leaf smut,BD5149,BDLeaf smut10,2,41,candidate,validation
+BD5158,Leaf smut,BD5158,BDLeaf smut1,2,42,candidate,train
+BD5559,Leaf smut,BD5555,BDLeaf smut35,2,43,candidate,train
+BD5283,Leaf smut,BD5283,BDLeaf smut18,2,44,candidate,validation
+BD5120,Leaf smut,BD5120,BDLeaf smut8,2,45,candidate,train
+BD5331,Leaf smut,BD5331,BDLeaf smut21,2,46,hold,hold
+BD5304,Leaf smut,BD5304,BDLeaf smut19,2,47,candidate,train
+BD5472,Leaf smut,BD5464,BDLeaf smut30,2,48,hold,hold
+BD5291,Leaf smut,BD5291,BDLeaf smut1,2,49,candidate,train
+BD5210,Leaf smut,BD5210,BDLeaf smut14,2,50,candidate,train
+BD5636,Leaf smut,BD5636,BDLeaf smut3,2,51,candidate,train
+BD5258,Leaf smut,BD5258,BDLeaf smut1,2,52,candidate,train
+BD5350,Leaf smut,BD5350,BDLeaf smut22,2,53,hold,hold
+BD5593,Leaf smut,BD5592,BDLeaf smut37,2,54,candidate,validation
+BD5508,Leaf smut,BD5508,BDLeaf smut32,2,55,hold,hold
+BD5287,Leaf smut,BD5287,BDLeaf smut19,2,56,candidate,train
+BD5716,Leaf smut,BD5716,BDLeaf smut44,2,57,hold,hold
+BD5786,Leaf smut,BD5786,BDLeaf smut5,2,58,candidate,train
+BD5320,Leaf smut,BD5320,BDLeaf smut20,2,59,candidate,train
+BD5155,Leaf smut,BD5155,BDLeaf smut11,2,60,candidate,train
+BD5163,Leaf smut,BD5163,BDLeaf smut11,2,61,hold,hold
+BD5359,Leaf smut,BD5359,BDLeaf smut23,2,62,hold,hold
+BD5745,Leaf smut,BD5745,BDLeaf smut46,2,63,hold,hold
+BD5257,Leaf smut,BD5257,BDLeaf smut17,2,64,candidate,train
+BD5143,Leaf smut,BD5143,BDLeaf smut10,2,65,candidate,validation
+BD5217,Leaf smut,BD5217,BDLeaf smut14,2,66,candidate,train
+BD5635,Leaf smut,BD5635,BDLeaf smut0,2,67,candidate,validation
+BD5513,Leaf smut,BD5513,BDLeaf smut3,2,68,candidate,train
+BD5380,Leaf smut,BD5380,BDLeaf smut2,2,69,hold,hold
+BD5202,Leaf smut,BD5202,BDLeaf smut13,2,70,candidate,train
+BD5330,Leaf smut,BD5330,BDLeaf smut21,2,71,hold,hold
+BD5724,Leaf smut,BD5724,BDLeaf smut4,2,72,candidate,train
+BD5238,Leaf smut,BD5238,BDLeaf smut16,2,73,candidate,train
+BD5117,Leaf smut,BD5117,BDLeaf smut8,2,74,candidate,train
+BD5337,Leaf smut,BD5337,BDLeaf smut21,2,75,hold,hold
+BD5358,Leaf smut,BD5358,BDLeaf smut2,2,76,candidate,validation
+BD5111,Leaf smut,BD5111,BDLeaf smut8,2,77,candidate,train
+BD5119,Leaf smut,BD5119,BDLeaf smut8,2,78,candidate,train
+BD5787,Leaf smut,BD5787,BDLeaf smut5,2,79,candidate,train
+BD5318,Leaf smut,BD5318,BDLeaf smut20,2,80,candidate,train
+BD5293,Leaf smut,BD5293,BDLeaf smut19,2,81,candidate,train
+BD5758,Leaf smut,BD5758,BDLeaf smut4,2,82,hold,hold
+BD5182,Leaf smut,BD5182,BDLeaf smut12,2,83,candidate,train
+BD5489,Leaf smut,BD5489,BDLeaf smut31,2,84,candidate,train
+BD5797,Leaf smut,BD5797,BDLeaf smut6,2,85,candidate,train
+BD5781,Leaf smut,BD5781,BDLeaf smut5,2,86,hold,hold
+BD5108,Leaf smut,BD5108,BDLeaf smut8,2,87,candidate,train
+BD5264,Leaf smut,BD5264,BDLeaf smut17,2,88,candidate,train
+BD5476,Leaf smut,BD5462,BDLeaf smut30,2,89,hold,hold
+BD5317,Leaf smut,BD5317,BDLeaf smut20,2,90,candidate,train
+BD5473,Leaf smut,BD5473,BDLeaf smut30,2,91,hold,hold
+BD5232,Leaf smut,BD5232,BDLeaf smut15,2,92,candidate,validation
+BD5375,Leaf smut,BD5375,BDLeaf smut24,2,93,hold,hold
+BD5281,Leaf smut,BD5281,BDLeaf smut18,2,94,candidate,validation
+BD5184,Leaf smut,BD5184,BDLeaf smut12,2,95,candidate,train
+BD5524,Leaf smut,BD5524,BDLeaf smut0,2,96,candidate,validation
+BD5443,Leaf smut,BD5443,BDLeaf smut28,2,97,hold,hold
+BD5254,Leaf smut,BD5254,BDLeaf smut17,2,98,candidate,train
+BD5153,Leaf smut,BD5153,BDLeaf smut10,2,99,candidate,validation
+BD5449,Leaf smut,BD5449,BDLeaf smut28,2,100,candidate,train
+BD5285,Leaf smut,BD5285,BDLeaf smut18,2,101,candidate,validation
+BD5284,Leaf smut,BD5284,BDLeaf smut18,2,102,candidate,validation
+BD5536,Leaf smut,BD5536,BDLeaf smut3,2,103,candidate,train
+BD5354,Leaf smut,BD5354,BDLeaf smut23,2,104,hold,hold
+BD5694,Leaf smut,BD5694,BDLeaf smut43,2,105,hold,hold
+BD5227,Leaf smut,BD5227,BDLeaf smut15,2,106,candidate,validation
+BD5480,Leaf smut,BD5469,BDLeaf smut3,2,107,hold,hold
+BD5135,Leaf smut,BD5135,BDLeaf smut9,2,108,candidate,train
+BD5166,Leaf smut,BD5166,BDLeaf smut11,2,109,candidate,train
+BD5600,Leaf smut,BD5600,BDLeaf smut37,2,110,hold,hold
+BD5101,Leaf smut,BD5101,BDLeaf smut7,2,111,candidate,train
+BD5228,Leaf smut,BD5228,BDLeaf smut15,2,112,candidate,validation
+BD5367,Leaf smut,BD5367,BDLeaf smut23,2,113,hold,hold
+BD5114,Leaf smut,BD5103,BDLeaf smut0,2,114,candidate,validation
+BD5249,Leaf smut,BD5249,BDLeaf smut16,2,115,candidate,train
+BD5444,Leaf smut,BD5444,BDLeaf smut28,2,116,hold,hold
+BD5195,Leaf smut,BD5195,BDLeaf smut13,2,117,candidate,train
+BD5680,Leaf smut,BD5680,BDLeaf smut4,2,118,hold,hold
+BD5207,Leaf smut,BD5207,BDLeaf smut14,2,119,candidate,train
+BD6503,Rice Tungro,BD6503,BDRice Tungro108,3,0,hold,hold
+BD7844,Rice Tungro,BD7844,BDRice Tungro54,3,1,candidate,train
+BD7399,Rice Tungro,BD7399,BDRice Tungro27,3,2,candidate,validation
+BD7289,Rice Tungro,BD7289,BDRice Tungro20,3,3,candidate,validation
+BD7324,Rice Tungro,BD7324,BDRice Tungro23,3,4,hold,hold
+BD7519,Rice Tungro,BD7519,BDRice Tungro34,3,5,hold,hold
+BD7714,Rice Tungro,BD7714,BDRice Tungro46,3,6,candidate,train
+BD7554,Rice Tungro,BD7554,BDRice Tungro36,3,7,candidate,train
+BD7489,Rice Tungro,BD7489,BDRice Tungro33,3,8,candidate,train
+BD7461,Rice Tungro,BD7461,BDRice Tungro31,3,9,candidate,train
+BD6782,Rice Tungro,BD6782,BDRice Tungro12,3,10,candidate,train
+BD7169,Rice Tungro,BD7169,BDRice Tungro148,3,11,hold,hold
+BD7952,Rice Tungro,BD7952,BDRice Tungro60,3,12,hold,hold
+BD7904,Rice Tungro,BD7904,BDRice Tungro5,3,13,hold,hold
+BD7392,Rice Tungro,BD7392,BDRice Tungro27,3,14,candidate,validation
+BD7601,Rice Tungro,BD7601,BDRice Tungro39,3,15,candidate,train
+BD8021,Rice Tungro,BD8021,BDRice Tungro64,3,16,hold,hold
+BD7647,Rice Tungro,BD7647,BDRice Tungro42,3,17,hold,hold
+BD7537,Rice Tungro,BD7537,BDRice Tungro35,3,18,candidate,train
+BD7662,Rice Tungro,BD7662,BDRice Tungro43,3,19,hold,hold
+BD7266,Rice Tungro,BD7266,BDRice Tungro19,3,20,hold,hold
+BD7225,Rice Tungro,BD7225,BDRice Tungro17,3,21,candidate,train
+BD5952,Rice Tungro,BD5952,BDRice Tungro75,3,22,candidate,train
+BD7612,Rice Tungro,BD7611,BDRice Tungro40,3,23,candidate,train
+BD7431,Rice Tungro,BD7431,BDRice Tungro29,3,24,candidate,train
+BD7778,Rice Tungro,BD7778,BDRice Tungro50,3,25,candidate,train
+BD7807,Rice Tungro,BD7807,BDRice Tungro52,3,26,candidate,validation
+BD7999,Rice Tungro,BD7999,BDRice Tungro63,3,27,hold,hold
+BD7344,Rice Tungro,BD7344,BDRice Tungro24,3,28,hold,hold
+BD7880,Rice Tungro,BD7880,BDRice Tungro56,3,29,candidate,train
+BD7742,Rice Tungro,BD7742,BDRice Tungro48,3,30,candidate,validation
+BD6152,Rice Tungro,BD6152,BDRice Tungro87,3,31,hold,hold
+BD7575,Rice Tungro,BD7575,BDRice Tungro38,3,32,candidate,train
+BD6372,Rice Tungro,BD6372,BDRice Tungro10,3,33,candidate,train
+BD6469,Rice Tungro,BD6465,BDRice Tungro106,3,34,candidate,train
+BD6471,Rice Tungro,BD6471,BDRice Tungro1,3,35,candidate,train
+BD7270,Rice Tungro,BD7270,BDRice Tungro19,3,36,candidate,train
+BD6065,Rice Tungro,BD6065,BDRice Tungro82,3,37,hold,hold
+BD6728,Rice Tungro,BD6728,BDRice Tungro121,3,38,hold,hold
+BD7320,Rice Tungro,BD7320,BDRice Tungro22,3,39,hold,hold
+BD7783,Rice Tungro,BD7783,BDRice Tungro50,3,40,candidate,train
+BD7626,Rice Tungro,BD7626,BDRice Tungro41,3,41,candidate,train
+BD5814,Rice Tungro,BD5812,BDRice Tungro67,3,42,candidate,train
+BD7242,Rice Tungro,BD7242,BDRice Tungro18,3,43,candidate,train
+BD7353,Rice Tungro,BD7353,BDRice Tungro24,3,44,candidate,train
+BD6600,Rice Tungro,BD6598,BDRice Tungro114,3,45,hold,hold
+BD6754,Rice Tungro,BD6754,BDRice Tungro123,3,46,candidate,train
+BD5914,Rice Tungro,BD5914,BDRice Tungro73,3,47,candidate,validation
+BD6162,Rice Tungro,BD6162,BDRice Tungro87,3,48,candidate,validation
+BD5931,Rice Tungro,BD5931,BDRice Tungro74,3,49,hold,hold
+BD7769,Rice Tungro,BD7769,BDRice Tungro49,3,50,candidate,validation
+BD7330,Rice Tungro,BD7330,BDRice Tungro23,3,51,candidate,train
+BD7819,Rice Tungro,BD7819,BDRice Tungro52,3,52,candidate,validation
+BD6771,Rice Tungro,BD6771,BDRice Tungro12,3,53,candidate,train
+BD7831,Rice Tungro,BD7831,BDRice Tungro53,3,54,candidate,train
+BD7223,Rice Tungro,BD7223,BDRice Tungro17,3,55,hold,hold
+BD7525,Rice Tungro,BD7525,BDRice Tungro35,3,56,hold,hold
+BD7475,Rice Tungro,BD7475,BDRice Tungro32,3,57,candidate,validation
+BD5869,Rice Tungro,BD5869,BDRice Tungro70,3,58,candidate,train
+BD6142,Rice Tungro,BD6142,BDRice Tungro86,3,59,candidate,train
+BD7389,Rice Tungro,BD7389,BDRice Tungro26,3,60,candidate,train
+BD7731,Rice Tungro,BD7731,BDRice Tungro47,3,61,candidate,train
+BD6735,Rice Tungro,BD6735,BDRice Tungro122,3,62,candidate,train
+BD7291,Rice Tungro,BD7291,BDRice Tungro21,3,63,candidate,train
+BD6177,Rice Tungro,BD6176,BDRice Tungro88,3,64,hold,hold
+BD7719,Rice Tungro,BD7719,BDRice Tungro46,3,65,hold,hold
+BD7198,Rice Tungro,BD7198,BDRice Tungro15,3,66,hold,hold
+BD7608,Rice Tungro,BD7608,BDRice Tungro40,3,67,candidate,train
+BD7372,Rice Tungro,BD7372,BDRice Tungro25,3,68,candidate,train
+BD7359,Rice Tungro,BD7359,BDRice Tungro25,3,69,candidate,train
+BD6127,Rice Tungro,BD6127,BDRice Tungro8,3,70,hold,hold
+BD8038,Rice Tungro,BD8038,BDRice Tungro65,3,71,candidate,validation
+BD8014,Rice Tungro,BD8014,BDRice Tungro64,3,72,candidate,train
+BD7539,Rice Tungro,BD7539,BDRice Tungro35,3,73,candidate,train
+BD5847,Rice Tungro,BD5847,BDRice Tungro69,3,74,hold,hold
+BD7893,Rice Tungro,BD7893,BDRice Tungro5,3,75,candidate,train
+BD7483,Rice Tungro,BD7483,BDRice Tungro32,3,76,candidate,validation
+BD7288,Rice Tungro,BD7288,BDRice Tungro20,3,77,hold,hold
+BD8004,Rice Tungro,BD8004,BDRice Tungro6,3,78,candidate,train
+BD6424,Rice Tungro,BD6424,BDRice Tungro103,3,79,candidate,validation
+BD7688,Rice Tungro,BD7688,BDRice Tungro44,3,80,hold,hold
+BD7902,Rice Tungro,BD7902,BDRice Tungro57,3,81,hold,hold
+BD7842,Rice Tungro,BD7842,BDRice Tungro54,3,82,hold,hold
+BD7613,Rice Tungro,BD7613,BDRice Tungro40,3,83,hold,hold
+BD7105,Rice Tungro,BD7105,BDRice Tungro14,3,84,candidate,train
+BD6207,Rice Tungro,BD6207,BDRice Tungro90,3,85,candidate,train
+BD7411,Rice Tungro,BD7411,BDRice Tungro28,3,86,candidate,train
+BD7716,Rice Tungro,BD7716,BDRice Tungro4,3,87,candidate,train
+BD7684,Rice Tungro,BD7684,BDRice Tungro44,3,88,hold,hold
+BD8008,Rice Tungro,BD8008,BDRice Tungro64,3,89,hold,hold
+RS4855,Rice Tungro,RS4575,RSRice Tungro10,3,90,candidate,train
+RS4716,Rice Tungro,RS4438,RSRice Tungro1,3,91,candidate,train
+RS4785,Rice Tungro,RS4508,RSRice Tungro5,3,92,hold,hold
+RS4820,Rice Tungro,RS4540,RSRice Tungro7,3,93,candidate,train
+RS4741,Rice Tungro,RS4464,RSRice Tungro2,3,94,candidate,validation
+RS4898,Rice Tungro,RS4618,RSRice Tungro13,3,95,hold,hold
+RS4824,Rice Tungro,RS4545,RSRice Tungro8,3,96,hold,hold
+RS4755,Rice Tungro,RS4476,RSRice Tungro3,3,97,candidate,validation
+RS4775,Rice Tungro,RS4498,RSRice Tungro4,3,98,candidate,validation
+RS4726,Rice Tungro,RS4449,RSRice Tungro1,3,99,hold,hold
+RS4802,Rice Tungro,RS4483,RSRice Tungro6,3,100,hold,hold
+RS4834,Rice Tungro,RS4556,RSRice Tungro8,3,101,hold,hold
+RS4727,Rice Tungro,RS4450,RSRice Tungro1,3,102,candidate,train
+RS4750,Rice Tungro,RS4470,RSRice Tungro3,3,103,hold,hold
+RS4720,Rice Tungro,RS4440,RSRice Tungro1,3,104,hold,hold
+RS4743,Rice Tungro,RS4466,RSRice Tungro2,3,105,hold,hold
+RS4849,Rice Tungro,RS4514,RSRice Tungro9,3,106,hold,hold
+RS4780,Rice Tungro,RS4500,RSRice Tungro5,3,107,candidate,train
+RS4735,Rice Tungro,RS4458,RSRice Tungro2,3,108,candidate,validation
+RS4974,Rice Tungro,RS4694,RSRice Tungro18,3,109,candidate,train
+RS4911,Rice Tungro,RS4630,RSRice Tungro14,3,110,hold,hold
+RS4951,Rice Tungro,RS4674,RSRice Tungro16,3,111,hold,hold
+RS4724,Rice Tungro,RS4446,RSRice Tungro1,3,112,candidate,train
+RS4948,Rice Tungro,RS4664,RSRice Tungro16,3,113,candidate,train
+RS4704,Rice Tungro,RS4427,RSRice Tungro0,3,114,hold,hold
+RS4702,Rice Tungro,RS4424,RSRice Tungro0,3,115,candidate,train
+RS4916,Rice Tungro,RS4636,RSRice Tungro14,3,116,hold,hold
+RS4961,Rice Tungro,RS4680,RSRice Tungro17,3,117,hold,hold
+RS4885,Rice Tungro,RS4430,RSRice Tungro12,3,118,candidate,train
+RS4901,Rice Tungro,RS4624,RSRice Tungro13,3,119,candidate,train
+BD9282,Sheath blight,BD9282,BDSheath blight3,4,0,hold,hold
+BD8729,Sheath blight,BD8729,BDSheath blight107,4,1,hold,hold
+BD8777,Sheath blight,BD8777,BDSheath blight110,4,2,candidate,train
+BD8839,Sheath blight,BD8839,BDSheath blight113,4,3,candidate,train
+BD8123,Sheath blight,BD8123,BDSheath blight71,4,4,hold,hold
+BD9001,Sheath blight,BD9001,BDSheath blight20,4,5,hold,hold
+BD9178,Sheath blight,BD9178,BDSheath blight31,4,6,candidate,validation
+BD9479,Sheath blight,BD9479,BDSheath blight49,4,7,hold,hold
+BD8128,Sheath blight,BD8128,BDSheath blight71,4,8,candidate,train
+BD9544,Sheath blight,BD9544,BDSheath blight53,4,9,candidate,train
+BD9519,Sheath blight,BD9519,BDSheath blight51,4,10,hold,hold
+BD9411,Sheath blight,BD9411,BDSheath blight45,4,11,candidate,train
+BD9701,Sheath blight,BD9701,BDSheath blight62,4,12,candidate,validation
+BD9395,Sheath blight,BD9395,BDSheath blight44,4,13,candidate,train
+BD9453,Sheath blight,BD9452,BDSheath blight47,4,14,candidate,train
+BD9604,Sheath blight,BD9604,BDSheath blight5,4,15,candidate,train
+BD9306,Sheath blight,BD9306,BDSheath blight38,4,16,hold,hold
+BD8873,Sheath blight,BD8873,BDSheath blight12,4,17,candidate,train
+BD8389,Sheath blight,BD8389,BDSheath blight86,4,18,candidate,validation
+BD8241,Sheath blight,BD8241,BDSheath blight78,4,19,candidate,train
+BD9261,Sheath blight,BD9261,BDSheath blight35,4,20,candidate,validation
+BD9195,Sheath blight,BD9195,BDSheath blight32,4,21,hold,hold
+BD9498,Sheath blight,BD9498,BDSheath blight50,4,22,candidate,train
+BD9747,Sheath blight,BD9747,BDSheath blight65,4,23,candidate,train
+BD9307,Sheath blight,BD9307,BDSheath blight38,4,24,hold,hold
+BD9310,Sheath blight,BD9310,BDSheath blight38,4,25,hold,hold
+BD9324,Sheath blight,BD9324,BDSheath blight39,4,26,candidate,train
+BD8835,Sheath blight,BD8835,BDSheath blight113,4,27,hold,hold
+BD8374,Sheath blight,BD8374,BDSheath blight86,4,28,candidate,validation
+BD8491,Sheath blight,BD8491,BDSheath blight93,4,29,candidate,train
+BD9115,Sheath blight,BD9115,BDSheath blight27,4,30,candidate,validation
+BD9403,Sheath blight,BD9403,BDSheath blight44,4,31,candidate,train
+BD9665,Sheath blight,BD9665,BDSheath blight60,4,32,candidate,validation
+BD8437,Sheath blight,BD8437,BDSheath blight89,4,33,candidate,train
+BD8193,Sheath blight,BD8193,BDSheath blight75,4,34,candidate,train
+BD8414,Sheath blight,BD8414,BDSheath blight88,4,35,candidate,train
+BD9593,Sheath blight,BD9593,BDSheath blight5,4,36,candidate,train
+BD9272,Sheath blight,BD9272,BDSheath blight36,4,37,candidate,train
+BD9094,Sheath blight,BD9094,BDSheath blight25,4,38,candidate,train
+BD8456,Sheath blight,BD8456,BDSheath blight91,4,39,candidate,train
+BD8744,Sheath blight,BD8744,BDSheath blight108,4,40,hold,hold
+BD9735,Sheath blight,BD9735,BDSheath blight64,4,41,candidate,train
+BD9714,Sheath blight,BD9714,BDSheath blight63,4,42,candidate,validation
+BD9130,Sheath blight,BD9130,BDSheath blight28,4,43,candidate,train
+BD8075,Sheath blight,BD8075,BDSheath blight68,4,44,candidate,train
+BD8074,Sheath blight,BD8074,BDSheath blight68,4,45,candidate,train
+BD8562,Sheath blight,BD8562,BDSheath blight97,4,46,candidate,train
+BD9636,Sheath blight,BD9636,BDSheath blight58,4,47,hold,hold
+BD9197,Sheath blight,BD9197,BDSheath blight32,4,48,hold,hold
+BD9255,Sheath blight,BD9255,BDSheath blight35,4,49,hold,hold
+BD8072,Sheath blight,BD8072,BDSheath blight6,4,50,candidate,validation
+BD9763,Sheath blight,BD9763,BDSheath blight66,4,51,candidate,train
+BD8939,Sheath blight,BD8937,BDSheath blight16,4,52,candidate,train
+BD9586,Sheath blight,BD9586,BDSheath blight55,4,53,candidate,train
+BD8070,Sheath blight,BD8070,BDSheath blight67,4,54,hold,hold
+BD9114,Sheath blight,BD9114,BDSheath blight27,4,55,candidate,validation
+BD9685,Sheath blight,BD9685,BDSheath blight61,4,56,candidate,train
+BD9469,Sheath blight,BD9469,BDSheath blight48,4,57,candidate,train
+BD9607,Sheath blight,BD9607,BDSheath blight56,4,58,candidate,train
+BD8467,Sheath blight,BD8467,BDSheath blight91,4,59,candidate,train
+BD8943,Sheath blight,BD8943,BDSheath blight16,4,60,hold,hold
+BD9646,Sheath blight,BD9646,BDSheath blight59,4,61,candidate,train
+BD9368,Sheath blight,BD9368,BDSheath blight42,4,62,candidate,train
+BD9661,Sheath blight,BD9661,BDSheath blight59,4,63,candidate,train
+BD8483,Sheath blight,BD8483,BDSheath blight92,4,64,candidate,validation
+BD8296,Sheath blight,BD8296,BDSheath blight81,4,65,candidate,train
+BD8064,Sheath blight,BD8064,BDSheath blight67,4,66,candidate,validation
+BD9000,Sheath blight,BD9000,BDSheath blight20,4,67,hold,hold
+BD8433,Sheath blight,BD8433,BDSheath blight89,4,68,candidate,train
+BD9502,Sheath blight,BD9502,BDSheath blight50,4,69,candidate,train
+BD9290,Sheath blight,BD9290,BDSheath blight37,4,70,hold,hold
+BD9510,Sheath blight,BD9510,BDSheath blight50,4,71,candidate,train
+BD9579,Sheath blight,BD9579,BDSheath blight55,4,72,candidate,train
+BD8551,Sheath blight,BD8551,BDSheath blight96,4,73,candidate,train
+BD8660,Sheath blight,BD8660,BDSheath blight10,4,74,candidate,train
+BD8877,Sheath blight,BD8877,BDSheath blight12,4,75,hold,hold
+BD8907,Sheath blight,BD8907,BDSheath blight14,4,76,candidate,train
+BD8392,Sheath blight,BD8392,BDSheath blight87,4,77,candidate,train
+BD8352,Sheath blight,BD8352,BDSheath blight84,4,78,candidate,train
+BD8180,Sheath blight,BD8180,BDSheath blight74,4,79,hold,hold
+BD9325,Sheath blight,BD9325,BDSheath blight39,4,80,hold,hold
+BD9664,Sheath blight,BD9664,BDSheath blight60,4,81,candidate,validation
+BD8946,Sheath blight,BD8946,BDSheath blight17,4,82,candidate,validation
+BD9557,Sheath blight,BD9557,BDSheath blight53,4,83,candidate,train
+BD9681,Sheath blight,BD9681,BDSheath blight61,4,84,candidate,train
+BD8303,Sheath blight,BD8303,BDSheath blight81,4,85,candidate,train
+BD9546,Sheath blight,BD9546,BDSheath blight53,4,86,candidate,train
+BD9291,Sheath blight,BD9291,BDSheath blight37,4,87,hold,hold
+BD9573,Sheath blight,BD9573,BDSheath blight54,4,88,hold,hold
+BD9091,Sheath blight,BD9091,BDSheath blight25,4,89,candidate,train
+BD8782,Sheath blight,BD8782,BDSheath blight11,4,90,candidate,train
+BD9454,Sheath blight,BD9454,BDSheath blight47,4,91,candidate,train
+BD9755,Sheath blight,BD9755,BDSheath blight65,4,92,candidate,train
+BD8884,Sheath blight,BD8884,BDSheath blight13,4,93,candidate,train
+BD8267,Sheath blight,BD8267,BDSheath blight79,4,94,candidate,train
+BD8440,Sheath blight,BD8440,BDSheath blight90,4,95,candidate,train
+BD9293,Sheath blight,BD9293,BDSheath blight3,4,96,hold,hold
+BD8823,Sheath blight,BD8823,BDSheath blight113,4,97,candidate,train
+BD8164,Sheath blight,BD8164,BDSheath blight73,4,98,candidate,validation
+BD9598,Sheath blight,BD9598,BDSheath blight56,4,99,candidate,train
+BD8959,Sheath blight,BD8959,BDSheath blight17,4,100,candidate,validation
+BD9476,Sheath blight,BD9476,BDSheath blight48,4,101,candidate,train
+BD8354,Sheath blight,BD8354,BDSheath blight84,4,102,candidate,train
+BD9294,Sheath blight,BD9294,BDSheath blight37,4,103,hold,hold
+BD9458,Sheath blight,BD9458,BDSheath blight47,4,104,candidate,train
+BD8068,Sheath blight,BD8068,BDSheath blight67,4,105,candidate,validation
+BD9728,Sheath blight,BD9728,BDSheath blight64,4,106,candidate,train
+BD8280,Sheath blight,BD8280,BDSheath blight80,4,107,similar,hold
+BD9467,Sheath blight,BD9467,BDSheath blight48,4,108,candidate,train
+BD8531,Sheath blight,BD8531,BDSheath blight95,4,109,candidate,train
+BD8178,Sheath blight,BD8177,BDSheath blight74,4,110,candidate,train
+BD9592,Sheath blight,BD9592,BDSheath blight55,4,111,hold,hold
+BD8143,Sheath blight,BD8143,BDSheath blight72,4,112,candidate,train
+BD9267,Sheath blight,BD9267,BDSheath blight36,4,113,hold,hold
+BD8928,Sheath blight,BD8926,BDSheath blight15,4,114,candidate,train
+BD9629,Sheath blight,BD9629,BDSheath blight58,4,115,candidate,train
+BD9680,Sheath blight,BD9680,BDSheath blight61,4,116,candidate,train
+BD9744,Sheath blight,BD9744,BDSheath blight65,4,117,candidate,train
+BD9281,Sheath blight,BD9281,BDSheath blight37,4,118,hold,hold
+BD9515,Sheath blight,BD9515,BDSheath blight5,4,119,candidate,train
+BD4770,Healthy,BD4770,BDHealthy4,5,0,candidate,train
+BD4808,Healthy,BD4808,BDHealthy50,5,1,hold,hold
+BD4221,Healthy,BD4221,BDHealthy14,5,2,candidate,train
+BD4253,Healthy,BD4253,BDHealthy16,5,3,candidate,train
+BD4171,Healthy,BD4171,BDHealthy11,5,4,candidate,train
+BD4580,Healthy,BD4580,BDHealthy36,5,5,candidate,train
+BD4545,Healthy,BD4545,BDHealthy34,5,6,candidate,train
+BD4579,Healthy,BD4579,BDHealthy36,5,7,candidate,train
+BD5030,Healthy,BD5030,BDHealthy63,5,8,hold,hold
+BD4481,Healthy,BD4481,BDHealthy3,5,9,candidate,train
+BD3561,Healthy,BD3561,BDHealthy69,5,10,candidate,train
+BD3836,Healthy,BD3836,BDHealthy86,5,11,hold,hold
+BD4417,Healthy,BD4417,BDHealthy26,5,12,candidate,validation
+BD4832,Healthy,BD4832,BDHealthy51,5,13,candidate,train
+BD4864,Healthy,BD4864,BDHealthy53,5,14,hold,hold
+BD4199,Healthy,BD4199,BDHealthy13,5,15,candidate,train
+BD3644,Healthy,BD3644,BDHealthy74,5,16,hold,hold
+BD4705,Healthy,BD4705,BDHealthy44,5,17,candidate,train
+BD3799,Healthy,BD3799,BDHealthy84,5,18,hold,hold
+BD4206,Healthy,BD4206,BDHealthy14,5,19,candidate,train
+BD4486,Healthy,BD4486,BDHealthy30,5,20,candidate,validation
+BD4311,Healthy,BD4311,BDHealthy20,5,21,hold,hold
+BD4174,Healthy,BD4174,BDHealthy12,5,22,candidate,train
+BD5014,Healthy,BD5014,BDHealthy6,5,23,candidate,train
+BD4283,Healthy,BD4283,BDHealthy18,5,24,candidate,train
+BD4865,Healthy,BD4865,BDHealthy53,5,25,candidate,train
+BD4996,Healthy,BD4996,BDHealthy61,5,26,hold,hold
+BD5045,Healthy,BD5045,BDHealthy64,5,27,candidate,validation
+BD3953,Healthy,BD3953,BDHealthy93,5,28,hold,hold
+BD4369,Healthy,BD4369,BDHealthy23,5,29,candidate,train
+BD4816,Healthy,BD4816,BDHealthy50,5,30,candidate,validation
+BD4567,Healthy,BD4567,BDHealthy35,5,31,candidate,train
+BD4163,Healthy,BD4163,BDHealthy11,5,32,candidate,train
+BD4047,Healthy,BD4047,BDHealthy99,5,33,hold,hold
+BD4659,Healthy,BD4659,BDHealthy4,5,34,candidate,train
+BD3511,Healthy,BD3511,BDHealthy66,5,35,hold,hold
+BD3682,Healthy,BD3682,BDHealthy77,5,36,candidate,train
+BD4442,Healthy,BD4442,BDHealthy28,5,37,candidate,train
+BD3788,Healthy,BD3788,BDHealthy83,5,38,candidate,validation
+BD4599,Healthy,BD4599,BDHealthy37,5,39,candidate,validation
+BD4676,Healthy,BD4676,BDHealthy42,5,40,candidate,train
+BD4031,Healthy,BD4030,BDHealthy98,5,41,hold,hold
+BD4072,Healthy,BD4072,BDHealthy100,5,42,hold,hold
+BD4712,Healthy,BD4712,BDHealthy44,5,43,candidate,train
+BD4279,Healthy,BD4279,BDHealthy18,5,44,candidate,train
+BD3794,Healthy,BD3794,BDHealthy83,5,45,hold,hold
+BD3979,Healthy,BD3979,BDHealthy94,5,46,hold,hold
+BD4548,Healthy,BD4548,BDHealthy3,5,47,candidate,train
+BD3540,Healthy,BD3540,BDHealthy6,5,48,candidate,train
+BD3816,Healthy,BD3816,BDHealthy85,5,49,hold,hold
+BD3985,Healthy,BD3985,BDHealthy95,5,50,hold,hold
+BD3975,Healthy,BD3975,BDHealthy94,5,51,hold,hold
+BD4126,Healthy,BD4126,BDHealthy103,5,52,hold,hold
+BD4687,Healthy,BD4687,BDHealthy42,5,53,candidate,train
+BD4274,Healthy,BD4274,BDHealthy18,5,54,candidate,train
+BD4328,Healthy,BD4328,BDHealthy21,5,55,candidate,train
+BD4801,Healthy,BD4801,BDHealthy49,5,56,hold,hold
+BD4696,Healthy,BD4696,BDHealthy43,5,57,candidate,train
+BD4113,Healthy,BD4113,BDHealthy103,5,58,hold,hold
+BD4636,Healthy,BD4636,BDHealthy0,5,59,hold,hold
+BD4289,Healthy,BD4289,BDHealthy19,5,60,candidate,train
+BD4847,Healthy,BD4847,BDHealthy5,5,61,hold,hold
+BD4722,Healthy,BD4722,BDHealthy45,5,62,hold,hold
+BD4612,Healthy,BD4612,BDHealthy38,5,63,candidate,train
+BD4680,Healthy,BD4680,BDHealthy42,5,64,candidate,train
+BD4502,Healthy,BD4502,BDHealthy31,5,65,candidate,train
+BD4355,Healthy,BD4355,BDHealthy23,5,66,candidate,train
+BD4999,Healthy,BD4993,BDHealthy61,5,67,hold,hold
+BD4364,Healthy,BD4364,BDHealthy23,5,68,candidate,train
+BD4936,Healthy,BD4936,BDHealthy5,5,69,candidate,train
+BD4096,Healthy,BD4096,BDHealthy101,5,70,hold,hold
+BD3817,Healthy,BD3817,BDHealthy8,5,71,candidate,validation
+BD4512,Healthy,BD4512,BDHealthy32,5,72,candidate,validation
+BD4032,Healthy,BD4032,BDHealthy98,5,73,hold,hold
+BD4298,Healthy,BD4298,BDHealthy19,5,74,candidate,train
+BD4373,Healthy,BD4373,BDHealthy24,5,75,candidate,train
+BD4295,Healthy,BD4295,BDHealthy19,5,76,candidate,train
+BD4766,Healthy,BD4766,BDHealthy47,5,77,hold,hold
+BD3551,Healthy,BD3551,BDHealthy6,5,78,candidate,train
+BD4870,Healthy,BD4870,BDHealthy5,5,79,candidate,train
+BD4071,Healthy,BD4071,BDHealthy100,5,80,hold,hold
+BD4291,Healthy,BD4291,BDHealthy19,5,81,candidate,train
+BD4010,Healthy,BD4010,BDHealthy96,5,82,hold,hold
+BD4292,Healthy,BD4292,BDHealthy1,5,83,candidate,train
+BD4168,Healthy,BD4168,BDHealthy11,5,84,candidate,train
+BD4697,Healthy,BD4697,BDHealthy43,5,85,candidate,train
+BD3577,Healthy,BD3577,BDHealthy70,5,86,hold,hold
+BD4541,Healthy,BD4541,BDHealthy34,5,87,candidate,train
+BD4763,Healthy,BD4763,BDHealthy47,5,88,hold,hold
+BD3570,Healthy,BD3570,BDHealthy70,5,89,hold,hold
+BD4237,Healthy,BD4237,BDHealthy1,5,90,candidate,train
+BD4067,Healthy,BD4067,BDHealthy100,5,91,hold,hold
+BD3759,Healthy,BD3759,BDHealthy81,5,92,hold,hold
+BD3875,Healthy,BD3874,BDHealthy88,5,93,candidate,train
+BD3802,Healthy,BD3802,BDHealthy84,5,94,hold,hold
+BD4410,Healthy,BD4410,BDHealthy26,5,95,candidate,validation
+BD4804,Healthy,BD4804,BDHealthy49,5,96,hold,hold
+BD3995,Healthy,BD3995,BDHealthy9,5,97,candidate,train
+BD4138,Healthy,BD4138,BDHealthy104,5,98,candidate,train
+BD3973,Healthy,BD3973,BDHealthy9,5,99,candidate,train
+BD4758,Healthy,BD4758,BDHealthy47,5,100,hold,hold
+BD4653,Healthy,BD4653,BDHealthy40,5,101,candidate,train
+BD3987,Healthy,BD3987,BDHealthy95,5,102,hold,hold
+BD4714,Healthy,BD4714,BDHealthy4,5,103,hold,hold
+BD4423,Healthy,BD4423,BDHealthy27,5,104,candidate,validation
+BD3516,Healthy,BD3516,BDHealthy67,5,105,hold,hold
+BD3519,Healthy,BD3519,BDHealthy67,5,106,hold,hold
+BD3506,Healthy,BD3506,BDHealthy0,5,107,hold,hold
+BD3674,Healthy,BD3674,BDHealthy76,5,108,hold,hold
+BD4427,Healthy,BD4427,BDHealthy27,5,109,candidate,validation
+BD4745,Healthy,BD4745,BDHealthy46,5,110,hold,hold
+BD4807,Healthy,BD4807,BDHealthy50,5,111,hold,hold
+BD4839,Healthy,BD4839,BDHealthy52,5,112,hold,hold
+BD3691,Healthy,BD3691,BDHealthy77,5,113,hold,hold
+BD4059,Healthy,BD4059,BDHealthy99,5,114,hold,hold
+BD4692,Healthy,BD4692,BDHealthy4,5,115,candidate,train
+BD3741,Healthy,BD3741,BDHealthy80,5,116,candidate,validation
+BD4148,Healthy,BD4148,BDHealthy1,5,117,candidate,train
+BD3698,Healthy,BD3698,BDHealthy78,5,118,hold,hold
+BD3855,Healthy,BD3855,BDHealthy87,5,119,candidate,train
+RS1265,Bacterial blight,RS0113,RSBacterial blight13,6,0,hold,hold
+RS1201,Bacterial blight,RS0145,RSBacterial blight9,6,1,candidate,train
+RS1300,Bacterial blight,RS0147,RSBacterial blight16,6,2,candidate,train
+RS1205,Bacterial blight,RS0149,RSBacterial blight9,6,3,hold,hold
+RS1209,Bacterial blight,RS0043,RSBacterial blight10,6,4,candidate,validation
+RS1292,Bacterial blight,RS0236,RSBacterial blight15,6,5,candidate,train
+RS1263,Bacterial blight,RS0111,RSBacterial blight13,6,6,hold,hold
+RS1261,Bacterial blight,RS0109,RSBacterial blight13,6,7,candidate,train
+RS1128,Bacterial blight,RS0000,RSBacterial blight4,6,8,hold,hold
+RS1197,Bacterial blight,RS0141,RSBacterial blight9,6,9,candidate,train
+RS1082,Bacterial blight,RS0025,RSBacterial blight1,6,10,hold,hold
+RS1299,Bacterial blight,RS0146,RSBacterial blight16,6,11,hold,hold
+RS1316,Bacterial blight,RS0163,RSBacterial blight17,6,12,candidate,validation
+RS1095,Bacterial blight,RS0039,RSBacterial blight2,6,13,hold,hold
+RS1122,Bacterial blight,RS0066,RSBacterial blight4,6,14,candidate,train
+RS1297,Bacterial blight,RS0144,RSBacterial blight16,6,15,candidate,train
+RS1114,Bacterial blight,RS0057,RSBacterial blight3,6,16,hold,hold
+RS1301,Bacterial blight,RS0245,RSBacterial blight16,6,17,candidate,train
+RS1232,Bacterial blight,RS0006,RSBacterial blight11,6,18,candidate,train
+RS1252,Bacterial blight,RS0027,RSBacterial blight13,6,19,candidate,train
+RS1253,Bacterial blight,RS0101,RSBacterial blight13,6,20,hold,hold
+RS1220,Bacterial blight,RS0164,RSBacterial blight10,6,21,hold,hold
+RS1225,Bacterial blight,RS0073,RSBacterial blight11,6,22,candidate,train
+RS1160,Bacterial blight,RS0031,RSBacterial blight6,6,23,candidate,train
+RS1077,Bacterial blight,RS0020,RSBacterial blight1,6,24,hold,hold
+RS1187,Bacterial blight,RS0131,RSBacterial blight8,6,25,candidate,train
+RS1206,Bacterial blight,RS0150,RSBacterial blight10,6,26,candidate,validation
+RS1161,Bacterial blight,RS0105,RSBacterial blight7,6,27,hold,hold
+RS1067,Bacterial blight,RS0010,RSBacterial blight0,6,28,candidate,validation
+RS1248,Bacterial blight,RS0024,RSBacterial blight12,6,29,candidate,train
+RS1176,Bacterial blight,RS0047,RSBacterial blight8,6,30,hold,hold
+RS1085,Bacterial blight,RS0029,RSBacterial blight1,6,31,candidate,train
+RS1287,Bacterial blight,RS0135,RSBacterial blight15,6,32,hold,hold
+RS1269,Bacterial blight,RS0117,RSBacterial blight14,6,33,candidate,train
+RS1192,Bacterial blight,RS0063,RSBacterial blight9,6,34,hold,hold
+RS1195,Bacterial blight,RS0139,RSBacterial blight9,6,35,hold,hold
+RS1177,Bacterial blight,RS0121,RSBacterial blight8,6,36,candidate,train
+RS1073,Bacterial blight,RS0002,RSBacterial blight1,6,37,hold,hold
+RS1284,Bacterial blight,RS0059,RSBacterial blight15,6,38,candidate,train
+RS1171,Bacterial blight,RS0115,RSBacterial blight7,6,39,candidate,validation
+RS1227,Bacterial blight,RS0075,RSBacterial blight11,6,40,candidate,train
+RS1204,Bacterial blight,RS0148,RSBacterial blight9,6,41,hold,hold
+RS1243,Bacterial blight,RS0091,RSBacterial blight12,6,42,candidate,train
+RS1247,Bacterial blight,RS0095,RSBacterial blight12,6,43,candidate,train
+RS1092,Bacterial blight,RS0035,RSBacterial blight2,6,44,hold,hold
+RS1184,Bacterial blight,RS0055,RSBacterial blight8,6,45,candidate,train
+RS1133,Bacterial blight,RS0077,RSBacterial blight5,6,46,candidate,train
+RS1249,Bacterial blight,RS0097,RSBacterial blight12,6,47,candidate,train
+RS1251,Bacterial blight,RS0099,RSBacterial blight13,6,48,candidate,train
+RS1149,Bacterial blight,RS0093,RSBacterial blight6,6,49,hold,hold
+RS1255,Bacterial blight,RS0103,RSBacterial blight13,6,50,hold,hold
+RS1078,Bacterial blight,RS0022,RSBacterial blight1,6,51,candidate,train
+RS1234,Bacterial blight,RS0008,RSBacterial blight11,6,52,hold,hold
+RS1090,Bacterial blight,RS0033,RSBacterial blight2,6,53,hold,hold
+RS1259,Bacterial blight,RS0107,RSBacterial blight13,6,54,candidate,train
+RS1178,Bacterial blight,RS0049,RSBacterial blight8,6,55,candidate,train
+RS1218,Bacterial blight,RS0053,RSBacterial blight10,6,56,hold,hold
+RS1286,Bacterial blight,RS0061,RSBacterial blight15,6,57,candidate,train
+RS1166,Bacterial blight,RS0037,RSBacterial blight7,6,58,candidate,validation
+RS1285,Bacterial blight,RS0133,RSBacterial blight15,6,59,candidate,train
+RS1296,Bacterial blight,RS0143,RSBacterial blight16,6,60,candidate,train
+RS1222,Bacterial blight,RS0129,RSBacterial blight11,6,61,candidate,train
+RS1207,Bacterial blight,RS0041,RSBacterial blight10,6,62,candidate,validation
+RS1289,Bacterial blight,RS0137,RSBacterial blight15,6,63,candidate,train
+RS1276,Bacterial blight,RS0051,RSBacterial blight14,6,64,candidate,train
+RS1293,Bacterial blight,RS0068,RSBacterial blight15,6,65,hold,hold
+RS1314,Bacterial blight,RS0125,RSBacterial blight17,6,66,candidate,validation
+RS1060,Bacterial blight,RS0004,RSBacterial blight0,6,67,candidate,validation
+RS1270,Bacterial blight,RS0045,RSBacterial blight14,6,68,candidate,train
+RS1183,Bacterial blight,RS0127,RSBacterial blight8,6,69,hold,hold
+RS1198,Bacterial blight,RS0070,RSBacterial blight9,6,70,hold,hold
+RS1275,Bacterial blight,RS0123,RSBacterial blight14,6,71,candidate,train
+RS1135,Bacterial blight,RS0079,RSBacterial blight5,6,72,candidate,train
+RS1175,Bacterial blight,RS0119,RSBacterial blight7,6,73,candidate,validation
+RS1233,Bacterial blight,RS0081,RSBacterial blight11,6,74,candidate,train
+BD0103,Blast,BD0103,BDBlast72,7,0,hold,hold
+BD0291,Blast,BD0291,BDBlast8,7,1,candidate,train
+BD0403,Blast,BD0403,BDBlast11,7,2,candidate,validation
+BD0714,Blast,BD0714,BDBlast29,7,3,candidate,train
+BD0736,Blast,BD0736,BDBlast31,7,4,candidate,train
+BD0715,Blast,BD0715,BDBlast29,7,5,candidate,train
+BD0034,Blast,BD0034,BDBlast68,7,6,hold,hold
+BD0540,Blast,BD0540,BDBlast19,7,7,hold,hold
+BD0639,Blast,BD0639,BDBlast2,7,8,candidate,train
+BD0681,Blast,BD0681,BDBlast27,7,9,candidate,train
+BD0158,Blast,BD0158,BDBlast7,7,10,candidate,train
+BD0174,Blast,BD0174,BDBlast76,7,11,candidate,train
+BD0461,Blast,BD0461,BDBlast14,7,12,candidate,train
+BD0560,Blast,BD0560,BDBlast20,7,13,candidate,train
+BD0883,Blast,BD0883,BDBlast0,7,14,candidate,validation
+BD0692,Blast,BD0692,BDBlast28,7,15,candidate,train
+BD0847,Blast,BD0847,BDBlast37,7,16,hold,hold
+BD0636,Blast,BD0636,BDBlast25,7,17,candidate,train
+BD0525,Blast,BD0525,BDBlast18,7,18,candidate,train
+BD0723,Blast,BD0723,BDBlast30,7,19,candidate,validation
+BD1467,Brown spot,BD1467,BDBrown spot74,7,20,candidate,train
+BD3039,Brown spot,BD3039,BDBrown spot3,7,21,candidate,train
+BD3036,Brown spot,BD3036,BDBrown spot38,7,22,candidate,train
+BD2632,Brown spot,BD2632,BDBrown spot144,7,23,hold,hold
+BD2790,Brown spot,BD2790,BDBrown spot23,7,24,candidate,validation
+BD1587,Brown spot,BD1587,BDBrown spot82,7,25,hold,hold
+BD3426,Brown spot,BD3426,BDBrown spot61,7,26,hold,hold
+BD3486,Brown spot,BD3484,BDBrown spot65,7,27,hold,hold
+BD3502,Brown spot,BD3502,BDBrown spot66,7,28,hold,hold
+BD1582,Brown spot,BD1582,BDBrown spot81,7,29,hold,hold
+BD3141,Brown spot,BD3141,BDBrown spot44,7,30,candidate,train
+BD2985,Brown spot,BD2985,BDBrown spot35,7,31,candidate,train
+BD1406,Brown spot,BD1406,BDBrown spot7,7,32,candidate,train
+BD2345,Brown spot,BD2345,BDBrown spot127,7,33,hold,hold
+BD1988,Brown spot,BD1988,BDBrown spot106,7,34,candidate,train
+BD2844,Brown spot,BD2844,BDBrown spot26,7,35,candidate,train
+BD2435,Brown spot,BD2432,BDBrown spot133,7,36,hold,hold
+BD3149,Brown spot,BD3149,BDBrown spot45,7,37,hold,hold
+BD1407,Brown spot,BD1407,BDBrown spot71,7,38,candidate,train
+BD2932,Brown spot,BD2932,BDBrown spot32,7,39,candidate,train
+BD5100,Leaf smut,BD5100,BDLeaf smut7,7,40,candidate,train
+BD5107,Leaf smut,BD5107,BDLeaf smut8,7,41,candidate,train
+BD5127,Leaf smut,BD5127,BDLeaf smut9,7,42,candidate,train
+BD5399,Leaf smut,BD5399,BDLeaf smut25,7,43,hold,hold
+BD5179,Leaf smut,BD5179,BDLeaf smut12,7,44,candidate,train
+BD5432,Leaf smut,BD5431,BDLeaf smut27,7,45,hold,hold
+BD5215,Leaf smut,BD5215,BDLeaf smut14,7,46,candidate,train
+BD5391,Leaf smut,BD5391,BDLeaf smut2,7,47,candidate,validation
+BD5296,Leaf smut,BD5296,BDLeaf smut19,7,48,candidate,train
+BD5138,Leaf smut,BD5138,BDLeaf smut10,7,49,hold,hold
+BD5355,Leaf smut,BD5355,BDLeaf smut23,7,50,hold,hold
+BD5506,Leaf smut,BD5505,BDLeaf smut32,7,51,hold,hold
+BD5188,Leaf smut,BD5188,BDLeaf smut13,7,52,candidate,train
+BD5327,Leaf smut,BD5327,BDLeaf smut21,7,53,hold,hold
+BD5212,Leaf smut,BD5212,BDLeaf smut14,7,54,candidate,train
+BD5208,Leaf smut,BD5208,BDLeaf smut14,7,55,candidate,train
+BD5125,Leaf smut,BD5125,BDLeaf smut0,7,56,candidate,validation
+BD5510,Leaf smut,BD5510,BDLeaf smut32,7,57,hold,hold
+BD5773,Leaf smut,BD5771,BDLeaf smut48,7,58,hold,hold
+BD5173,Leaf smut,BD5173,BDLeaf smut12,7,59,candidate,train
+BD6736,Rice Tungro,BD6736,BDRice Tungro122,7,60,candidate,train
+BD7633,Rice Tungro,BD7633,BDRice Tungro41,7,61,candidate,train
+BD7268,Rice Tungro,BD7268,BDRice Tungro19,7,62,hold,hold
+BD7427,Rice Tungro,BD7427,BDRice Tungro2,7,63,hold,hold
+BD5918,Rice Tungro,BD5918,BDRice Tungro73,7,64,candidate,validation
+BD6018,Rice Tungro,BD6017,BDRice Tungro79,7,65,candidate,train
+BD7184,Rice Tungro,BD7184,BDRice Tungro149,7,66,candidate,validation
+BD5927,Rice Tungro,BD5927,BDRice Tungro73,7,67,candidate,validation
+BD7911,Rice Tungro,BD7911,BDRice Tungro58,7,68,candidate,train
+BD7387,Rice Tungro,BD7387,BDRice Tungro26,7,69,candidate,train
+BD7788,Rice Tungro,BD7788,BDRice Tungro50,7,70,candidate,train
+BD7540,Rice Tungro,BD7540,BDRice Tungro36,7,71,candidate,train
+BD7698,Rice Tungro,BD7698,BDRice Tungro45,7,72,hold,hold
+BD6080,Rice Tungro,BD6080,BDRice Tungro83,7,73,hold,hold
+BD7739,Rice Tungro,BD7739,BDRice Tungro47,7,74,hold,hold
+BD7629,Rice Tungro,BD7629,BDRice Tungro41,7,75,hold,hold
+BD6703,Rice Tungro,BD6703,BDRice Tungro120,7,76,candidate,train
+BD7713,Rice Tungro,BD7713,BDRice Tungro46,7,77,candidate,train
+BD6597,Rice Tungro,BD6590,BDRice Tungro114,7,78,hold,hold
+BD7375,Rice Tungro,BD7375,BDRice Tungro26,7,79,candidate,train
+BD8963,Sheath blight,BD8963,BDSheath blight18,7,80,candidate,validation
+BD8853,Sheath blight,BD8853,BDSheath blight11,7,81,candidate,train
+BD8115,Sheath blight,BD8115,BDSheath blight70,7,82,candidate,train
+BD8052,Sheath blight,BD8052,BDSheath blight66,7,83,candidate,train
+BD9083,Sheath blight,BD9083,BDSheath blight25,7,84,hold,hold
+BD9286,Sheath blight,BD9286,BDSheath blight37,7,85,candidate,train
+BD8955,Sheath blight,BD8955,BDSheath blight17,7,86,candidate,validation
+BD9382,Sheath blight,BD9382,BDSheath blight4,7,87,candidate,train
+BD8232,Sheath blight,BD8232,BDSheath blight77,7,88,candidate,train
+BD8066,Sheath blight,BD8066,BDSheath blight67,7,89,candidate,validation
+BD8766,Sheath blight,BD8766,BDSheath blight109,7,90,hold,hold
+BD8151,Sheath blight,BD8151,BDSheath blight72,7,91,candidate,train
+BD9350,Sheath blight,BD9350,BDSheath blight41,7,92,candidate,train
+BD9074,Sheath blight,BD9074,BDSheath blight24,7,93,candidate,train
+BD8244,Sheath blight,BD8244,BDSheath blight78,7,94,candidate,train
+BD9707,Sheath blight,BD9707,BDSheath blight62,7,95,candidate,validation
+BD9751,Sheath blight,BD9751,BDSheath blight65,7,96,candidate,train
+BD9564,Sheath blight,BD9564,BDSheath blight54,7,97,candidate,validation
+BD9065,Sheath blight,BD9065,BDSheath blight24,7,98,candidate,train
+BD8362,Sheath blight,BD8361,BDSheath blight85,7,99,candidate,train
+BD3880,Healthy,BD3880,BDHealthy89,7,100,candidate,validation
+BD4093,Healthy,BD4093,BDHealthy101,7,101,hold,hold
+BD4388,Healthy,BD4388,BDHealthy25,7,102,candidate,train
+BD4435,Healthy,BD4435,BDHealthy27,7,103,candidate,validation
+BD3528,Healthy,BD3528,BDHealthy67,7,104,candidate,train
+BD4172,Healthy,BD4172,BDHealthy12,7,105,candidate,train
+BD4263,Healthy,BD4263,BDHealthy17,7,106,candidate,train
+BD4440,Healthy,BD4440,BDHealthy28,7,107,candidate,train
+BD4053,Healthy,BD4053,BDHealthy99,7,108,hold,hold
+BD3754,Healthy,BD3754,BDHealthy81,7,109,hold,hold
+BD3599,Healthy,BD3599,BDHealthy72,7,110,hold,hold
+BD3573,Healthy,BD3573,BDHealthy7,7,111,candidate,train
+BD4169,Healthy,BD4169,BDHealthy11,7,112,candidate,train
+BD4418,Healthy,BD4418,BDHealthy26,7,113,candidate,validation
+BD5044,Healthy,BD5044,BDHealthy64,7,114,hold,hold
+BD4772,Healthy,BD4772,BDHealthy48,7,115,candidate,validation
+BD4245,Healthy,BD4244,BDHealthy16,7,116,candidate,train
+BD4794,Healthy,BD4794,BDHealthy49,7,117,candidate,train
+BD3873,Healthy,BD3873,BDHealthy8,7,118,candidate,validation
+BD4967,Healthy,BD4967,BDHealthy59,7,119,hold,hold
+BD0694,Blast,BD0694,BDBlast28,8,0,candidate,train
+BD0719,Blast,BD0719,BDBlast30,8,1,candidate,validation
+BD1028,Blast,BD1028,BDBlast4,8,2,candidate,validation
+BD0911,Blast,BD0911,BDBlast41,8,3,hold,hold
+BD0559,Blast,BD0559,BDBlast20,8,4,candidate,train
+BD0589,Blast,BD0589,BDBlast22,8,5,candidate,train
+BD0797,Blast,BD0797,BDBlast34,8,6,hold,hold
+BD0961,Blast,BD0961,BDBlast4,8,7,hold,hold
+BD0028,Blast,BD0028,BDBlast68,8,8,candidate,validation
+BD0666,Blast,BD0666,BDBlast26,8,9,candidate,validation
+BD0187,Blast,BD0182,BDBlast77,8,10,candidate,train
+BD0712,Blast,BD0712,BDBlast29,8,11,candidate,train
+BD0486,Blast,BD0486,BDBlast16,8,12,candidate,train
+BD0615,Blast,BD0615,BDBlast23,8,13,candidate,train
+BD0526,Blast,BD0526,BDBlast18,8,14,candidate,train
+BD0834,Blast,BD0834,BDBlast36,8,15,candidate,train
+BD0177,Blast,BD0177,BDBlast77,8,16,hold,hold
+BD0895,Blast,BD0895,BDBlast4,8,17,candidate,validation
+BD0578,Blast,BD0578,BDBlast21,8,18,hold,hold
+BD0517,Blast,BD0517,BDBlast1,8,19,candidate,validation
+BD2732,Brown spot,BD2732,BDBrown spot20,8,20,hold,hold
+BD2878,Brown spot,BD2878,BDBrown spot28,8,21,candidate,validation
+BD2182,Brown spot,BD2182,BDBrown spot117,8,22,hold,hold
+BD2268,Brown spot,BD2268,BDBrown spot123,8,23,candidate,validation
+BD3446,Brown spot,BD3445,BDBrown spot63,8,24,candidate,validation
+BD3444,Brown spot,BD3444,BDBrown spot62,8,25,hold,hold
+BD2522,Brown spot,BD2522,BDBrown spot138,8,26,candidate,validation
+BD2216,Brown spot,BD2216,BDBrown spot1,8,27,candidate,train
+BD3229,Brown spot,BD3229,BDBrown spot49,8,28,hold,hold
+BD2970,Brown spot,BD2970,BDBrown spot34,8,29,candidate,train
+BD2451,Brown spot,BD2451,BDBrown spot13,8,30,candidate,train
+BD2293,Brown spot,BD2290,BDBrown spot124,8,31,hold,hold
+BD2735,Brown spot,BD2735,BDBrown spot20,8,32,candidate,train
+BD3385,Brown spot,BD3385,BDBrown spot59,8,33,candidate,validation
+BD1694,Brown spot,BD1694,BDBrown spot88,8,34,candidate,train
+BD1929,Brown spot,BD1929,BDBrown spot102,8,35,hold,hold
+BD2765,Brown spot,BD2765,BDBrown spot22,8,36,candidate,train
+BD1478,Brown spot,BD1478,BDBrown spot75,8,37,hold,hold
+BD1868,Brown spot,BD1868,BDBrown spot99,8,38,candidate,train
+BD2825,Brown spot,BD2825,BDBrown spot25,8,39,candidate,train
+BD5190,Leaf smut,BD5190,BDLeaf smut13,8,40,candidate,train
+BD5567,Leaf smut,BD5567,BDLeaf smut35,8,41,candidate,train
+BD5159,Leaf smut,BD5159,BDLeaf smut11,8,42,candidate,train
+BD5189,Leaf smut,BD5189,BDLeaf smut13,8,43,candidate,train
+BD5084,Leaf smut,BD5084,BDLeaf smut6,8,44,candidate,train
+BD5151,Leaf smut,BD5151,BDLeaf smut10,8,45,candidate,validation
+BD5185,Leaf smut,BD5185,BDLeaf smut12,8,46,candidate,train
+BD5171,Leaf smut,BD5171,BDLeaf smut12,8,47,candidate,train
+BD5369,Leaf smut,BD5369,BDLeaf smut2,8,48,hold,hold
+BD5295,Leaf smut,BD5295,BDLeaf smut19,8,49,candidate,train
+BD5776,Leaf smut,BD5776,BDLeaf smut4,8,50,candidate,train
+BD5341,Leaf smut,BD5341,BDLeaf smut22,8,51,hold,hold
+BD5193,Leaf smut,BD5193,BDLeaf smut13,8,52,candidate,train
+BD5585,Leaf smut,BD5585,BDLeaf smut36,8,53,candidate,train
+BD5450,Leaf smut,BD5450,BDLeaf smut28,8,54,candidate,train
+BD5081,Leaf smut,BD5081,BDLeaf smut0,8,55,candidate,validation
+BD5229,Leaf smut,BD5229,BDLeaf smut15,8,56,candidate,validation
+BD5457,Leaf smut,BD5457,BDLeaf smut29,8,57,hold,hold
+BD5174,Leaf smut,BD5174,BDLeaf smut12,8,58,candidate,train
+BD5784,Leaf smut,BD5784,BDLeaf smut5,8,59,candidate,train
+BD7839,Rice Tungro,BD7839,BDRice Tungro53,8,60,hold,hold
+BD6374,Rice Tungro,BD6371,BDRice Tungro100,8,61,candidate,train
+BD7587,Rice Tungro,BD7587,BDRice Tungro38,8,62,candidate,train
+BD7797,Rice Tungro,BD7797,BDRice Tungro51,8,63,candidate,train
+BD7417,Rice Tungro,BD7417,BDRice Tungro28,8,64,hold,hold
+BD7243,Rice Tungro,BD7243,BDRice Tungro18,8,65,hold,hold
+BD6507,Rice Tungro,BD6507,BDRice Tungro108,8,66,candidate,train
+BD7227,Rice Tungro,BD7227,BDRice Tungro1,8,67,candidate,train
+BD7306,Rice Tungro,BD7306,BDRice Tungro21,8,68,hold,hold
+BD7143,Rice Tungro,BD7134,BDRice Tungro146,8,69,candidate,train
+BD7245,Rice Tungro,BD7245,BDRice Tungro18,8,70,candidate,train
+BD7866,Rice Tungro,BD7866,BDRice Tungro55,8,71,hold,hold
+BD6764,Rice Tungro,BD6758,BDRice Tungro124,8,72,hold,hold
+BD7558,Rice Tungro,BD7558,BDRice Tungro37,8,73,candidate,train
+BD5818,Rice Tungro,BD5818,BDRice Tungro67,8,74,candidate,train
+BD7030,Rice Tungro,BD7025,BDRice Tungro140,8,75,candidate,train
+BD7423,Rice Tungro,BD7423,BDRice Tungro29,8,76,hold,hold
+BD7479,Rice Tungro,BD7479,BDRice Tungro32,8,77,candidate,validation
+BD7447,Rice Tungro,BD7447,BDRice Tungro30,8,78,hold,hold
+BD7790,Rice Tungro,BD7790,BDRice Tungro51,8,79,candidate,train
+BD8397,Sheath blight,BD8397,BDSheath blight87,8,80,candidate,train
+BD9650,Sheath blight,BD9650,BDSheath blight59,8,81,candidate,train
+BD8130,Sheath blight,BD8130,BDSheath blight71,8,82,candidate,train
+BD8141,Sheath blight,BD8141,BDSheath blight72,8,83,candidate,train
+BD8122,Sheath blight,BD8122,BDSheath blight70,8,84,candidate,train
+BD8342,Sheath blight,BD8342,BDSheath blight84,8,85,candidate,train
+BD8957,Sheath blight,BD8957,BDSheath blight17,8,86,candidate,validation
+BD9318,Sheath blight,BD9318,BDSheath blight39,8,87,candidate,train
+BD8400,Sheath blight,BD8400,BDSheath blight87,8,88,candidate,train
+BD9516,Sheath blight,BD9516,BDSheath blight51,8,89,candidate,train
+BD9623,Sheath blight,BD9623,BDSheath blight57,8,90,candidate,train
+BD8867,Sheath blight,BD8867,BDSheath blight12,8,91,candidate,train
+BD8473,Sheath blight,BD8473,BDSheath blight92,8,92,candidate,validation
+BD8605,Sheath blight,BD8605,BDSheath blight9,8,93,candidate,train
+BD8940,Sheath blight,BD8940,BDSheath blight16,8,94,candidate,train
+BD8931,Sheath blight,BD8931,BDSheath blight16,8,95,hold,hold
+BD9128,Sheath blight,BD9128,BDSheath blight27,8,96,candidate,validation
+BD8964,Sheath blight,BD8964,BDSheath blight18,8,97,candidate,validation
+BD8493,Sheath blight,BD8493,BDSheath blight0,8,98,hold,hold
+BD8230,Sheath blight,BD8230,BDSheath blight77,8,99,candidate,train
+BD3780,Healthy,BD3780,BDHealthy83,8,100,hold,hold
+BD4506,Healthy,BD4506,BDHealthy32,8,101,candidate,validation
+BD4795,Healthy,BD4795,BDHealthy49,8,102,hold,hold
+BD4236,Healthy,BD4236,BDHealthy15,8,103,candidate,train
+BD3966,Healthy,BD3966,BDHealthy94,8,104,hold,hold
+BD3667,Healthy,BD3667,BDHealthy76,8,105,candidate,validation
+BD4760,Healthy,BD4760,BDHealthy47,8,106,candidate,train
+BD4408,Healthy,BD4408,BDHealthy26,8,107,candidate,validation
+BD4098,Healthy,BD4098,BDHealthy102,8,108,hold,hold
+BD3757,Healthy,BD3757,BDHealthy81,8,109,hold,hold
+BD4909,Healthy,BD4909,BDHealthy56,8,110,hold,hold
+BD3982,Healthy,BD3982,BDHealthy95,8,111,hold,hold
+BD4252,Healthy,BD4252,BDHealthy16,8,112,candidate,train
+BD4103,Healthy,BD4103,BDHealthy102,8,113,candidate,train
+BD3739,Healthy,BD3739,BDHealthy80,8,114,hold,hold
+BD4619,Healthy,BD4619,BDHealthy38,8,115,candidate,train
+BD4776,Healthy,BD4776,BDHealthy48,8,116,candidate,validation
+BD3510,Healthy,BD3510,BDHealthy66,8,117,hold,hold
+BD4089,Healthy,BD4089,BDHealthy101,8,118,hold,hold
+BD4555,Healthy,BD4555,BDHealthy35,8,119,candidate,train
