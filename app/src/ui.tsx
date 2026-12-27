@@ -256,7 +256,7 @@ export function Sky() {
       >
         <Defs>
           <RadialGradient id="spark">
-            <Stop offset="0" stopColor="#d9ffea" stopOpacity=".48" />
+            <Stop offset="0" stopColor="#d9ffea" stopOpacity="0.48" />
             <Stop offset="1" stopColor="#fff" stopOpacity="0" />
           </RadialGradient>
         </Defs>
@@ -294,8 +294,8 @@ export function Horizon() {
         <Defs>
           <RadialGradient id="halo" cx="50%" cy="100%" rx="50%" ry="100%">
             <Stop offset="0" stopColor="#48ff91" />
-            <Stop offset=".28" stopColor="#04aa4b" />
-            <Stop offset=".63" stopColor="#006932" stopOpacity=".64" />
+            <Stop offset="0.28" stopColor="#04aa4b" />
+            <Stop offset="0.63" stopColor="#006932" stopOpacity="0.64" />
             <Stop offset="1" stopColor="#004920" stopOpacity="0" />
           </RadialGradient>
         </Defs>
@@ -331,7 +331,7 @@ export function Orb({
             <Defs>
               <LinearGradient id="blade" x1="0" y1="0" x2="1" y2="1">
                 <Stop offset="0" stopColor="#efffdf" />
-                <Stop offset=".55" stopColor="#61ff93" />
+                <Stop offset="0.55" stopColor="#61ff93" />
                 <Stop offset="1" stopColor="#008749" />
               </LinearGradient>
             </Defs>
