@@ -224,3 +224,942 @@ blast_1071,301,945,Does patch end at torn leaf edge?
 blast_1266,840,471,Is dry adjacent blade physical damage?
 blast_599,549,515,Does lower margin patch extend across torn edge?
 blast_641,674,382,Is tan gap between separate dark flecks dried tissue?
+blast_881,494,417,"large lesion, too blurred to place an edge, include at photo level?"
+blast_829,804,520,Is pale line a dried fold?
+blast_564,466,466,Is spot crossing fold a tear?
+blast_564,471,836,Is margin torn?
+blast_564,518,995,Is this dried edge damage?
+blast_1080,536,961,Is discoloration following a fold?
+blast_1080,561,1019,Is clipped tip beside margin damaged?
+blast_1047,507,531,Is white residue obscuring dark mark?
+blast_1047,647,717,Does pale strip extend through border into torn tissue?
+blast_1092,403,539,Is brown tissue continuous with margin damage?
+blast_1092,392,435,Is torn edge discoloured?
+blast_1092,354,893,Is marginal strip torn?
+blast_1053,511,697,Is pale strip torn or part of dark band?
+blast_210,240,660,"large lesion, too blurred to place an edge, include at photo level?"
+blast_679,630,436,Is dark patch on leaf margin?
+blast_824,927,569,"large lesion, too blurred to place an edge, include at photo level?"
+blast_824,393,544,Is long margin strip dried tissue?
+blast_1049,524,564,Does white residue obscure spot?
+blast_1049,665,737,Is white streak a tear through dark band?
+blast_1049,489,512,Is brown spot beside margin physical damage?
+blast_285,322,261,Is streak damage along scratch?
+blast_285,301,300,Does this extend from scratch?
+blast_798,502,302,Is pale tissue contiguous with split?
+blast_798,547,265,Is adjacent dark streak related to split?
+blast_798,477,542,Is white streak physical damage?
+blast_670,717,878,"large lesion, too blurred to place an edge, include at photo level?"
+blast_1225,426,534,"large lesion, too blurred to place an edge, include at photo level?"
+blast_449,561,771,Is dark tissue on fold or beside tear?
+blast_470,399,607,Does dark band surround split along central vein?
+blast_1287,478,501,Is margin torn?
+blast_1287,574,651,Does brown patch extend to margin?
+blast_1287,374,533,Is pale streak dried tissue?
+blast_821,691,583,"large lesion, too blurred to place an edge, include at photo level?"
+blast_821,315,560,Is upper margin dried?
+blast_712,484,454,Is pale line inside dark tissue a split?
+blast_666,522,820,Is this physical damage at margin?
+blast_666,530,049,Is dark strip along margin shadow?
+blast_666,399,1015,Is dark patch partly hidden by crossing leaf?
+blast_313,414,320,Does brown patch follow torn margin?
+blast_313,367,403,Is edge dried or torn?
+blast_313,302,595,Is this torn margin?
+blast_171,664,084,"large lesion, too blurred to place an edge, include at photo level?"
+blast_171,469,1007,Is patch on cut margin?
+blast_501,942,843,Is this frayed leaf edge?
+blast_826,625,085,Does pale tissue follow dried fold near margin?
+blast_826,677,930,Is this drying along margin?
+blast_374,642,442,Is brown tissue on split vein?
+blast_374,652,557,Is brown dot on scratch?
+blast_374,231,507,Is central vein split?
+blast_374,444,801,Is margin torn?
+blast_175,475,182,Is pale central stripe along vein physical damage?
+blast_175,479,428,Does broad pale patch follow split veins?
+blast_175,495,740,"large lesion, too blurred to place an edge, include at photo level?"
+blast_231,647,067,Is pale patch beside central split physical damage?
+blast_231,423,568,Is lower margin frayed?
+blast_45,573,238,Does orange patch contain distinct brown tissue beyond narrow centre?
+blast_1090,310,971,"large lesion, too blurred to place an edge, include at photo level?"
+blast_5,457,203,Is pale patch partly hidden by overlapping leaf margin?
+blast_5,474,606,Is tissue beside torn edge?
+blast_5,731,021,Does pale tissue border tear?
+blast_709,581,540,Is this dark strip along torn margin physical damage?
+blast_336,675,659,Is this pale break at leaf edge part of adjacent mark?
+blast_336,510,814,Is dark line along fold tissue damage?
+blast_319,827,12,"large lesion, too blurred to place an edge, include at photo level?"
+blast_1097,250,763,Is this mark along frayed leaf margin damage?
+blast_1097,312,402,Does marginal damage explain these small brown flecks?
+blast_423,255,574,Is dark band at fold caused by splitting or discolouration?
+blast_476,458,421,Is discolouration caused by transverse break?
+blast_476,628,607,Is this pale patch missing surface tissue?
+blast_637,255,408,Is this discolouration on leaf margin?
+blast_637,345,484,Is this pale patch physical damage?
+blast_637,115,493,Is pale band with interrupted faint border a scratch?
+blast_1182,422,358,Is long dark strip at frayed margin mechanical damage?
+blast_1076,488,247,Is narrow stripe a scratch along vein?
+blast_1076,500,483,Is white streak along split vein damage?
+blast_1076,469,881,Is dry strip near leaf tip physical damage?
+blast_726,527,699,"large lesion, too blurred to place an edge, include at photo level?"
+blast_726,456,847,"large lesion, too blurred to place an edge, include at photo level?"
+blast_726,491,874,"large lesion, too blurred to place an edge, include at photo level?"
+blast_726,550,877,Is rectangular hole mechanical damage?
+blast_82,484,620,Does brown streak join damaged edge?
+blast_520,473,193,Is white longitudinal split physical damage?
+blast_520,390,556,Is this deposit or torn tissue?
+blast_1278,454,59,Does violet strip follow leaf margin?
+blast_1278,321,538,Does spot meet leaf margin?
+blast_733,552,213,"large lesion, too blurred to place an edge, include at photo level?"
+blast_733,637,925,Physical hole along blade?
+blast_270,454,934,Is streak part of damaged margin?
+blast_479,279,780,Is pale centre bounded on right?
+blast_479,35,895,"large lesion, too blurred to place an edge, include at photo level?"
+blast_479,317,927,"large lesion, too blurred to place an edge, include at photo level?"
+blast_639,377,433,"large lesion, too blurred to place an edge, include at photo level?"
+blast_639,22,478,Is pale band physical damage?
+blast_898,451,23,"large lesion, too blurred to place an edge, include at photo level?"
+blast_934,544,602,Can dark patch be separated from deep fold shadow?
+blast_302,829,134,Is long pale patch dried tissue?
+blast_302,889,66,Is brown strip part of dried margin?
+blast_701,934,466,"large lesion, too blurred to place an edge, include at photo level?"
+blast_732,487,202,"large lesion, too blurred to place an edge, include at photo level?"
+blast_732,597,900,Is opening a tear?
+blast_1075,385,587,Does pale tissue meet damaged margin?
+blast_1075,372,760,Does pale patch follow margin damage?
+blast_1075,351,865,Is dark fleck part of edge strip?
+blast_532,466,60,Does long pale streak follow split tissue?
+blast_1245,489,815,"large lesion, too blurred to place an edge, include at photo level?"
+blast_823,861,580,"large lesion, too blurred to place an edge, include at photo level?"
+blast_823,651,571,"large lesion, too blurred to place an edge, include at photo level?"
+blast_823,790,634,"large lesion, too blurred to place an edge, include at photo level?"
+blast_420,485,880,Is white line next to brown tissue a tear?
+blast_81,497,569,Does dark fold continue beyond central mark?
+blast_450,469,335,Does pale centre meet leaf margin?
+blast_450,436,295,"large lesion, too blurred to place an edge, include at photo level?"
+blast_450,618,536,"large lesion, too blurred to place an edge, include at photo level?"
+blast_450,520,979,"large lesion, too blurred to place an edge, include at photo level?"
+blast_450,517,119,Is streak along leaf margin physical damage?
+blast_450,326,762,Is mark on leaf margin?
+blast_450,277,572,Does edge damage explain dark strip?
+blast_1102,470,763,Can dark streak be separated from pale deposit on vein?
+blast_1102,382,285,Is margin torn?
+blast_1102,393,341,Is tissue adjacent to missing section mechanical damage?
+blast_1102,394,405,Is mark on dried edge?
+blast_1102,399,438,Is cluster associated with edge damage?
+blast_1102,350,811,Is streak inside dried margin?
+blast_710,550,758,Is thin strip caused by torn edge?
+blast_1095,465,674,Are paired spots on damaged margin?
+blast_1095,465,646,Is discolouration related to tear?
+blast_1095,444,532,Is brown strip along tear mechanical damage?
+blast_1095,459,585,Is dark line part of same tear?
+blast_112,690,899,Does dark spot touch dried margin?
+blast_1072,303,862,Does pale patch meet damaged edge?
+blast_643,604,339,Is pale strip with dark ends dried damage?
+blast_933,638,142,Is long white strip beside folded margin a tear or enclosed centre?
+blast_1032,722,208,Is pale streak beside vein bordered or scratched?
+blast_1044,660,716,Is bright slit within dark band a physical tear or pale centre?
+blast_737,259,186,"large lesion, too blurred to place an edge, include at photo level?"
+blast_737,366,810,Is this a hole in leaf?
+blast_353,494,457,Is long pale strip on margin connected to dark patch?
+blast_156,754,291,Is edge discolouration distinct from margin?
+blast_454,122,292,Is dark tissue part of marginal damage?
+blast_891,255,18,"large lesion, too blurred to place an edge, include at photo level?"
+blast_891,465,328,"large lesion, too blurred to place an edge, include at photo level?"
+blast_683,534,392,Is spot cut by leaf margin?
+blast_1293,511,535,Is fleck on leaf edge?
+blast_1293,502,922,Does dried tip have separable lesions?
+blast_448,598,1002,Is dark area touching edge separate from shadow?
+blast_1265,339,486,"large lesion, too blurred to place an edge, include at photo level?"
+blast_1265,956,475,Is edge drying?
+blast_538,396,189,Is faded streak along vein a scratch?
+blast_437,445,580,Does dark tissue cross lengthwise fold or follow injury?
+blast_437,642,931,Is this edge damage?
+blast_369,18,873,Source box on finger. Ignore?
+blast_427,23,563,Does cut off patch have a complete dark border?
+blast_1325,412,871,Does long pale band running from droplet to bottom indicate physical damage?
+blast_1325,355,960,Is long narrow streak dark damage along vein?
+blast_744,502,128,"large lesion, too blurred to place an edge, include at photo level?"
+blast_744,560,695,Is cutout physical damage?
+blast_235,232,325,"large lesion, too blurred to place an edge, include at photo level?"
+blast_235,194,373,"large lesion, too blurred to place an edge, include at photo level?"
+blast_519,432,478,Is this pale streak abrasion along vein?
+blast_237,510,99,Is pale patch without dark rim abrasion?
+blast_237,398,172,Is brown strip damage on fold?
+blast_237,413,210,Is this dried tissue?
+blast_237,550,570,Does extensive pale damage reaching torn margin include lesion tissue?
+blast_237,610,396,Is pale area on torn edge separate?
+blast_237,536,378,Is this ring part of dried patch?
+blast_237,505,465,Is this pale patch continuous with damaged area?
+blast_237,438,350,Pale fleck without complete rim?
+blast_417,455,580,Is thin dark strip along marginal vein damage between marks?
+blast_1289,423,253,Brown strip on second leaf margin?
+blast_1289,654,811,Is this dried leaf edge?
+blast_436,452,501,Should continuous narrow brown line along central vein be treated as mechanical damage?
+blast_1010,405,739,Does dark patch along discoloured leaf margin have separate boundary?
+blast_1010,502,695,Is pale band dried tissue?
+blast_496,386,540,Does dark band follow fold or mark?
+blast_496,713,484,"large lesion, too blurred to place an edge, include at photo level?"
+blast_496,417,921,Is thin band shadow on ridge?
+blast_730,347,243,"large lesion, too blurred to place an edge, include at photo level?"
+blast_730,501,856,Hole through blade?
+blast_508,578,819,Discolouration along margin?
+blast_1088,510,698,Is long streak on yellowing edge damage?
+blast_1088,533,855,Tear beside dried area?
+blast_663,526,349,Hole through blade?
+blast_318,359,431,Vein shadow or brown streak?
+blast_173,598,195,Is pink streak along ridge damage?
+blast_110,320,639,Pale scratches or dried patch?
+blast_110,470,650,Damage to rear leaf?
+blast_371,445,620,Discolouration alongside split?
+blast_668,596,965,"large lesion, too blurred to place an edge, include at photo level?"
+blast_276,560,155,Purple strip along leaf margin. Include?
+blast_490,615,940,Dark streak along margin. Include?
+blast_1086,489,1005,Dark stripe at bottom near fold. Include?
+blast_529,314,453,Dark band follows fold between leaves. Include?
+blast_999,345,335,Is this torn margin physical damage?
+blast_325,800,220,Is this long discoloured margin damage?
+blast_635,189,473,Is this elongated patch dried tissue with partial border?
+blast_740,624,711,Is this open tear associated with dark tissue?
+blast_738,260,129,"large lesion, too blurred to place an edge, include at photo level?"
+blast_738,409,914,Is dark margin from tearing?
+blast_1013,724,664,Does pale slit extending along margin indicate tearing?
+blast_665,422,827,Is faint adjacent loop physical damage?
+blast_665,531,900,Is edge discolouration caused by tearing?
+blast_929,647,901,Is long pale patch at margin mechanical damage?
+blast_1110,483,144,Is brown streak beside torn edge damage?
+blast_1110,543,243,Is dark streak in shaded fold discoloured tissue?
+blast_1110,666,889,Does brown ring reach damaged leaf margin?
+blast_458,825,621,Does purple streak along margin reflect damage?
+blast_1077,528,964,Is pale streak beside yellow fold physical damage?
+blast_855,375,628,"large lesion, too blurred to place an edge, include at photo level?"
+blast_855,082,750,"large lesion, too blurred to place an edge, include at photo level?"
+blast_855,075,842,"large lesion, too blurred to place an edge, include at photo level?"
+blast_711,380,754,Does dark spot touch leaf margin?
+blast_711,491,850,Is dark tissue beside tear mechanical damage?
+blast_692,596,263,Does purple streak run into dry margin?
+blast_692,494,368,Is faded streak part of fold or distinct mark?
+blast_1317,311,344,"large lesion, too blurred to place an edge, include at photo level?"
+blast_1317,408,355,"large lesion, too blurred to place an edge, include at photo level?"
+blast_1317,361,420,"large lesion, too blurred to place an edge, include at photo level?"
+blast_1317,356,448,Is pale patch dried tissue?
+blast_1321,215,301,"large lesion, too blurred to place an edge, include at photo level?"
+blast_1321,305,309,"large lesion, too blurred to place an edge, include at photo level?"
+blast_1321,262,397,Is pale patch dried tissue?
+blast_741,673,733,Is missing tissue from tear?
+blast_393,315,237,Is pale band on fold physical damage?
+blast_1288,426,838,"large lesion, too blurred to place an edge, include at photo level?"
+blast_1288,401,990,Is brown strip on leaf margin damage?
+blast_426,640,731,Is dark patch continuous with dried margin?
+blast_630,520,422,Does pale patch have continuous border?
+blast_630,064,467,Does pale patch cross fold?
+blast_630,315,480,Is long pale streak dried tissue or bordered lesion?
+blast_630,774,451,Is tan spot connected to streak?
+blast_1002,354,224,Is leaf edge torn?
+blast_1320,157,375,"large lesion, too blurred to place an edge, include at photo level?"
+blast_334,657,586,Is strip part of margin?
+blast_351,295,450,Does dark band belong to damaged margin?
+blast_351,024,457,Is strip on edge physical damage?
+blast_1199,603,422,Is pale patch dried?
+blast_1199,538,544,Is adjacent slit physical damage?
+blast_438,669,489,Is long strip shadow or margin damage?
+blast_438,650,730,Does dark band follow damaged margin?
+blast_13,382,191,Is discolouration beside leaf edge damage?
+blast_13,429,797,Is streak beside split vein physical damage or surface debris?
+blast_62,246,126,Does dark band follow margin?
+blast_1003,021,555,Is dark area shadow along folded vein?
+blast_1291,515,724,"large lesion, too blurred to place an edge, include at photo level?"
+blast_1291,558,771,Is pale strip on leaf margin damage?
+blast_507,740,917,Is dark opening physical tear?
+blast_546,340,680,Is border absent below pale patch?
+blast_546,580,706,Does long strip follow margin?
+blast_546,120,734,"large lesion, too blurred to place an edge, include at photo level?"
+blast_819,013,478,Is clipped strip beside margin damage?
+blast_50,722,520,Does long streak follow damaged margin?
+blast_50,706,821,Is streak confined to margin?
+blast_504,647,185,Is dark line part of fold beside grey abrasion?
+blast_739,532,791,Is hole physical damage?
+blast_481,815,396,Does pale streak beside tip have dark border?
+blast_514,283,1022,Is clipped band on margin?
+blast_514,331,008,Is colour along margin damage?
+blast_1262,623,472,Is brown fleck associated with abrasion?
+blast_1262,676,467,Does discolouration sit beside tear?
+blast_1262,478,546,Is pale area dried tissue?
+blast_1244,548,801,"large lesion, too blurred to place an edge, include at photo level?"
+blast_1244,560,846,Is pale patch beside streak bounded by damaged tissue?
+blast_513,265,514,Is strip along damaged margin?
+blast_487,281,481,Is pale area contiguous with damaged edge?
+blast_487,552,799,Does lesion touch tear?
+blast_534,435,556,Is pale linear mark scratch?
+blast_1254,551,478,Is dry tan patch with dark rim and surrounding streaks physical damage?
+blast_1254,730,456,Is angular dark object debris?
+blast_321,451,878,Is continuous brown line vein damage?
+blast_1269,425,705,Does ragged margin indicate tear?
+blast_930,579,683,Is elongated pale mark at margin associated with tear?
+blast_1282,406,818,Is fleck on torn margin?
+blast_1282,474,386,Is diagonal streak scratch?
+blast_1001,312,300,Is margin torn?
+blast_549,459,847,Is streak alongside tear?
+blast_952,734,025,Is brown band dried blade?
+blast_952,389,307,Is patch interrupted by overlapping blade at margin?
+blast_347,982,501,Is streak dried tissue with adjacent marks?
+blast_347,945,522,Is fleck on abrasion?
+blast_347,972,539,Is mark on dried strip?
+blast_347,851,611,Is mark beside margin damage?
+blast_290,490,649,Is streak part of split?
+blast_290,502,807,Is tissue beside tear damaged?
+blast_345,951,554,"large lesion, too blurred to place an edge, include at photo level?"
+blast_444,539,071,Is pale streak along vein scar tissue?
+blast_444,618,114,Is diffuse strip part of fold?
+blast_419,497,562,Is brown mark beside split mechanical?
+blast_429,174,757,Is fleck on dried streak?
+blast_61,631,318,Is dark tissue continuous with dried margin?
+blast_61,436,817,Is stripe vein shadow?
+blast_61,565,794,Does brown shading follow fold?
+blast_664,524,129,Is streak beside margin damage?
+blast_664,512,274,Is spot sitting inside fold?
+blast_1280,352,543,Is diffuse orange patch discolouration only?
+blast_1280,354,565,Does orange patch lack dark tissue?
+blast_1280,375,510,Is patch yellowing without dark border?
+blast_537,198,326,Is brown tissue alongside scratch?
+blast_537,196,675,Is dark strip alongside split margin?
+blast_77,411,323,"large lesion, too blurred to place an edge, include at photo level?"
+blast_735,644,218,"large lesion, too blurred to place an edge, include at photo level?"
+blast_735,691,915,Is opening physical damage?
+blast_509,248,475,Is linear discoloration crease damage?
+blast_274,351,503,"large lesion, too blurred to place an edge, include at photo level?"
+blast_274,419,987,"large lesion, too blurred to place an edge, include at photo level?"
+blast_274,166,798,Is this glare by crossing leaf?
+blast_545,321,490,Is pale strip along torn margin?
+blast_521,187,040,Is streak along dried margin?
+blast_727,419,355,"large lesion, too blurred to place an edge, include at photo level?"
+blast_727,532,878,Is opening physical damage?
+blast_634,401,399,Is dark mark at margin damaged tissue?
+blast_634,505,473,Does pale patch lack dark rim?
+blast_634,238,494,Is long stripe dried tissue?
+blast_634,012,493,Is pale patch at frame edge dried damage?
+blast_1192,500,204,Is streak along leaf margin?
+blast_1192,446,788,Does brown strip follow fold?
+blast_1297,247,651,Is faded ring on dried patch?
+blast_1297,304,652,Is long streak scratch damage?
+blast_1211,285,025,Is margin dry or damaged?
+blast_1211,680,738,Is edge in contact with crossing leaf shadow?
+blast_945,290,181,Is dark spot connected to damaged edge?
+blast_1312,550,895,Is discoloration along margin?
+blast_381,822,667,Is strip part of torn tip?
+blast_1256,687,571,Does incomplete rim surround abrasion near margin?
+blast_478,275,312,Is long streak parallel to fold physical damage?
+blast_1197,501,557,Is dark streak beside split?
+blast_1197,533,489,Is tissue on fold damaged?
+blast_1197,509,771,Is grey line fold shadow?
+blast_346,390,526,Is streak along vein abrasion?
+blast_503,761,449,Is dark line crease shadow?
+blast_1107,578,554,Is mark touching physical leaf margin?
+blast_997,477,889,Is streak along vein fold?
+blast_1073,359,660,Is pale patch continuous with damaged margin?
+blast_1073,332,862,Is pale spot along dried margin?
+blast_1111,349,068,Is dried strip at torn tip physical damage?
+blast_1111,389,226,Is red tissue at interface of dried margin?
+blast_1111,454,324,Is pale line inside fold or spot?
+blast_1111,620,940,Is brown tissue beside margin damage?
+blast_926,642,661,Does pale stripe follow damaged margin?
+blast_515,409,053,Is dark tissue along split?
+blast_515,387,157,Does streak follow fold?
+blast_515,242,222,Does mark run into leaf edge?
+blast_515,421,381,Is linear mark beside tear?
+blast_500,594,594,Is pale line scratch damage?
+blast_1193,534,026,Is brown mark along margin?
+blast_1193,477,704,Is elongated mark beside split?
+blast_1193,503,646,Is dark tissue on fold?
+blast_1150,190,897,Is brown fleck connected to margin damage?
+blast_1150,935,602,Is patch on torn tip?
+blast_950,526,449,Is dark area connected to margin?
+blast_1304,582,463,Is mark associated with tear?
+blast_1304,640,562,Is fleck on margin?
+blast_510,492,451,Is long stripe crease damage?
+blast_533,504,394,Is discoloration against torn margin?
+blast_488,478,850,Is longitudinal opening a tear?
+blast_1302,484,791,"large lesion, too blurred to place an edge, include at photo level?"
+blast_948,603,375,Is edge mark margin damage?
+blast_948,622,139,Is dark strip at margin torn?
+blast_1118,580,32,Is fleck on margin?
+blast_1118,526,232,"large lesion, too blurred to place an edge, include at photo level?"
+blast_1000,454,801,Is this dark vein discoloration or distinct elongated lesion?
+blast_1000,481,405,Is pale strip below ring mechanical damage?
+blast_555,927,429,Is upper black streak beside tear?
+blast_555,149,446,Is long brown streak caused by crease?
+blast_555,228,632,Is this pale scraped area with brown margins physical damage?
+blast_556,823,509,Is this beside physical tear?
+blast_556,629,568,Is long black band damage along split?
+blast_958,314,199,Are marks on dried margin damage?
+blast_958,332,353,Does spot cross leaf margin?
+blast_958,329,435,Is band along split physical damage?
+blast_958,336,491,Are parallel lines next to tear damaged?
+blast_958,348,559,Is discoloration along edge a lesion?
+blast_958,354,914,Is spot on pale margin?
+blast_958,358,1020,Is small edge mark physical damage?
+blast_961,309,30,Is upper pair on drying margin?
+blast_961,325,171,Is brown mark along fold?
+blast_961,329,236,Is dark streak on edge?
+blast_961,333,295,Is this beside tear?
+blast_961,346,354,Is margin discoloration mechanical?
+blast_961,353,683,Is this on edge of folded leaf?
+blast_961,358,801,Does dark band follow split?
+blast_961,491,894,Is edge damage present?
+blast_961,381,998,Is dried leaf tip damaged?
+blast_961,464,884,"large lesion, too blurred to place an edge, include at photo level?"
+blast_560,480,60,Is this streak along fold damaged?
+blast_560,915,419,Does mark touch split below?
+blast_956,409,192,Are paired marks on dried margin?
+blast_956,412,301,Is margin damaged?
+blast_956,441,345,Is this beside drying edge?
+blast_956,438,421,Is discoloration along torn edge?
+blast_956,448,478,Is dark band along split?
+blast_956,470,541,Does spot touch margin?
+blast_956,500,897,Is fleck against dry margin?
+blast_956,508,1010,Is edge streak physical damage?
+blast_963,478,180,Are spots on dried margin?
+blast_963,498,271,Is gray streak margin damage?
+blast_963,514,311,Is dark area on margin?
+blast_963,518,375,Is dark strip physical damage?
+blast_963,532,427,Is this on dry fold?
+blast_963,546,484,Does spot touch dried margin?
+blast_963,591,903,Is long streak edge damage?
+blast_963,724,994,Is spot on drying edge?
+blast_963,695,982,"large lesion, too blurred to place an edge, include at photo level?"
+blast_951,599,274,Is this margin damage?
+blast_951,595,536,Is this mark on leaf edge?
+blast_557,610,528,Is this pale patch beside scratch?
+blast_557,415,603,Does long streak follow split?
+blast_962,388,66,Are paired spots on dried margin?
+blast_962,389,156,Is edge damaged?
+blast_962,413,211,Does mark cross dry leaf margin?
+blast_962,410,266,Is brown band margin discoloration?
+blast_962,416,322,Is streak beside tear?
+blast_962,435,383,Is this edge damage?
+blast_962,455,697,Is dark area on margin?
+blast_962,460,815,Is dark band along margin?
+blast_962,585,915,Is this edge damage?
+blast_962,564,905,"large lesion, too blurred to place an edge, include at photo level?"
+blast_1270,500,701,Is spot right against margin damaged?
+blast_486,940,424,Does pale streak border scratch?
+blast_486,625,505,Is dark mark on split?
+blast_486,669,502,Does spot continue along crease?
+blast_486,585,531,Is linear discoloration a scratch?
+blast_486,414,604,Is dark strip part of long leaf split?
+blast_486,769,660,Is dried elongated mark below split damage?
+blast_486,821,938,Is mark beside crease damage?
+blast_558,463,544,Is this brown line a vein scratch?
+blast_558,063,773,Is dark patch within scratch?
+blast_559,663,53,Is dark streak touching top margin?
+blast_559,681,126,Is this caused by a fold?
+PDD02249,32,177,Is strip at leaf margin damage?
+PDD02249,370,273,Is folded edge torn?
+PDD02249,437,508,Is patch on damaged edge?
+PDD02249,695,630,Is long pale margin damage?
+PDD02249,769,358,Does patch continue alongside split?
+PDD02249,275,860,Is this tear damage?
+PDD02249,435,1091,Is bright patch glare?
+PDD03840,465,192,Is dark tissue part of dried tip?
+PDD03840,545,564,Is pink patch at margin damage?
+PDD03840,626,980,Is pale patch on margin damage?
+PDD03840,647,1308,Is edge drying?
+PDD03191,530,621,Is discoloured tip torn?
+PDD03191,899,483,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03039,530,624,Is this tissue on folded tip?
+PDD03039,516,701,Does pale band follow crease?
+PDD03039,715,611,Is long margin damage?
+PDD03039,870,649,Is dried strip physical damage?
+PDD03039,490,886,Is this tear damage?
+PDD03039,259,880,Is tan tip damage?
+PDD03039,629,1128,Is pale band at edge damage?
+PDD03039,729,1144,Are dark rims beside dried tip?
+PDD03785,741,514,Is blurred pink tip damage?
+PDD02708,858,990,Is pale tip damage?
+PDD04398,280,610,Does dark edge continue into broken tip?
+PDD04398,464,793,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03197,492,404,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03197,523,865,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03197,596,1122,Does dark band run into torn margin?
+PDD03197,730,1063,Is long strip margin damage?
+PDD03197,284,1312,Is edge drying?
+PDD02120,433,583,Is patch beside folded tip damage?
+PDD02120,612,579,Is pink margin torn?
+PDD02120,550,1095,Is large patch on split margin?
+PDD02120,715,1120,Does pale strip reach tip?
+PDD02120,86,881,Is folded tip dry?
+PDD02320,448,442,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02320,573,507,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02320,989,431,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02320,414,731,Is blurred strip at edge damage?
+PDD02320,850,607,Is pink line on margin?
+PDD04010,455,730,Is grey band on split blade?
+PDD03380,564,883,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02701,511,841,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02701,346,1216,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02701,557,885,Is broad pale streak margin damage?
+PDD02701,204,719,Is edge split?
+PDD02701,232,753,Is streak alongside margin?
+PDD02701,386,858,Is pink edge torn?
+PDD02701,807,329,Is bright tip dried?
+PDD03720,609,246,Is fleck on folded edge?
+PDD03720,493,724,Is reddish strip torn?
+PDD03720,1014,451,Is patch contiguous with split margin?
+PDD03720,921,802,Is patch at crease damage?
+PDD03720,430,909,Is pale blade torn?
+PDD03720,1051,366,Is narrow mark beside split?
+PDD03535,664,485,Is dried tip physical damage?
+PDD03615,374,859,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03615,47,686,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03615,104,679,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03615,100,718,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02957,591,927,Is tan strip drying along margin?
+PDD02705,409,671,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02705,502,623,Is bleached edge torn?
+PDD02705,340,736,Does pink strip follow margin?
+PDD03338,351,640,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03338,602,468,Is folded tip damaged?
+PDD03616,513,820,Is central pale blade dried?
+PDD03616,147,1316,Is lower margin drying?
+PDD03200,20,616,Is strip on torn edge?
+PDD03200,510,715,Is pink edge split?
+PDD03200,434,740,Is streak touching margin?
+PDD03200,350,888,Does band follow margin damage?
+PDD03200,419,897,Is neighbouring edge torn?
+PDD03200,692,702,Is white patch glare?
+PDD03200,866,861,Does pale strip follow torn edge?
+PDD03200,238,600,Is leaf split under crossing blade?
+PDD03200,211,665,"large lesion, too blurred to place an edge, include at photo level?"
+PDD04344,423,805,Is dark margin damage?
+PDD04344,537,640,Does pink margin continue along tear?
+PDD04344,574,634,Does glare hide upper border?
+PDD04344,780,763,Is bent tip torn?
+PDD03758,456,548,Is faint mark on margin?
+PDD03758,452,612,Is white centre next to tear?
+PDD03758,427,697,Is discoloured strip beside split?
+PDD03758,448,906,Is bleached area glare?
+PDD03758,196,1000,Is long pale strip margin damage?
+PDD03758,233,950,Is opposite margin torn?
+PDD03758,601,1167,Is tan edge dried?
+PDD03758,478,1243,Is pale patch missing dark border?
+PDD03331,616,650,Is white area at margin damaged?
+PDD03331,582,662,Does overexposure obscure border?
+PDD03331,896,1011,Is blurred patch at edge?
+PDD03331,933,958,Is neighbouring margin torn?
+PDD03331,996,899,Does pale patch follow margin?
+PDD03831,270,389,Is narrow band beside leaf overlap part of margin?
+PDD03831,275,522,Does patch run along edge?
+PDD03831,494,403,Is faint rim at clipped tip damage?
+PDD03831,538,421,Is edge split?
+PDD03831,460,792,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03831,504,754,Is pale strip on damaged edge?
+PDD03831,387,1330,Is long strip margin damage?
+PDD03862,419,889,Is tan strip margin damage?
+PDD03862,993,836,Is tip damaged?
+PDD02250,580,411,Is tip curled or torn?
+PDD03021,672,706,Is broad brown side dried?
+PDD03021,463,674,Is tan tip damaged?
+PDD03017,501,789,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03017,623,636,Is tip folded or dried?
+PDD02214,354,160,Is pale streak on margin?
+PDD02214,537,437,Is folded tip damaged?
+PDD03081,381,869,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03081,358,830,Is bleached strip a tear?
+PDD03081,306,924,Is lower edge torn?
+PDD04433,249,734,Are raised white specks insects?
+PDD04433,437,1137,Is leaf split?
+PDD03503,46,666,Is long strip at edge damage?
+PDD03503,201,986,Is purple band on folded edge?
+PDD03503,154,1022,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03360,513,718,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03360,556,430,Is long streak on left margin damage?
+PDD03360,609,418,Does long band follow opposite margin into bleached lower edge?
+PDD02153,532,480,Are these streaks on damaged crease?
+PDD02153,508,808,Is large white patch torn?
+PDD02153,442,712,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02153,437,789,Is pink stripe on folded margin?
+PDD04293,310,895,Is pink blade entirely dried?
+PDD04293,342,350,Is curled leaf torn?
+PDD04293,755,660,Is pink tip damaged?
+PDD03479,458,603,Is tip drying?
+PDD03479,770,509,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02270,205,106,Is strip at margin?
+PDD02270,505,738,Is pink blade dried throughout?
+PDD02270,807,865,Is mottled patch against panicle damaged at edge?
+PDD02270,261,795,Is folded tip torn?
+PDD03398,427,814,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03398,445,949,Is blurred mark touching edge?
+PDD03398,503,822,Is long strip on left margin?
+PDD03398,541,844,Is right strip on fold?
+PDD03398,564,1123,Is patch touching edge behind blade?
+PDD03398,862,761,Is grey strip margin damage?
+PDD03398,711,1237,Is folded tip dried?
+PDD04265,569,524,Is entire bent blade dried?
+PDD04265,787,327,Is pale bend physical damage?
+PDD02449,409,715,Is folded tip dried?
+PDD02449,371,771,Is streak beside margin?
+PDD02449,424,866,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03402,296,732,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03402,342,661,Is patch on bleached edge?
+PDD03402,760,1143,Is patch at margin damage?
+PDD03402,796,1087,Is strip along edge?
+PDD03402,882,983,Is pale strip a tear?
+PDD03402,526,319,Is narrow line at edge damage?
+PDD03251,439,694,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03251,561,756,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03251,398,681,Is thin streak along edge?
+PDD03251,624,731,Does pale patch follow crease?
+PDD03251,658,1014,Does shadow along fold obscure mark?
+PDD03251,536,1290,Is light patch glare?
+PDD02634,336,927,Is pale tip dried?
+PDD02634,180,460,Are long pale strips on torn leaf?
+PDD02634,154,501,Is yellow streak beside crease damage?
+PDD02634,179,477,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02634,135,972,Is tan margin dried?
+PDD02634,670,1060,Is entire blade dried?
+PDD02634,814,1146,Is narrow tip torn?
+PDD02634,674,554,Is upper strip dried?
+PDD02752,254,1032,Is tan strip dried?
+PDD02752,755,722,Is bent blade torn?
+PDD03679,597,590,Is tip drying?
+PDD02781,369,633,Does lesion reach margin at fold?
+PDD02781,355,762,Does narrow streak follow margin?
+PDD02781,385,749,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02781,412,1023,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02781,492,1398,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02781,274,745,Is pale area on folded tip?
+PDD03025,469,844,Is pink strip fully dried?
+PDD03025,661,900,Is neighbouring blade dried?
+PDD03025,836,840,Is folded tip drying?
+PDD03781,586,763,Is bent blade dried?
+PDD03231,283,738,Is long band along margin damage?
+PDD03231,289,862,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03231,101,939,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02242,365,499,Is bleached blade dried?
+PDD02242,509,684,Is folded brown strip dry?
+PDD02242,819,591,Is bent tip damaged?
+PDD02242,673,1326,Is strip beside split?
+PDD02635,484,482,Is narrow tip dry?
+PDD02635,395,904,Is strip on folded margin?
+PDD03878,502,710,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03878,452,815,Is long tan band beside crease?
+PDD04031,404,859,Is pale strip torn?
+PDD04031,575,471,Is pink blade dried?
+PDD04182,783,710,Is tip drying?
+PDD02579,234,769,Is pale strip torn?
+PDD02579,608,664,Is white patch abrasion?
+PDD02579,447,358,Is pink strip dried?
+PDD02650,648,640,Is curved blade dried?
+PDD02650,815,408,Is pale blade beside fold damaged?
+PDD03951,586,266,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03951,562,394,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03951,487,821,Is strip at torn edge?
+PDD03951,487,1304,Is pale margin dry?
+PDD03951,268,990,Is rough patch insect damage?
+PDD02543,438,384,Is tip dried?
+PDD02543,587,652,Does tan strip run along tear?
+PDD02543,769,910,Is pink patch margin damage?
+PDD03006,693,644,Is entire folded tip dried?
+PDD03006,580,963,Is pale strip glare?
+PDD02545,250,1009,Does horizontal image displacement obscure stripe?
+PDD02545,304,878,Is bright stripe continuous across shadow?
+PDD04426,518,318,"large lesion, too blurred to place an edge, include at photo level?"
+PDD04426,461,677,"large lesion, too blurred to place an edge, include at photo level?"
+PDD04426,876,1053,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02376,294,858,Is tan patch caused by fold?
+PDD02451,231,862,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02451,259,942,Is pink streak on margin?
+PDD04292,346,608,Is margin damaged beside fold?
+PDD04292,402,491,Is curled tip torn?
+PDD04292,537,769,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02869,513,775,Is crossing stem dry?
+PDD02869,407,1253,Is tip dried?
+PDD02570,478,640,Is entire blade dried?
+PDD04439,615,855,Does glare hide upper border of purple band across fold?
+PDD04240,336,225,Does glare conceal upper end of tan mark?
+PDD04240,311,153,Is pale edge damaged?
+PDD04240,783,585,Does glare obscure pale streak?
+PDD04240,792,529,Is mark hidden by foreground blade?
+PDD04047,424,872,"large lesion, too blurred to place an edge, include at photo level?"
+PDD04047,465,862,Is broad white strip margin damage?
+PDD04047,557,1129,Is strip beside torn edge?
+PDD03501,367,155,Is tip dried?
+PDD03501,550,278,Is split beside patch physical damage?
+PDD03501,758,399,Does glare conceal border at bent tip?
+PDD03501,916,668,Is pale band along margin damage?
+PDD03501,1040,1170,Are adjoining pale marks continuous with folded margin?
+PDD03501,453,582,Is pale strip glare?
+PDD02489,475,1306,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02489,198,423,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02489,792,1020,Is brown band hidden under crossing blade?
+PDD03882,391,985,Does pink streak follow split?
+PDD03882,379,927,Is pale strip dry?
+PDD02728,198,371,Does dark cluster run along edge?
+PDD02728,426,893,Is bleached tip torn?
+PDD02267,590,865,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02267,543,1046,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02267,605,1036,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02267,576,1110,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02267,756,1130,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02267,719,1218,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02267,758,1225,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02267,813,1010,Is bent tip damaged?
+PDD03462,866,881,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03462,736,891,Is pale margin drying?
+PDD03462,543,497,Is tan blade torn?
+PDD03187,408,547,Is entire pink blade dried?
+PDD03187,678,830,Is bent tip dry?
+PDD02771,321,814,Is foreground margin drying?
+PDD03424,721,835,Is pale band on split edge?
+PDD03568,54,502,Is strip on margin damage?
+PDD03568,286,590,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03568,329,540,Is faint strip on torn edge?
+PDD03568,546,623,Does pink streak touch margin?
+PDD03568,382,790,Is band alongside margin damage?
+PDD03568,466,823,Is edge torn?
+PDD03568,727,603,Is white area glare?
+PDD03568,934,721,Is dark strip on folded leaf?
+PDD03568,936,800,Is long pale band adjacent to split?
+PDD03539,839,557,Is orange tip drying?
+PDD03215,416,632,Is white strip along edge damaged?
+PDD03215,395,638,"large lesion, too blurred to place an edge, include at photo level?"
+PDD04414,628,419,"large lesion, too blurred to place an edge, include at photo level?"
+PDD04414,316,590,Is streak on folded margin?
+PDD04414,421,1088,Does purple strip follow right edge?
+PDD02948,237,1010,Is long dark strip margin damage?
+PDD02948,207,1010,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02948,260,688,Is red margin damaged?
+PDD04022,465,804,"large lesion, too blurred to place an edge, include at photo level?"
+PDD04022,442,1132,"large lesion, too blurred to place an edge, include at photo level?"
+PDD04022,450,418,Is pale tip dry?
+PDD03092,479,633,Is pink patch torn at bend?
+PDD03092,616,646,Is reddish strip margin damage?
+PDD03092,566,1148,Does patch touch split edge?
+PDD03092,750,1180,Is pink tip dried?
+PDD03566,464,816,Is pale blade dried?
+PDD03004,379,944,Is brown patch at split physical damage?
+PDD03004,349,1060,Is white patch abrasion?
+PDD03004,522,436,Is bleached margin torn?
+PDD02686,496,635,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02686,698,453,Is curled tip torn?
+PDD02533,314,829,Is tip broken and drying?
+PDD02533,664,222,Is faint streak on margin?
+PDD03920,497,541,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03920,268,709,Does streak follow folded edge?
+PDD03920,364,1172,Is long purple patch on outer margin?
+PDD04295,571,627,Is narrowed leaf torn with drying tissue?
+PDD04295,320,980,Is patch around break mechanical?
+PDD04295,168,408,Is pale strip along folded margin?
+PDD04295,875,1034,Is bleached patch a torn edge?
+PDD03210,548,610,Is curled tip completely dried?
+PDD03210,736,923,Is narrow streak along torn end?
+PDD03210,674,947,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02924,453,936,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02924,451,998,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02924,405,1196,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02924,528,455,Is discolouration on folded edge?
+PDD02924,469,1101,Is pale stripe on margin?
+PDD02924,558,487,Is tip dried out?
+PDD03598,654,942,Is curling tip dried?
+PDD03598,469,765,Is long dried blade mechanical damage?
+PDD03598,797,928,Is adjacent blade desiccated?
+PDD03598,297,1028,Is thin strip along folded edge?
+PDD03997,280,891,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03997,439,445,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03997,695,489,Is brown streak on dried blade?
+PDD03997,763,744,Is curled tip torn?
+PDD04162,577,673,Is pale band along split physical damage?
+PDD04162,457,801,Is thin brown blade dried?
+PDD04162,658,611,Is tip with no border dried?
+PDD04162,789,781,Is curled blade bleached?
+PDD02409,354,1143,Is purple streak along margin?
+PDD02409,494,615,Is pale blade broken?
+PDD02409,294,1196,Is horizontal blade dried?
+PDD02409,787,615,Is partially hidden strip along edge?
+PDD03584,749,605,Is streak on split margin?
+PDD03584,651,713,Does purple band run along physical edge?
+PDD03584,500,792,Is margin torn?
+PDD03584,704,1000,Is damage along leaf fold?
+PDD03584,762,84,Is bent end bleached?
+PDD03584,827,1301,Do touching lesions run into torn margin?
+PDD03584,862,1378,Is end continuous with edge crack?
+PDD03584,839,1270,Is long blade dried?
+PDD03584,768,1422,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03584,730,1428,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02446,526,677,Is washed out margin abrasion?
+PDD02446,489,716,Is white patch glare?
+PDD02446,552,1295,Is bright patch along margin?
+PDD02446,838,1055,Is pale patch cut by margin?
+PDD02446,885,991,Is streak on edge?
+PDD02446,1002,919,Are pale strips on both margins?
+PDD02446,686,411,Is streak on edge?
+PDD02446,626,151,Is bent end dried?
+PDD03592,489,942,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03592,474,804,Is bleached region glare?
+PDD03592,522,811,Is outer strip marginal damage?
+PDD03592,650,720,Is purple end of bent leaf torn?
+PDD02145,481,606,Does brown streak follow left margin?
+PDD02145,427,680,Is dark band along fold?
+PDD02145,542,719,Is curled blade broken?
+PDD02145,537,576,Does bright clipping obscure border along edge?
+PDD03012,357,830,Is pale bent blade washed out?
+PDD03012,436,989,Is dark stripe along leaf edge?
+PDD03012,460,1146,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02866,123,819,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02866,144,824,Is dark patch at occlusion on margin?
+PDD02866,170,831,Is dark strip on leaf edge?
+PDD02866,650,958,"large lesion, too blurred to place an edge, include at photo level?"
+PDD04373,205,377,Is bent tip dried?
+PDD04373,244,423,Is narrow mark along edge?
+PDD04373,365,934,Is patch occluded by crossing leaf?
+PDD04373,785,1137,"large lesion, too blurred to place an edge, include at photo level?"
+PDD04092,399,750,"large lesion, too blurred to place an edge, include at photo level?"
+PDD04092,253,315,Is entire bent blade dry?
+PDD04092,785,789,Is salmon strip on margin?
+PDD03541,454,662,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03541,499,688,Is bleached strip along margin?
+PDD03507,484,500,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03507,441,1078,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03507,769,606,Does tan patch follow damaged margin?
+PDD03507,801,1138,Is curved pale blade torn along edge?
+PDD03983,416,596,Is whole bent blade dried?
+PDD03983,531,1011,Is dark streak part of dried fold?
+PDD04255,135,277,Is strip along folded margin?
+PDD04255,483,471,Does bright end blend into dried fold?
+PDD04255,1023,589,Is patch on outer margin?
+PDD04255,836,402,Is blade damaged at edge?
+PDD04255,698,791,Is upper band on curled edge?
+PDD04255,657,957,Does patch wrap around fold?
+PDD04255,401,1057,Is isolated patch on margin?
+PDD04255,450,1079,Is dark mark on torn edge?
+PDD02530,546,571,Is entire tip dried without dark border?
+PDD02530,600,681,Is narrow streak on margin?
+PDD02415,647,621,Is curled tip dried?
+PDD03928,401,613,Is curled tip dried out?
+PDD03928,666,932,Is narrow streak at torn end?
+PDD03928,252,1306,Is thin bent blade dried?
+PDD02163,501,536,Is bent tip torn?
+PDD02163,310,651,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02308,558,571,Is narrow strip on leaf margin?
+PDD02308,630,988,Is patch abrasion?
+PDD03114,436,1056,Is curled end dry without border?
+PDD03114,476,893,Is brown tissue on dry blade?
+PDD03114,621,1128,Is narrow folded edge damaged?
+PDD03595,465,736,Does glare or a break divide long damaged strip?
+PDD03595,480,795,Does pale area merge with dried margin?
+PDD03595,597,796,Is speckling connected along edge?
+PDD03595,655,889,Is tip dried?
+PDD02171,256,221,Is strip on left margin?
+PDD02171,605,553,Is curled blade torn?
+PDD02122,552,676,Is pale folded blade dried?
+PDD02122,717,695,Is long beige strip borderless?
+PDD02122,785,311,Is hooked tip dry?
+PDD02122,248,1055,Is streak part of dried blade?
+PDD03790,253,354,Is folded tip bleached?
+PDD03790,244,925,Is discolouration along margin?
+PDD03790,222,871,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03790,211,1002,"large lesion, too blurred to place an edge, include at photo level?"
+PDD04247,775,878,Is brown stripe on edge?
+PDD04247,708,610,Is pale blade dried?
+PDD04212,803,183,Is strip on narrow blade edge?
+PDD04212,847,1080,Is brown band on split tip?
+PDD04212,198,852,Is curled blade borderless?
+PDD04212,364,796,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03717,406,858,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03717,365,811,Does dark line follow edge?
+PDD04231,420,343,Is pale strip on fold?
+PDD04231,665,468,Does white region extend into dried fold?
+PDD04231,834,601,Is band along damaged margin?
+PDD04231,810,715,Is upper streak on leaf margin?
+PDD04231,430,692,Is thin line along margin?
+PDD04231,870,1168,Is upper strip on split edge?
+PDD04231,148,227,Is dark area on leaf boundary?
+PDD03808,502,549,Does patch straddle folded tip?
+PDD03808,723,575,Is pale band along margin?
+PDD03808,697,1084,Is dried end damaged across whole blade?
+PDD02755,329,144,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02755,687,882,Is blade split along pale band?
+PDD02755,695,783,Is orange strip along blade edge?
+PDD02667,347,335,Is entire broken blade dried?
+PDD02667,434,601,Is patch continuous with dry margin?
+PDD02667,508,856,Is dark line a physical crack?
+PDD02160,319,801,Is blade dry without dark rim?
+PDD02160,454,889,Is purple strip on narrow edge?
+PDD02160,470,410,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03954,685,1183,Is tip dry?
+PDD03954,671,1136,Is partial patch hidden by dry blade?
+PDD03954,887,473,Is white strip marginal damage?
+PDD03954,361,453,Is pale section torn?
+PDD03954,765,1129,Is white patch abrasion?
+PDD02369,366,705,Is pointed tip dried?
+PDD02194,422,898,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02194,470,660,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02194,550,380,Is pale tip clipped by glare?
+PDD02194,659,138,Is pale strip part of drying blade?
+PDD02148,421,648,Is tiny white patch along edge?
+PDD02148,901,701,Does streak extend into edge of bent blade?
+PDD02148,725,1227,Is margin split?
+PDD02148,803,1093,Is tan strip dried out?
+PDD02148,489,954,Is pale band on blade edge?
+PDD04243,610,575,Is folded blade completely dry?
+PDD04243,729,453,Is hook bleached?
+PDD04243,493,732,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03835,619,790,Is broken end dry across blade?
+PDD03835,813,916,Is brown tip torn?
+PDD02368,563,530,Is outer streak along edge?
+PDD02368,533,539,Does glare obscure inner boundary?
+PDD02368,437,835,Is narrow strip on margin?
+PDD02368,495,650,Is streak on dried margin?
+PDD02368,510,489,Is pale streak borderless?
+PDD03728,335,444,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03728,619,932,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03728,280,1289,Is pale strip on edge of curved blade?
+PDD04372,563,554,Is streak partially hidden on fold?
+PDD04372,579,828,Is pale blade torn?
+PDD04372,759,850,Is blade folded over?
+PDD04372,758,1029,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02262,303,832,Is curled end dry without border?
+PDD02262,517,1157,Is pointed tip torn?
+PDD02262,534,1118,"large lesion, too blurred to place an edge, include at photo level?"
+PDD03000,277,606,Is curled strip physical damage?
+PDD03000,213,732,Is long dark band on margin?
+PDD03000,126,985,Is band continuous along margin?
+PDD02969,552,470,Is pale region a split blade?
+PDD02861,205,1288,Is pale streak along folded tip?
+PDD02861,634,614,Is narrow blade dried?
+PDD02861,282,1056,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02229,646,940,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02229,658,583,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02229,480,575,Is strip along folded edge?
+PDD02229,399,823,Is patch occluded at margin?
+PDD04036,465,557,Is entire blade dry?
+PDD04036,225,1052,Is white split a tear?
+PDD04036,736,857,Is pale strip on margin?
+PDD02850,642,685,Is purple blade dried?
+PDD02850,818,1021,Is stripe on torn tip?
+PDD02850,408,1362,"large lesion, too blurred to place an edge, include at photo level?"
+PDD04298,559,576,Is patch along dried tip?
+PDD04454,411,727,Is pale blade dried?
+PDD04454,683,353,Is hook bent or dried?
+PDD03982,551,745,Is dark outline from torn tip?
+PDD03982,498,1228,Is discolouration marginal?
+PDD03982,442,1238,Is partly hidden patch on leaf edge?
+PDD03982,359,1175,Is dark line along overlapping edges?
+PDD03286,478,672,Is tan blade dry along entire length?
+PDD03286,607,893,Is streak beside split?
+PDD03286,526,1065,Is narrow strip along margin?
+PDD03068,239,532,Is entire broken tip dried?
+PDD03068,436,897,Is dark line a tear?
+PDD03068,337,702,Is pale strip on margin?
+PDD04009,194,583,Is curled strip damaged?
+PDD04009,151,728,Is dark band along outer edge?
+PDD03036,253,501,Is curled blade torn?
+PDD03036,210,720,Is band along outer edge?
+PDD03036,421,816,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02213,180,1041,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02213,209,1081,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02213,294,552,Is pale streak on leaf edge?
+PDD02213,671,780,Is white blade split?
+PDD02266,451,1020,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02266,480,1079,"large lesion, too blurred to place an edge, include at photo level?"
+PDD02266,582,708,Is patch against leaf margin?
+PDD02266,613,196,Is spot cut by blade edge?
