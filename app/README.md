@@ -1,5 +1,11 @@
 # Leafy AI
 
+**[Download Leafy AI for Android](https://leafy-ai-android.workspace-249734.chatgpt.site/)** · 52 MB · 64-bit Android 7 or newer
+
+Tap **Download APK** and open `Leafy-AI.apk` from Downloads. No sign-in is needed. This preview saves photos offline. Lesion analysis requires a separately trained model.
+
+## Development
+
 This is a standalone Expo SDK 54 and React Native app for Android and iOS. **Expo Go cannot run it.** ONNX Runtime and Bluetooth require native modules. Use `expo-dev-client` with EAS Build for development. The preview APK runs independently without Metro, a sign-in or an internet connection.
 
 ## Field workflow
