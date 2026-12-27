@@ -32,3 +32,9 @@ reports/*
 Thumbs.db
 .idea/
 .vscode/
+
+# Expo app
+app/node_modules/
+app/.expo/
+app/ios/
+app/android/
