@@ -1,5 +1,6 @@
 import React from "react";
 import {
+  Image,
   Pressable,
   StyleSheet as S,
   Text,
@@ -16,12 +17,12 @@ import Svg, {
   Stop,
 } from "react-native-svg";
 
-export const bg = "#040605",
+export const bg = "#000000",
   mint = "#71f8aa",
   white = "#f6f9f7",
   muted = "#aeb7b1",
   line = "#272e29",
-  panel = "#111512",
+  panel = "#111412",
   cyan = "#00e1ff";
 export const s = S.create({
   flex: { flex: 1 },
@@ -61,11 +62,11 @@ export const s = S.create({
     backgroundColor: panel,
   },
   bar: {
-    height: 71,
+    height: 84,
+    paddingBottom: 18,
     flexDirection: "row",
     alignItems: "center",
-    borderTopColor: "#1d241f",
-    borderTopWidth: 1,
+
     justifyContent: "space-evenly",
   },
   tap: {
@@ -231,110 +232,133 @@ export function Button({
 export function Brand() {
   return (
     <View style={[s.row, { gap: 7 }]}>
-      <Svg width={32} height={34} viewBox="27 25 46 50">
+      <Svg width={23} height={25} viewBox="27 25 46 50">
         <Path
           fill={mint}
           d="M29 72Q39 53 59 42Q44 48 33 60C26 37 52 37 69 28Q73 71 39 65L33 74Z"
         />
       </Svg>
-      <T size={25} bold>
-        Leafy{" "}
-        <T bold size={25} color={mint}>
-          AI
-        </T>
+      <T size={18} bold style={{ letterSpacing: 2 }}>
+        LEAFY AI
       </T>
     </View>
   );
 }
 
-// The illuminated ring is the camera control. The inner leaf is cut along its midrib.
-export function Orb({ size }: { size: number }) {
+export function Sky() {
   return (
-    <Svg width={size} height={size} viewBox="0 0 360 360">
-      <Defs>
-        <RadialGradient id="mist" cx="0.5" cy="0.43" r="0.5">
-          <Stop offset="0" stopColor="#00e968" stopOpacity="0.6" />
-          <Stop offset="0.58" stopColor="#05c564" stopOpacity="0.24" />
-          <Stop offset="1" stopColor="#009847" stopOpacity="0" />
-        </RadialGradient>
-        <LinearGradient id="glass" x1="0.2" y1="0" x2="0.63" y2="1">
-          <Stop offset="0" stopColor="#d8ffe4" />
-          <Stop offset="0.1" stopColor="#59ff98" />
-          <Stop offset="0.33" stopColor="#129748" />
-          <Stop offset="0.7" stopColor="#0d1d13" />
-          <Stop offset="1" stopColor="#22372b" />
-        </LinearGradient>
-        <LinearGradient id="blade" x1="0.24" y1="0" x2="0.74" y2="1">
-          <Stop offset="0" stopColor="#f1ffe9" />
-          <Stop offset="0.5" stopColor="#8effaa" />
-          <Stop offset="1" stopColor="#1cd870" />
-        </LinearGradient>
-        <RadialGradient id="core" cx="0.52" cy="0.68" r="0.71">
-          <Stop offset="0" stopColor="#030705" />
-          <Stop offset="0.54" stopColor="#040906" />
-          <Stop offset="0.72" stopColor="#063419" />
-          <Stop offset="0.86" stopColor="#0aa554" />
-          <Stop offset="0.96" stopColor="#59ff95" />
-          <Stop offset="1" stopColor="#daffda" />
-        </RadialGradient>
-        <RadialGradient id="rim" cx="0.50" cy="0.53" r="0.5">
-          <Stop offset="0.84" stopColor="#39ff78" stopOpacity="0" />
-          <Stop offset="1" stopColor="#7dffa7" stopOpacity="0.18" />
-        </RadialGradient>
-      </Defs>
-      <Circle cx="180" cy="177" r="177" fill="url(#mist)" />
-      {[161, 139, 118].map((r, i) => (
-        <Circle
-          key={r}
-          cx="180"
-          cy="180"
-          r={r}
-          fill="url(#rim)"
-          fillOpacity={0.2 + i * 0.16}
-          stroke="url(#glass)"
-          strokeOpacity={0.14 + i * 0.13}
-          strokeWidth={1.2}
-        />
-      ))}
-      <Circle
-        cx="180"
-        cy="180"
-        r="98"
-        fill="url(#core)"
-        stroke="url(#glass)"
-        strokeWidth={2}
+    <View pointerEvents="none" style={S.absoluteFill}>
+      <Svg
+        width="100%"
+        height="100%"
+        viewBox="0 0 380 760"
+        preserveAspectRatio="xMidYMid slice"
+      >
+        <Defs>
+          <RadialGradient id="spark">
+            <Stop offset="0" stopColor="#d9ffea" stopOpacity=".48" />
+            <Stop offset="1" stopColor="#fff" stopOpacity="0" />
+          </RadialGradient>
+        </Defs>
+        {Array.from({ length: 64 }, (_, i) => {
+          const x = (i * 151 + 15) % 380,
+            y = (i * i * 53 + 113 * i + 31) % 759;
+          if (x > 38 && x < 342 && y > 460) return null;
+          return (
+            <Circle
+              key={i}
+              cx={x}
+              cy={y}
+              r={i % 8 === 0 ? 5 : i % 4 === 0 ? 1.2 : 0.75}
+              fill={i % 8 === 0 ? "url(#spark)" : "#f3fff8"}
+              opacity={0.22 + (i % 5) * 0.14}
+            />
+          );
+        })}
+      </Svg>
+    </View>
+  );
+}
+export function Horizon() {
+  return (
+    <View
+      pointerEvents="none"
+      style={{ position: "absolute", bottom: 0, width: "100%", height: 34 }}
+    >
+      <Svg
+        width="100%"
+        height={34}
+        viewBox="0 0 380 34"
+        preserveAspectRatio="none"
+      >
+        <Defs>
+          <RadialGradient id="halo" cx="50%" cy="100%" rx="50%" ry="100%">
+            <Stop offset="0" stopColor="#48ff91" />
+            <Stop offset=".28" stopColor="#04aa4b" />
+            <Stop offset=".63" stopColor="#006932" stopOpacity=".64" />
+            <Stop offset="1" stopColor="#004920" stopOpacity="0" />
+          </RadialGradient>
+        </Defs>
+        <Path d="M0 0H380V34H0Z" fill="url(#halo)" />
+      </Svg>
+    </View>
+  );
+}
+
+export function Orb({
+  size,
+  children,
+}: {
+  size: number;
+  children?: React.ReactNode;
+}) {
+  return (
+    <View
+      style={[s.center, { width: size, height: size, alignSelf: "center" }]}
+    >
+      <Image
+        source={require("../assets/rings.png")}
+        style={{ position: "absolute", width: size, height: size }}
       />
-      <Path
-        d="M126 155v-9q0-13 13-13h9 M212 133h9q13 0 13 13v9 M126 211v9q0 13 13 13h9M212 233h9q13 0 13-13v-9"
-        stroke="#f4fff5"
-        strokeWidth="3.8"
-        strokeLinecap="round"
-        fill="none"
-      />
-      <Path
-        fill="url(#blade)"
-        d="M147 217Q163 187 196 168Q171 177 155 198C144 163 185 164 210 149Q216 215 163 206L153 220Z"
-      />
-      <Path
-        fill="#ecfff1"
-        opacity="0.45"
-        d="M155 198Q158 181 176 173Q202 163 210 149Q199 157 175 163Q151 169 155 198"
-      />
-      {Array.from({ length: 36 }, (_, i) => {
-        const a = i * 2.4,
-          r = 105 + ((i * 43) % 72);
-        return (
-          <Circle
-            key={i}
-            cx={180 + r * Math.sin(a)}
-            cy={180 + r * Math.cos(a)}
-            r={i % 7 === 0 ? 1.6 : 0.8}
-            fill="#b6ffce"
-            opacity={0.22 + (i % 5) * 0.12}
-          />
-        );
-      })}
-    </Svg>
+      {children ?? (
+        <>
+          <Svg
+            width={size}
+            height={size}
+            viewBox="0 0 360 360"
+            style={{ position: "absolute" }}
+          >
+            <Defs>
+              <LinearGradient id="blade" x1="0" y1="0" x2="1" y2="1">
+                <Stop offset="0" stopColor="#efffdf" />
+                <Stop offset=".55" stopColor="#61ff93" />
+                <Stop offset="1" stopColor="#008749" />
+              </LinearGradient>
+            </Defs>
+            <Path
+              d="M123 157v-9q0-18 18-18h9 M210 130h9q18 0 18 18v9 M123 213v9q0 18 18 18h9M210 240h9q18 0 18-18v-9"
+              stroke="#fff"
+              strokeWidth="3.8"
+              strokeLinecap="round"
+              fill="none"
+            />
+            <Path
+              fill="url(#blade)"
+              d="M160 192Q170 173 190 162Q175 168 164 180C157 157 183 157 200 148Q204 191 170 185L164 194Z"
+            />
+          </Svg>
+          <T
+            center
+            bold
+            size={size * 0.042}
+            maxFontSizeMultiplier={1.12}
+            style={{ marginTop: size * 0.16 }}
+          >
+            Scan leaf
+          </T>
+        </>
+      )}
+    </View>
   );
 }
 export function Header({

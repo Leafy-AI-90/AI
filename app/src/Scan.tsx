@@ -8,18 +8,7 @@ import {
   Alert,
 } from "react-native";
 import { CameraView } from "expo-camera";
-import {
-  Brand,
-  Round,
-  Orb,
-  Button,
-  T,
-  Icon,
-  s,
-  mint,
-  muted,
-  white,
-} from "./ui";
+import { Brand, Round, Orb, T, Icon, s, mint, muted, white } from "./ui";
 
 export type Photo = { uri: string; width: number; height: number };
 type Actions = {
@@ -31,7 +20,7 @@ type Actions = {
 
 export function Home({ pick, open, model, installed }: Actions) {
   const { width, height } = useWindowDimensions();
-  const size = Math.min(width, 410, Math.max(218, height - 445));
+  const size = Math.min(width * 1.03, 440, Math.max(225, height - 380));
   return (
     <ScrollView
       contentContainerStyle={[s.page, { gap: 10 }]}
@@ -59,7 +48,9 @@ export function Home({ pick, open, model, installed }: Actions) {
           <Icon name="right" size={14} color={muted} />
         </Pressable>
       </View>
-      <View style={[s.center, { flexGrow: 1, paddingBottom: 12 }]}>
+      <View
+        style={[s.center, { flexGrow: 1, paddingBottom: 12, paddingTop: 12 }]}
+      >
         <Pressable
           accessibilityRole="button"
           accessibilityLabel="Start camera scan"
@@ -71,20 +62,55 @@ export function Home({ pick, open, model, installed }: Actions) {
         >
           <Orb size={size} />
         </Pressable>
-        <T bold size={34} center>
-          Scan a leaf
+        <T bold size={24} center>
+          Rice leaf scan
         </T>
         <T
           center
           color={muted}
-          size={17}
-          style={{ marginTop: 9, maxWidth: 310 }}
+          size={15}
+          style={{ marginTop: 5, maxWidth: 310 }}
         >
           Fill the frame with one rice leaf.{"\n"}Avoid shadows and hold steady.
         </T>
+        <View
+          style={[
+            s.row,
+            { marginTop: 20, flexWrap: "wrap", justifyContent: "center" },
+          ]}
+        >
+          <Pressable
+            accessibilityRole="button"
+            onPress={open}
+            style={({ pressed }) => [
+              s.pill,
+              {
+                minHeight: 48,
+                paddingHorizontal: 19,
+                opacity: pressed ? 0.68 : 1,
+              },
+            ]}
+          >
+            <Icon name="camera" color={mint} size={20} />
+            <T bold>Camera</T>
+          </Pressable>
+          <Pressable
+            accessibilityRole="button"
+            onPress={pick}
+            style={({ pressed }) => [
+              s.pill,
+              {
+                minHeight: 48,
+                paddingHorizontal: 19,
+                opacity: pressed ? 0.68 : 1,
+              },
+            ]}
+          >
+            <Icon name="photo" size={20} />
+            <T bold>Library</T>
+          </Pressable>
+        </View>
       </View>
-      <Button icon="camera" title="Open camera" press={open} />
-      <Button icon="photo" title="Choose from library" press={pick} secondary />
     </ScrollView>
   );
 }

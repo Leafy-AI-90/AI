@@ -6,8 +6,9 @@ import {
   ActivityIndicator,
   Alert,
   Platform,
+  useWindowDimensions,
 } from "react-native";
-import { Button, Header, T, Icon, s, muted, mint } from "./ui";
+import { Button, Orb, Header, T, Icon, s, muted, mint } from "./ui";
 import { sensor } from "./ble";
 import type { Model } from "./model";
 import { getDocumentAsync } from "expo-document-picker";
@@ -62,44 +63,18 @@ export function DevicePage({
   open: () => void;
 }) {
   const { device, note, searching, connect } = ble;
+  const { width, height } = useWindowDimensions();
   return (
     <ScrollView contentContainerStyle={s.page}>
       <Header title="Device" />
-      <View style={[s.flex, s.center, { gap: 10, paddingVertical: 24 }]}>
-        <View
-          style={[
-            s.center,
-            {
-              width: 138,
-              height: 138,
-              borderRadius: 69,
-              borderWidth: 1,
-              borderColor: "#1a3826",
-              backgroundColor: "#08170e",
-              marginBottom: 14,
-            },
-          ]}
-        >
-          <View
-            style={[
-              s.center,
-              {
-                width: 102,
-                height: 102,
-                borderRadius: 51,
-                borderWidth: 1,
-                borderColor: "#275739",
-                backgroundColor: "#112c1d",
-              },
-            ]}
-          >
-            {searching ? (
-              <ActivityIndicator color={mint} size="large" />
-            ) : (
-              <Icon name="bluetooth" color={mint} size={48} />
-            )}
-          </View>
-        </View>
+      <View style={[s.center, { flexGrow: 1, gap: 6, paddingVertical: 4 }]}>
+        <Orb size={Math.min(288, width * 0.8, Math.max(156, height - 560))}>
+          {searching ? (
+            <ActivityIndicator color={mint} size="large" />
+          ) : (
+            <Icon name="bluetooth" color={mint} size={48} />
+          )}
+        </Orb>
         <T size={26} bold center>
           Nutrient sensor
         </T>
@@ -153,6 +128,7 @@ export function ModelPage({
   model: Model | null;
   update: (m: Model) => void;
 }) {
+  const { height } = useWindowDimensions();
   const [busy, setBusy] = useState(false);
   async function choose() {
     setBusy(true);
@@ -182,6 +158,9 @@ export function ModelPage({
   return (
     <ScrollView contentContainerStyle={s.page}>
       <Header title="Lesion model" back={back} />
+      <Orb size={Math.min(234, Math.max(140, height - 614))}>
+        <Icon name="layers" size={40} color={mint} />
+      </Orb>
       <View style={s.card}>
         <T size={21} bold>
           {model ? "Model installed" : "No model installed"}
@@ -205,9 +184,8 @@ export function ModelPage({
         Import from files
       </T>
       <T color={muted}>
-        Choose the leafy-model.zip file created by the Leafy exporter. It
-        contains the ONNX model and its training details. Only open models you
-        trust.
+        Choose a trusted leafy-model.zip containing the ONNX model and training
+        details.
       </T>
       <View style={s.flex} />
       <Button

@@ -4,7 +4,7 @@ This is a standalone Expo SDK 54 and React Native app for Android and iOS. **Exp
 
 ## Field workflow
 
-1. Tap the green scanner or **Open camera**, or choose an image from the library. Use one rice leaf, even light and a steady frame. The Android system picker grants access only to the selected photo. iOS requests photo access when you choose the library.
+1. Tap the green scanner or **Camera**, or choose an image from **Library**. Use one rice leaf, even light and a steady frame. The Android system picker grants access only to the selected photo. iOS requests photo access when you choose the library.
 2. Leafy saves a private copy of the photo and a thumbnail. Without a model, the result has empty measurements. Use **Device → Lesion model** or the badge on Scan to import a model. Return to the saved result and tap **Analyse photo**. Subsequent photos are analysed automatically. Cancelling inference keeps the original in History.
 3. On an analysed result, toggle the cyan overlay or change its opacity. Count is the number of eight-connected foreground regions after stitching. Area is the total positive pixel count at source resolution. Touching lesions can merge. There is no minimum area filter or biological size estimate. Affected leaf area stays blank because no leaf segmentation is available.
 4. **History** is newest first. Tap a row to review it or delete it using the trash button. **Export CSV** opens the system share sheet for the entire table, with timestamps in UTC. Missing measurements are empty cells. Photos, masks and location data are excluded from the CSV. Choose a local destination to keep it offline. Removing the app removes its local history.

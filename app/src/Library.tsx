@@ -18,6 +18,7 @@ import { photoFile, history, exportHistory } from "./history";
 import {
   Button,
   Header,
+  Orb,
   Round,
   Icon,
   T,
@@ -44,6 +45,7 @@ export function History({
   select: (s: Scan) => void;
   home: () => void;
 }) {
+  const { width, height } = useWindowDimensions();
   const [rows, setRows] = useState<Scan[] | null>(null);
   const [failed, setFailed] = useState(false);
   useEffect(() => {
@@ -62,6 +64,9 @@ export function History({
             <ActivityIndicator color={mint} />
           ) : (
             <>
+              <Orb size={170}>
+                <Icon name="History" color={mint} size={36} />
+              </Orb>
               <T size={24} bold>
                 No scans yet
               </T>
@@ -78,10 +83,30 @@ export function History({
           keyExtractor={(r) => r.id}
           contentContainerStyle={{ gap: 10, paddingBottom: 8 }}
           ListHeaderComponent={
-            <T color={muted} size={15}>
-              {rows.length} {rows.length === 1 ? "scan" : "scans"} on this
-              device
-            </T>
+            <View style={{ gap: 14, paddingBottom: 4 }}>
+              <Orb
+                size={Math.min(
+                  width * 0.82,
+                  280,
+                  Math.max(205, height * 0.345),
+                )}
+              >
+                <T size={13} color={muted}>
+                  Saved scans
+                </T>
+                <T bold size={38}>
+                  {rows.length}
+                </T>
+              </Orb>
+              <View style={s.spread}>
+                <T bold size={19}>
+                  Recent scans
+                </T>
+                <T size={13} color={muted}>
+                  On this device
+                </T>
+              </View>
+            </View>
           }
           renderItem={({ item: r }) => (
             <Pressable
@@ -170,7 +195,7 @@ export function Result({
 }) {
   const [mask, setMask] = useState(true),
     [opacity, setOpacity] = useState(0.65);
-  const { height } = useWindowDimensions();
+  const { width, height } = useWindowDimensions();
   return (
     <ScrollView contentContainerStyle={[s.page, { gap: 14 }]}>
       <Header
@@ -180,7 +205,11 @@ export function Result({
       />
       <View
         style={{
-          height: Math.min(410, height * 0.35),
+          height: Math.min(
+            410,
+            height * 0.43,
+            ((Math.min(width, 590) - 42) * r.height) / r.width,
+          ),
           borderRadius: 23,
           backgroundColor: panel,
           overflow: "hidden",
@@ -294,6 +323,7 @@ export function Result({
           <T size={15}>{r.trained ?? "—"}</T>
         </View>
       </View>
+      <View style={{ flexGrow: 1 }} />
       {!r.mask && (
         <Button
           title={model ? "Analyse photo" : "Import model"}

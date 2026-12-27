@@ -26,7 +26,18 @@ import {
 } from "./src/model";
 import { savePhoto, analyse, remove } from "./src/history";
 import type { Scan } from "./src/csv";
-import { Button, T, Icon, bg, s, line, mint, muted } from "./src/ui";
+import {
+  Button,
+  T,
+  Icon,
+  Sky,
+  Horizon,
+  bg,
+  s,
+  line,
+  mint,
+  muted,
+} from "./src/ui";
 
 const tabs = ["Scan", "History", "Device"] as const;
 type Tab = (typeof tabs)[number];
@@ -181,6 +192,7 @@ export default function App() {
           </View>
         ) : (
           <>
+            {showTabs && <Sky />}
             {progress ? (
               <View style={[s.page, s.flex]}>
                 <View style={[s.flex, s.center, { gap: 18 }]}>
@@ -254,6 +266,7 @@ export default function App() {
             )}
             {showTabs && (
               <View style={s.bar}>
+                <Horizon />
                 {tabs.map((t) => (
                   <Pressable
                     key={t}
@@ -262,7 +275,7 @@ export default function App() {
                     accessibilityState={{ selected: tab === t }}
                     style={[s.center, s.flex, { gap: 3, minHeight: 62 }]}
                   >
-                    <Icon name={t} color={t === tab ? mint : muted} size={24} />
+                    <Icon name={t} color={t === tab ? mint : muted} size={22} />
                     <T
                       size={13}
                       bold={t === tab}
