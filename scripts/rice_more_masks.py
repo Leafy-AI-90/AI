@@ -182,7 +182,7 @@ def main():
         external=(list(outside.photo), list(outside["mask"]), reference(outside)),
     )
     a = original(d[d.split == "train"])
-    more = screened()
+    more = screened() if set(args.setups) & set("BCDE") else ([], [])
     b = (a[0] + more[0], a[1] + more[1])
     plans = dict(A=(a, 256, {}), B=(b, 256, {}), C=(b, 384, {}), D=(b, 256, dict(tune=True)))
     if "E" in args.setups:
