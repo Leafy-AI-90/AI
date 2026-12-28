@@ -114,7 +114,7 @@ def triage():
             path,
         )
         b = path.read_bytes()
-        if hashlib.sha1(("blob %d\0" % len(b)).encode() + b).hexdigest() != sha:
+        if hashlib.sha1(f"blob {len(b)}\0".encode() + b).hexdigest() != sha:
             raise ValueError(path)
 
 
