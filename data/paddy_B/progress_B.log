@@ -15,3 +15,20 @@ Photographs viewed 70 | outlines 354 | skipped 2585 | uncertain 0 | corrected 21
 Since PDD02265 | photographs viewed 6 | outlines 23 | skipped 32 | uncertain 0 | corrected 20 | next PDD02275
 Since PDD02265 | photographs viewed 13 | outlines 41 | skipped 57 | uncertain 0 | corrected 31 | next PDD02286
 Since PDD02265 | photographs viewed 20 | outlines 69 | skipped 79 | uncertain 0 | corrected 49 | next PDD02297
+Checkpoint 100. Every fourth outline in drawing order for photos 51 through 100. 7 visual flags in 68 paired samples. Frozen rows retained. Next checkpoint sample every fourth.
+PDD02237 spot 5 left boundary cuts dark rim
+PDD02239 spot 7 upper portion cuts pale core
+PDD02243 spot 20 spike at left
+PDD02263 spot 10 lower edge misses pale tissue
+PDD02293 spot 6 upper dark rim partly outside
+PDD02301 spot 14 right boundary clips lower tail
+PDD02307 spot 8 lower boundary cuts dark rim
+{'cumulative': 100, 'last': 'PDD02307', 'next_id': 'PDD02385', 'next_worklist_position': 51} Since PDD02265 {'photos': 30, 'outlines': 144, 'skips': 118, 'uncertain': 0, 'corrected': 88} Since PDD02298 {'photos': 9, 'outlines': 75, 'skips': 36, 'uncertain': 0, 'corrected': 39}
+{'cumulative': 120, 'last': 'PDD02416', 'next_id': 'PDD02419', 'next_worklist_position': 71} Since PDD02265 {'photos': 50, 'outlines': 232, 'skips': 268, 'uncertain': 0, 'corrected': 126} Since PDD02298 {'photos': 29, 'outlines': 163, 'skips': 186, 'uncertain': 0, 'corrected': 77}
+Checkpoint 150 reviewed every fourth paired crop at 4x. Flagged 10/51 frozen outlines (19.61%). See audit150/flags.txt. Next sample every fourth.
+{'cumulative': 150, 'last': 'PDD02468', 'next_id': 'PDD02567', 'next_worklist_position': 101} Since checkpoint 120 {'photos': 30, 'outlines': 119, 'skips': 134, 'uncertain': 0, 'corrected': 53} Checkpoint 150 {'photos': 50, 'outlines': 207, 'skips': 284, 'uncertain': 0, 'corrected': 91}
+{'cumulative': 170, 'last': 'PDD02599', 'next_id': 'PDD02600', 'next_worklist_position': 121} Since checkpoint 120 {'photos': 50, 'outlines': 260, 'skips': 288, 'uncertain': 1, 'corrected': 96} After 150 {'photos': 20, 'outlines': 141, 'skips': 154, 'uncertain': 1, 'corrected': 43}
+Checkpoint 200 reviewed every fourth outline at 4x. Flagged 15/68 (22.06%) for rim or tip placement and glare. Frozen rows unchanged. Long PDD02617 reviewed in 4 paired tiles replacing clipped sheet 4. Inspect every second at 250.
+{'cumulative': 200, 'last': 'PDD02687', 'next_id': 'PDD02792', 'next_worklist_position': 151} Since checkpoint 170 {'photos': 30, 'outlines': 134, 'skips': 286, 'uncertain': 0, 'corrected': 48} Checkpoint 200 {'photos': 50, 'outlines': 275, 'skips': 440, 'uncertain': 1, 'corrected': 91}
+250 | 4x paired review every second outline | 34/149 flagged (22.82%). Keep every second at 300. Frozen rows left intact. Suspected rim or tip omissions (PDD prefix, spot in parentheses) 02820(1) 02871(11) 02821(10,6,22,2) 02879(1) 02933(2,4) 02852(6,12,16) 02812(7) 02793(8) 02819(7) 02844(4) 02794(8) 02796(14) 02906(4) 02873(6) 02792(6) 02886(7) 02813(4,6). Excess background, halo or angular tip 02795(2) 02871(9) 02897(4) 02821(16) 02796(10,18) 02905(11) 02884(7) 02872(16) 02852(14). Large crops split into overlapping tiles, repeated labels refer to same outline.
+{'cumulative': 250, 'last': 'PDD02933', 'next_id': 'PDD03100', 'next_worklist_position': 201} Since checkpoint 203 {'photos': 47, 'outlines': 267, 'skips': 449, 'uncertain': 3, 'corrected': 132} Checkpoint 250 {'photos': 50, 'outlines': 299, 'skips': 475, 'uncertain': 3, 'corrected': 150}
