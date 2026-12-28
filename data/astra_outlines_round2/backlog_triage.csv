@@ -1,0 +1,1065 @@
+uncertain_csv_line,photo_id,approx_x,approx_y,question,rotation_applied,category,bin,reason,long_axis_px,candidate_reason,spot_number,photo_level_positive,source
+2,blast_152,423,660,Does narrow reddish extension beyond dark rim belong to spot?,90,other,EXCLUDE,extension of existing mark without separate rim,,,,,backlog_triage
+3,blast_226,481,142,Is upper margin strip dried tissue?,90,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+4,blast_244,626,574,Is thin line underneath fold caused by rubbing?,90,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+5,blast_244,580,197,Is split along blade physical damage?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+6,blast_1213,359,467,Is dark tip on torn blade edge physical damage?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+8,blast_332,221,872,Is dark area beside long split exposed background?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+9,blast_332,242,990,Is pale end of blade dried tissue?,90,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+10,blast_332,228,418,Is lower margin strip physical damage?,90,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+11,blast_572,450,423,Is dry strip alongside split physical damage?,0,dried,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+12,blast_99,443,62,Is pale tissue on torn strip physical damage?,90,torn,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+13,blast_125,253,185,Is angular notch mechanical injury?,90,other,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+14,blast_434,404,487,Is white patch with no dark rim dried tissue?,90,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+17,blast_1112,212,495,Is narrow dark strip on edge part of folded blade?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+18,blast_256,373,491,Is faint tan patch superficial?,90,other,EXCLUDE,no distinct bordered mark at location,,,,,backlog_triage
+19,blast_73,367,625,Is torn edge discolouration physical damage?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+21,blast_1203,207,790,Is margin mark at notch damage?,0,margin,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+22,blast_232,652,853,Is thin stain continuous with vein shadow?,90,glare,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+23,blast_360,451,513,Is narrow dark line only vein shadow?,90,glare,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+24,blast_85,567,613,Is dark stripe along margin physical damage?,90,margin,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+25,blast_85,762,209,Is pale dry tissue part of torn tip?,90,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+26,blast_102,288,926,Is lower strip dried margin?,0,dried,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+27,blast_93,271,4,Is dark lower leaf margin frayed?,90,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+28,blast_93,489,460,Is tip abraded?,90,other,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+29,blast_88,534,501,Is patch directly beside long split from tearing?,90,torn,ESCALATE,Plausible rim with uncertain extent,88,Plausible rim with uncertain extent,,,backlog_triage
+30,blast_207,637,590,Is thin brown margin abrasion?,90,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+31,blast_117,666,446,Is pale stripe through main patch physical damage along vein?,90,other,EXCLUDE,existing outline covers mark,,,,,backlog_triage
+32,blast_267,500,525,Is brown edge along split due to tearing?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+33,blast_267,879,230,Does background leaf have holes along fold?,90,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+34,blast_267,658,920,Is purple mark beside margin damage?,90,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+36,blast_869,414,502,Are dark dashes along fold shadows or separate marks?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+37,blast_869,438,502,Does dark area follow physical groove?,0,other,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+38,blast_869,477,525,Is dark line in crease shadow?,0,glare,EXCLUDE,shadow without separate rim,,,,,backlog_triage
+39,blast_315,638,343,Is discolouration along missing leaf section related to tear?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+40,blast_3,490,826,Does pale patch have complete brown border?,270,other,ESCALATE,Plausible rim with uncertain extent,28,Plausible rim with uncertain extent,,,backlog_triage
+41,blast_3,453,133,Is pointed dry tip physical damage?,270,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+42,blast_63,594,944,Can dark streaks in shade be separated from veins?,90,other,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+43,blast_63,430,640,Is brown tissue beside split due to tear?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+44,blast_116,514,359,Does mark adjoining lengthwise tear reflect physical injury?,90,torn,OUTLINE,visible bordered tissue,,,3,,backlog_triage
+45,blast_59,592,786,Is narrow brown band beside split caused by abrasion?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+46,blast_59,395,851,Is dry margin mechanical damage?,90,dried,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+47,blast_764,510,404,Does slit expose background?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+48,blast_571,480,570,Is discolouration from split leaf?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+49,blast_1296,411,527,Is bleached patch at leaf margin physical damage?,0,margin,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+50,blast_9,820,452,Is dark stripe at margin damage?,90,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+51,blast_259,492,651,Does leaf tear explain bleaching?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+52,blast_338,475,291,Does purple line follow split midrib?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+53,blast_338,522,251,Is this narrow brown streak fold damage?,90,folded,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+54,blast_338,458,3,Is edge discolouration part of same scratch?,90,abrasion,EXCLUDE,image boundary cuts off mark below minimum span,,,,,backlog_triage
+55,blast_27,340,141,Is thin streak on background leaf abrasion?,90,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+56,blast_387,394,430,Does pale extension along vein belong to spot?,0,other,EXCLUDE,extension of existing mark without separate rim,,,,,backlog_triage
+57,blast_690,363,246,Is dot part of vein shadow?,0,glare,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+59,blast_1185,560,410,Is upper margin torn?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+60,blast_1190,459,70,Is dark streak towards cropped tip caused by drying?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+61,blast_1190,546,682,Is dark tissue beside tear physical damage?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+62,blast_278,421,890,Is white stripe from split?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+63,blast_763,440,441,Does slit expose background?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+64,blast_715,390,762,Is pale raised object debris?,0,other,EXCLUDE,surface debris,,,,,backlog_triage
+65,blast_562,798,205,Is darkening at margin physical damage?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+66,blast_562,675,579,Is dark patch confined to leaf edge?,0,margin,EXCLUDE,shadow without separate rim,,,,,backlog_triage
+67,blast_183,347,236,Is marginal strip alongside split mechanical damage?,90,torn,ESCALATE,Plausible rim with uncertain extent,71,Plausible rim with uncertain extent,,,backlog_triage
+68,blast_183,370,237,Is inner stripe part of same tear?,90,torn,ESCALATE,Plausible rim with uncertain extent,32,Plausible rim with uncertain extent,,,backlog_triage
+69,blast_183,578,856,Is marginal darkening related to abrasion?,90,abrasion,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+71,blast_379,293,298,Does patch on leaf edge reflect abrasion?,90,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+72,blast_762,376,544,Does slit expose background?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+73,blast_187,571,177,Is narrow marginal stripe abrasion?,90,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+74,blast_870,483,412,Is pale patch along fold abrasion?,0,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+76,blast_291,448,303,Does dark streak follow split?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+77,blast_291,400,831,Is dark dash at split physical damage?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+78,blast_1060,623,659,Does incomplete border around dry patch follow veins?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+79,blast_1060,801,605,Is opening insect damage?,0,other,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+80,blast_1060,802,0,Does pale margin continue outside frame?,0,margin,EXCLUDE,image boundary cuts off mark below minimum span,,,,,backlog_triage
+81,blast_124,262,578,Does disrupted margin indicate tearing beside pale mark?,90,torn,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,32,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+82,blast_597,519,490,Is pale double mark contiguous with damaged margin?,0,margin,OUTLINE,visible bordered tissue,,,2,,backlog_triage
+83,blast_308,386,372,Is pale strip without closed border abrasion?,90,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+86,blast_1138,381,614,Is pale strip along vein dried damage?,0,dried,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+88,blast_889,508,852,Is black speck debris or early fleck?,0,other,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+89,blast_435,501,105,Does purple strip follow damaged midrib?,90,other,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+90,blast_435,510,475,Is this long split with dark tissue at base physical damage?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+91,blast_1261,664,662,Does pale area with partial rim near edge indicate missing tissue?,0,margin,ESCALATE,Plausible rim with uncertain extent,41,Plausible rim with uncertain extent,,,backlog_triage
+92,blast_97,444,348,Could shadow in deep fold explain this mark?,90,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+93,blast_89,508,539,Is pale lobed tissue on margin related to tearing?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+94,blast_89,543,180,Is this dried margin damage?,90,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+95,blast_238,392,425,Is brown strip along frayed edge physical damage?,90,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+96,blast_795,524,812,Does overlapping leaf hide part of dark patch or cast shadow?,0,glare,EXCLUDE,shadow without separate rim,,,,,backlog_triage
+97,blast_757,588,360,Is grey streak along vein abrasion?,0,abrasion,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+98,blast_919,287,212,Is dark area on dried split tip exposed background?,0,dried,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+99,blast_919,361,586,Does curved brown rim follow physical scrape?,0,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+100,blast_1242,551,512,Does upper dark streak follow split vein?,0,torn,ESCALATE,Plausible rim with uncertain extent,31,Plausible rim with uncertain extent,,,backlog_triage
+101,blast_401,547,951,Is this dark linear mark part of crease?,270,other,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+102,blast_135,559,963,Is this discolouration along leaf edge?,90,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+103,blast_23,535,584,Is fleck in roughened vein debris?,90,other,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+104,blast_451,675,930,Does this pair touch damaged leaf margin?,90,margin,ESCALATE,Plausible rim with uncertain extent,46,Plausible rim with uncertain extent,,,backlog_triage
+105,blast_451,263,211,Is this dark speck on folded margin?,90,folded,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+106,blast_68,695,688,Does this streak follow physical damage along leaf edge?,90,margin,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+107,blast_16,441,428,Is this pale oval dark enough at its rim?,90,other,EXCLUDE,no distinct bordered mark at location,,,,,backlog_triage
+108,blast_16,588,448,Is this margin torn?,90,torn,OUTLINE,visible bordered tissue,,,2,,backlog_triage
+110,blast_474,552,983,Is this pale streak on fold?,90,folded,EXCLUDE,below_escalation_cap,24,Plausible rim with uncertain extent,,,backlog_triage
+111,blast_495,222,407,Is this dried band from torn margin?,90,dried,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+112,blast_848,567,860,Is faint stain beside margin damage?,0,margin,EXCLUDE,no distinct bordered mark at location,,,,,backlog_triage
+114,blast_78,504,470,Is brown border part of longitudinal tear?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+115,blast_78,511,536,Is patch contiguous with torn tissue?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+116,blast_78,467,530,Is dark group beside tear independent of damage?,90,torn,OUTLINE,visible bordered tissue,,,3,,backlog_triage
+117,blast_78,551,962,Is dark tissue confined to deep fold?,90,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+119,blast_78,618,1021,Is cut off fleck continuous with crease?,90,other,EXCLUDE,image boundary cuts off mark below minimum span,,,,,backlog_triage
+120,blast_400,685,330,Is brown strip along margin drying?,90,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+121,blast_469,290,1020,Is clipped mark shadow near margin?,90,margin,EXCLUDE,image boundary cuts off mark below minimum span,,,,,backlog_triage
+122,blast_595,532,488,Does pale bordered tissue continue along damaged outer margin to lower fleck?,0,margin,OUTLINE,visible bordered tissue,,,2,,backlog_triage
+123,blast_84,562,675,Does brown strip follow overlapping leaf margin?,90,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+124,blast_84,651,1004,Is stain debris on background blade?,90,other,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+125,blast_917,425,228,Is dark tissue along split dried tip physical damage?,0,dried,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+126,blast_917,483,614,Is bright open stripe inside brown arc torn tissue or glare?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+127,blast_160,514,504,Is long pale split physical damage extending through adjacent dark lobes?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+128,blast_43,422,876,Is dark mark partly hidden under foreground blade shadow?,90,glare,ESCALATE,Plausible rim with uncertain extent,42,Plausible rim with uncertain extent,,,backlog_triage
+129,blast_786,345,24,Is pale area drying along fold?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+130,blast_76,447,720,Does pale streak have complete dark border or damaged vein?,90,other,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+131,blast_366,421,583,Does brown tissue border physical split?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+132,blast_366,1015,683,Is clipped grey strip shadow or bordered spot?,0,glare,EXCLUDE,image boundary cuts off mark below minimum span,,,,,backlog_triage
+133,blast_482,411,573,Is this dried leaf margin?,90,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+134,blast_662,645,369,Is pale opening insect damage?,0,other,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+135,blast_108,422,690,Does this split explain both dark sides?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+136,blast_873,557,480,Does pale streak above dark spot indicate abrasion?,0,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+137,blast_1113,367,085,Does dark strip follow dried margin?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+138,blast_57,703,526,Is brown rim connected to scratch?,90,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+140,blast_1248,464,279,Is pale tissue exposed by scraping along this streak?,0,other,ESCALATE,Plausible rim with uncertain extent,56,Plausible rim with uncertain extent,,,backlog_triage
+141,blast_260,683,932,Is purple tissue along this deep crease associated with tearing?,90,torn,ESCALATE,Plausible rim with uncertain extent,48,Plausible rim with uncertain extent,,,backlog_triage
+143,blast_55,503,520,Do both narrow dark areas follow a physical split?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+144,blast_1205,313,596,Does this partial pale patch indicate damage to leaf margin?,0,margin,ESCALATE,Plausible rim with uncertain extent,49,Plausible rim with uncertain extent,,,backlog_triage
+145,blast_765,495,505,Is black slit beside spot a hole through leaf?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+146,blast_896,484,905,Is thin black line along crease a scratch?,0,abrasion,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+147,blast_541,73,861,Does small mark touch damaged leaf margin?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+148,blast_1114,553,43,Is dark strip continuous with dried leaf margin?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+149,blast_80,421,221,Is faint brown streak abrasion with debris?,90,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+150,blast_619,487,587,Is dark streak continuous with scraped pale tissue?,0,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+151,blast_593,479,518,Is pale double patch damage on leaf margin?,0,margin,OUTLINE,visible bordered tissue,,,2,,backlog_triage
+152,blast_339,440,452,Is dark area beside continuous split damaged tissue?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+153,blast_339,425,786,Does dark tissue border a long tear along vein?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+154,blast_894,449,875,Is black vein mark physical damage?,0,other,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+155,blast_1062,516,597,Is pale streak with two parallel dark lines split tissue?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+156,blast_1062,689,545,Is hole from feeding damage?,0,other,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+157,blast_915,347,181,Is tip dried or torn?,0,dried,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+158,blast_915,413,562,Does white linear gap indicate physical tear?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+159,blast_1326,225,315,Are raised white flecks insects?,0,other,EXCLUDE,surface debris,,,,,backlog_triage
+160,blast_1326,277,312,Is white glint surface debris?,0,other,EXCLUDE,surface debris,,,,,backlog_triage
+161,blast_1326,792,361,Is white object on surface?,0,other,EXCLUDE,surface debris,,,,,backlog_triage
+162,blast_439,641,301,Is dark patch beside dried margin physical damage?,270,dried,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,52,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+164,blast_1,506,286,Does dark tip belong to same split?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+165,blast_1,423,635,Is long white streak scraped tissue?,90,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+166,blast_1,355,910,Is white band tear?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+167,blast_1,474,409,Is faint line part of abrasion?,90,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+168,blast_140,455,761,Is patch beside fold damaged tissue?,90,folded,ESCALATE,Round dark spot. Confirm separate class policy,27,Round dark spot. Confirm separate class policy,,,backlog_triage
+171,blast_465,432,556,Is large pale area without continuous dark border scraped tissue?,0,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+173,blast_219,844,706,Is this faint patch surface damage?,90,other,EXCLUDE,no distinct bordered mark at location,,,,,backlog_triage
+174,blast_1070,533,396,Are parallel dark seams around bleached tissue caused by splitting?,0,torn,EXCLUDE,existing outline covers mark,,,,,backlog_triage
+175,blast_1070,653,558,Is this hole from physical damage?,0,other,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+176,blast_1070,500,609,Does central line follow tear?,0,torn,EXCLUDE,existing outline covers mark,,,,,backlog_triage
+177,blast_225,730,767,Does exposed white material indicate abrasion along split?,270,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+178,blast_161,477,756,Does pale patch continue into damaged leaf margin?,90,margin,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+179,blast_284,559,988,Is dark tissue beside white streak due to scraping?,90,other,EXCLUDE,below_escalation_cap,23,Plausible rim with uncertain extent,,,backlog_triage
+180,blast_357,482,147,Is this dark strip part of upper leaf margin?,270,margin,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+181,blast_357,690,405,Are white flecks beside dark line scratch damage?,270,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+182,blast_252,471,293,Does faint brown streak follow damaged vein?,270,other,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+183,blast_136,407,590,Is narrow strip beside leaf margin physical damage?,90,margin,ESCALATE,Plausible rim with uncertain extent,81,Plausible rim with uncertain extent,,,backlog_triage
+184,blast_14,372,348,Is pale fleck with faint rim surface abrasion?,90,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+185,blast_67,743,503,Does bleached patch have complete border across bright veins?,90,other,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+186,blast_69,523,753,Does crossing leaf conceal damage near shadow?,90,glare,ESCALATE,Plausible rim with uncertain extent,40,Plausible rim with uncertain extent,,,backlog_triage
+187,blast_818,176,431,Is blurred edge patch shadow or margin damage?,0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+188,blast_818,562,529,Does tan spindle have complete dark border despite blur?,0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+189,blast_517,39,671,Is grey interruption surface damage?,0,other,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+190,blast_441,376,351,Does pale edge strip indicate drying along leaf margin?,270,dried,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+191,blast_282,486,950,Is dark streak confined to fold?,90,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+192,blast_466,110,490,Could long purple streak along vein be scratch?,0,abrasion,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+193,blast_335,314,173,Is dark band caused by fold shadow?,90,folded,EXCLUDE,shadow without separate rim,,,,,backlog_triage
+195,blast_404,544,483,Is dark area adjacent to torn leaf margin?,90,torn,ESCALATE,Plausible rim with uncertain extent,42,Plausible rim with uncertain extent,,,backlog_triage
+196,blast_264,409,429,Is pale margin scratched?,90,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+197,blast_264,475,684,Are parallel broken lines along damaged edge scratches?,90,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+198,blast_264,576,1018,Is second edge mark part of drying strip?,90,dried,EXCLUDE,image boundary cuts off mark below minimum span,,,,,backlog_triage
+199,blast_827,496,177,Does long dried patch lack distinct border?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+200,blast_827,611,970,Is lower margin drying?,0,dried,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+202,blast_323,275,546,Does pale streak joining dark ends indicate abrasion?,90,abrasion,EXCLUDE,extension of existing mark without separate rim,,,,,backlog_triage
+203,blast_224,684,733,Is long pale region with partial border physical damage?,270,other,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+204,blast_708,654,418,Is narrow dark streak part of torn margin?,0,torn,OUTLINE,visible bordered tissue,,,3,,backlog_triage
+205,blast_523,510,495,Does brown strip follow physical split?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+206,blast_526,459,551,Does dark band follow physical split?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+207,blast_485,967,414,Is broad white patch with broken brown rim dried tissue?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+208,blast_485,112,578,Is diagonal linear mark scratch damage?,0,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+209,blast_348,517,491,Is mark part of scuffed vein?,0,other,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+210,blast_359,488,479,Is tan band with tiny holes physical damage?,90,other,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+211,blast_1089,426,839,Is strip beside yellow margin dried tissue?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+212,blast_506,421,023,Is contiguous tan strip edge damage?,90,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+213,blast_506,802,211,Faint tan fleck without distinct border?,90,other,EXCLUDE,no distinct bordered mark at location,,,,,backlog_triage
+214,blast_269,605,879,Is grey mark on vein shadow or dark fleck?,90,glare,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+215,blast_272,476,712,Small grey mark across vein?,90,other,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+216,blast_275,385,694,Is this brown tissue beside a split?,90,torn,EXCLUDE,below_escalation_cap,24,Plausible rim with uncertain extent,,,backlog_triage
+217,blast_275,254,818,Does this dark spot extend onto torn tissue at the margin?,90,torn,EXCLUDE,below_escalation_cap,17,Round dark spot. Confirm separate class policy,,,backlog_triage
+218,blast_505,475,515,Is dark fleck part of lengthwise split?,90,torn,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+219,blast_1250,538,438,Does central split indicate tear with dried tissue?,0,dried,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+220,blast_1106,456,401,Is browning along damaged margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+221,blast_1106,460,435,Is this edge damage?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+222,blast_1106,429,814,Is this brown streak related to margin?,0,margin,OUTLINE,visible bordered tissue,,,4,,backlog_triage
+223,blast_1071,301,945,Does patch end at torn leaf edge?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+224,blast_1266,840,471,Is dry adjacent blade physical damage?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+225,blast_599,549,515,Does lower margin patch extend across torn edge?,0,torn,OUTLINE,visible bordered tissue,,,2,,backlog_triage
+226,blast_641,674,382,Is tan gap between separate dark flecks dried tissue?,0,dried,EXCLUDE,no distinct bordered mark at location,,,,,backlog_triage
+227,blast_881,494,417,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,ESCALATE,Large soft focus mark. Confirm pixel versus photo level use,81,Large soft focus mark. Confirm pixel versus photo level use,,yes,backlog_triage
+228,blast_829,804,520,Is pale line a dried fold?,0,dried,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+229,blast_564,466,466,Is spot crossing fold a tear?,0,torn,EXCLUDE,below_escalation_cap,17,Plausible rim with uncertain extent,,,backlog_triage
+230,blast_564,471,836,Is margin torn?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+231,blast_564,518,995,Is this dried edge damage?,0,dried,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+233,blast_1080,561,1019,Is clipped tip beside margin damaged?,0,margin,EXCLUDE,image boundary cuts off mark below minimum span,,,,,backlog_triage
+234,blast_1047,507,531,Is white residue obscuring dark mark?,0,other,OUTLINE,"white residue, visible rim only",,,1,,backlog_triage
+235,blast_1047,647,717,Does pale strip extend through border into torn tissue?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+236,blast_1092,403,539,Is brown tissue continuous with margin damage?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+237,blast_1092,392,435,Is torn edge discoloured?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+238,blast_1092,354,893,Is marginal strip torn?,0,torn,OUTLINE,visible bordered tissue,,,3,,backlog_triage
+239,blast_1053,511,697,Is pale strip torn or part of dark band?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+240,blast_210,240,660,"large lesion, too blurred to place an edge, include at photo level?",90,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+241,blast_679,630,436,Is dark patch on leaf margin?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+242,blast_824,927,569,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+244,blast_1049,524,564,Does white residue obscure spot?,0,other,OUTLINE,"white residue, visible rim only",,,1,,backlog_triage
+245,blast_1049,665,737,Is white streak a tear through dark band?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+246,blast_1049,489,512,Is brown spot beside margin physical damage?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+247,blast_285,322,261,Is streak damage along scratch?,90,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+248,blast_285,301,300,Does this extend from scratch?,90,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+249,blast_798,502,302,Is pale tissue contiguous with split?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+250,blast_798,547,265,Is adjacent dark streak related to split?,0,torn,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+251,blast_798,477,542,Is white streak physical damage?,0,other,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+252,blast_670,717,878,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+253,blast_1225,426,534,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+254,blast_449,561,771,Is dark tissue on fold or beside tear?,90,torn,ESCALATE,Plausible rim with uncertain extent,43,Plausible rim with uncertain extent,,,backlog_triage
+255,blast_470,399,607,Does dark band surround split along central vein?,90,torn,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+256,blast_1287,478,501,Is margin torn?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+257,blast_1287,574,651,Does brown patch extend to margin?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+258,blast_1287,374,533,Is pale streak dried tissue?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+259,blast_821,691,583,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,ESCALATE,Large soft focus mark. Confirm pixel versus photo level use,90,Large soft focus mark. Confirm pixel versus photo level use,,yes,backlog_triage
+260,blast_821,315,560,Is upper margin dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+261,blast_712,484,454,Is pale line inside dark tissue a split?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+262,blast_666,522,820,Is this physical damage at margin?,0,margin,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+263,blast_666,530,049,Is dark strip along margin shadow?,0,margin,EXCLUDE,shadow without separate rim,,,,,backlog_triage
+264,blast_666,399,1015,Is dark patch partly hidden by crossing leaf?,0,other,EXCLUDE,below_escalation_cap,18,Plausible rim with uncertain extent,,,backlog_triage
+265,blast_313,414,320,Does brown patch follow torn margin?,90,torn,ESCALATE,Plausible rim with uncertain extent,78,Plausible rim with uncertain extent,,,backlog_triage
+266,blast_313,367,403,Is edge dried or torn?,90,dried,ESCALATE,Plausible rim with uncertain extent,98,Plausible rim with uncertain extent,,,backlog_triage
+267,blast_313,302,595,Is this torn margin?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+268,blast_171,664,084,"large lesion, too blurred to place an edge, include at photo level?",90,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+269,blast_171,469,1007,Is patch on cut margin?,90,margin,EXCLUDE,image boundary cuts off mark below minimum span,,,,,backlog_triage
+271,blast_826,625,085,Does pale tissue follow dried fold near margin?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+272,blast_826,677,930,Is this drying along margin?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+273,blast_374,642,442,Is brown tissue on split vein?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+274,blast_374,652,557,Is brown dot on scratch?,0,abrasion,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+275,blast_374,231,507,Is central vein split?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+276,blast_374,444,801,Is margin torn?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+277,blast_175,475,182,Is pale central stripe along vein physical damage?,90,other,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+278,blast_175,479,428,Does broad pale patch follow split veins?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+279,blast_175,495,740,"large lesion, too blurred to place an edge, include at photo level?",90,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+280,blast_231,647,067,Is pale patch beside central split physical damage?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+281,blast_231,423,568,Is lower margin frayed?,90,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+282,blast_45,573,238,Does orange patch contain distinct brown tissue beyond narrow centre?,270,other,EXCLUDE,existing outline covers mark,,,,,backlog_triage
+283,blast_1090,310,971,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+284,blast_5,457,203,Is pale patch partly hidden by overlapping leaf margin?,90,margin,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+285,blast_5,474,606,Is tissue beside torn edge?,90,torn,ESCALATE,Plausible rim with uncertain extent,62,Plausible rim with uncertain extent,,,backlog_triage
+286,blast_5,731,021,Does pale tissue border tear?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+287,blast_709,581,540,Is this dark strip along torn margin physical damage?,0,torn,OUTLINE,visible bordered tissue,,,2,,backlog_triage
+288,blast_336,675,659,Is this pale break at leaf edge part of adjacent mark?,90,margin,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+290,blast_319,827,12,"large lesion, too blurred to place an edge, include at photo level?",90,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+291,blast_1097,250,763,Is this mark along frayed leaf margin damage?,0,margin,OUTLINE,visible bordered tissue,,,3,,backlog_triage
+292,blast_1097,312,402,Does marginal damage explain these small brown flecks?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+293,blast_423,255,574,Is dark band at fold caused by splitting or discolouration?,0,torn,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+294,blast_476,458,421,Is discolouration caused by transverse break?,90,other,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+295,blast_476,628,607,Is this pale patch missing surface tissue?,90,other,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+296,blast_637,255,408,Is this discolouration on leaf margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+297,blast_637,345,484,Is this pale patch physical damage?,0,other,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+298,blast_637,115,493,Is pale band with interrupted faint border a scratch?,0,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+299,blast_1182,422,358,Is long dark strip at frayed margin mechanical damage?,0,margin,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,68,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+300,blast_1076,488,247,Is narrow stripe a scratch along vein?,0,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+301,blast_1076,500,483,Is white streak along split vein damage?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+303,blast_726,527,699,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+304,blast_726,456,847,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+305,blast_726,491,874,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+306,blast_726,550,877,Is rectangular hole mechanical damage?,0,other,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+308,blast_520,473,193,Is white longitudinal split physical damage?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+309,blast_520,390,556,Is this deposit or torn tissue?,90,torn,EXCLUDE,surface debris,,,,,backlog_triage
+310,blast_1278,454,59,Does violet strip follow leaf margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+311,blast_1278,321,538,Does spot meet leaf margin?,0,margin,EXCLUDE,below_escalation_cap,20,Round dark spot. Confirm separate class policy,,,backlog_triage
+312,blast_733,552,213,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+313,blast_733,637,925,Physical hole along blade?,0,other,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+314,blast_270,454,934,Is streak part of damaged margin?,90,margin,OUTLINE,visible bordered tissue,,,3,,backlog_triage
+315,blast_479,279,780,Is pale centre bounded on right?,0,other,ESCALATE,Plausible rim with uncertain extent,36,Plausible rim with uncertain extent,,,backlog_triage
+316,blast_479,35,895,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+317,blast_479,317,927,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+318,blast_639,377,433,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+319,blast_639,22,478,Is pale band physical damage?,0,other,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+321,blast_934,544,602,Can dark patch be separated from deep fold shadow?,0,folded,ESCALATE,Plausible rim with uncertain extent,72,Plausible rim with uncertain extent,,,backlog_triage
+322,blast_302,829,134,Is long pale patch dried tissue?,90,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+323,blast_302,889,66,Is brown strip part of dried margin?,90,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+325,blast_732,487,202,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+326,blast_732,597,900,Is opening a tear?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+327,blast_1075,385,587,Does pale tissue meet damaged margin?,0,margin,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+328,blast_1075,372,760,Does pale patch follow margin damage?,0,margin,ESCALATE,Plausible rim with uncertain extent,49,Plausible rim with uncertain extent,,,backlog_triage
+329,blast_1075,351,865,Is dark fleck part of edge strip?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+330,blast_532,466,60,Does long pale streak follow split tissue?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+331,blast_1245,489,815,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+332,blast_823,861,580,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+333,blast_823,651,571,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+334,blast_823,790,634,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+335,blast_420,485,880,Is white line next to brown tissue a tear?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+336,blast_81,497,569,Does dark fold continue beyond central mark?,90,folded,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+337,blast_450,469,335,Does pale centre meet leaf margin?,90,margin,ESCALATE,Plausible rim with uncertain extent,38,Plausible rim with uncertain extent,,,backlog_triage
+338,blast_450,436,295,"large lesion, too blurred to place an edge, include at photo level?",90,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+339,blast_450,618,536,"large lesion, too blurred to place an edge, include at photo level?",90,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+340,blast_450,520,979,"large lesion, too blurred to place an edge, include at photo level?",90,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+341,blast_450,517,119,Is streak along leaf margin physical damage?,90,margin,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+342,blast_450,326,762,Is mark on leaf margin?,90,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+343,blast_450,277,572,Does edge damage explain dark strip?,90,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+344,blast_1102,470,763,Can dark streak be separated from pale deposit on vein?,0,other,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+345,blast_1102,382,285,Is margin torn?,0,torn,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+346,blast_1102,393,341,Is tissue adjacent to missing section mechanical damage?,0,other,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+347,blast_1102,394,405,Is mark on dried edge?,0,dried,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+348,blast_1102,399,438,Is cluster associated with edge damage?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+349,blast_1102,350,811,Is streak inside dried margin?,0,dried,OUTLINE,visible bordered tissue,,,3,,backlog_triage
+350,blast_710,550,758,Is thin strip caused by torn edge?,0,torn,OUTLINE,visible bordered tissue,,,2,,backlog_triage
+351,blast_1095,465,674,Are paired spots on damaged margin?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+352,blast_1095,465,646,Is discolouration related to tear?,0,torn,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+353,blast_1095,444,532,Is brown strip along tear mechanical damage?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+354,blast_1095,459,585,Is dark line part of same tear?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+355,blast_112,690,899,Does dark spot touch dried margin?,90,dried,EXCLUDE,below_escalation_cap,21,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+356,blast_1072,303,862,Does pale patch meet damaged edge?,0,margin,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+357,blast_643,604,339,Is pale strip with dark ends dried damage?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+358,blast_933,638,142,Is long white strip beside folded margin a tear or enclosed centre?,0,torn,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+359,blast_1032,722,208,Is pale streak beside vein bordered or scratched?,0,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+360,blast_1044,660,716,Is bright slit within dark band a physical tear or pale centre?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+361,blast_737,259,186,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+362,blast_737,366,810,Is this a hole in leaf?,0,other,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+363,blast_353,494,457,Is long pale strip on margin connected to dark patch?,90,margin,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+365,blast_454,122,292,Is dark tissue part of marginal damage?,90,margin,ESCALATE,Round dark spot. Confirm separate class policy,29,Round dark spot. Confirm separate class policy,,,backlog_triage
+366,blast_891,255,18,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+367,blast_891,465,328,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+368,blast_683,534,392,Is spot cut by leaf margin?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+369,blast_1293,511,535,Is fleck on leaf edge?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+371,blast_448,598,1002,Is dark area touching edge separate from shadow?,90,margin,ESCALATE,Plausible rim with uncertain extent,52,Plausible rim with uncertain extent,,,backlog_triage
+372,blast_1265,339,486,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+373,blast_1265,956,475,Is edge drying?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+374,blast_538,396,189,Is faded streak along vein a scratch?,90,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+375,blast_437,445,580,Does dark tissue cross lengthwise fold or follow injury?,270,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+376,blast_437,642,931,Is this edge damage?,270,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+377,blast_369,18,873,Source box on finger. Ignore?,0,other,EXCLUDE,finger outside leaf,,,,,backlog_triage
+378,blast_427,23,563,Does cut off patch have a complete dark border?,0,other,EXCLUDE,image boundary cuts off mark below minimum span,,,,,backlog_triage
+379,blast_1325,412,871,Does long pale band running from droplet to bottom indicate physical damage?,0,other,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+380,blast_1325,355,960,Is long narrow streak dark damage along vein?,0,other,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+381,blast_744,502,128,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+382,blast_744,560,695,Is cutout physical damage?,0,other,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+383,blast_235,232,325,"large lesion, too blurred to place an edge, include at photo level?",90,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+384,blast_235,194,373,"large lesion, too blurred to place an edge, include at photo level?",90,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+386,blast_237,510,99,Is pale patch without dark rim abrasion?,90,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+387,blast_237,398,172,Is brown strip damage on fold?,90,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+388,blast_237,413,210,Is this dried tissue?,90,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+389,blast_237,550,570,Does extensive pale damage reaching torn margin include lesion tissue?,90,torn,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+390,blast_237,610,396,Is pale area on torn edge separate?,90,torn,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,36,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+391,blast_237,536,378,Is this ring part of dried patch?,90,dried,EXCLUDE,below_escalation_cap,23,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+392,blast_237,505,465,Is this pale patch continuous with damaged area?,90,other,OUTLINE,visible bordered tissue,,,4,,backlog_triage
+393,blast_237,438,350,Pale fleck without complete rim?,90,other,EXCLUDE,no distinct bordered mark at location,,,,,backlog_triage
+394,blast_417,455,580,Is thin dark strip along marginal vein damage between marks?,90,margin,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+395,blast_1289,423,253,Brown strip on second leaf margin?,0,margin,EXCLUDE,below_escalation_cap,19,Plausible rim with uncertain extent,,,backlog_triage
+396,blast_1289,654,811,Is this dried leaf edge?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+397,blast_436,452,501,Should continuous narrow brown line along central vein be treated as mechanical damage?,270,other,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+398,blast_1010,405,739,Does dark patch along discoloured leaf margin have separate boundary?,0,margin,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+399,blast_1010,502,695,Is pale band dried tissue?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+400,blast_496,386,540,Does dark band follow fold or mark?,90,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+401,blast_496,713,484,"large lesion, too blurred to place an edge, include at photo level?",90,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+402,blast_496,417,921,Is thin band shadow on ridge?,90,glare,EXCLUDE,shadow without separate rim,,,,,backlog_triage
+403,blast_730,347,243,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+404,blast_730,501,856,Hole through blade?,0,other,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+405,blast_508,578,819,Discolouration along margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+406,blast_1088,510,698,Is long streak on yellowing edge damage?,0,margin,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,94,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+407,blast_1088,533,855,Tear beside dried area?,0,dried,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+408,blast_663,526,349,Hole through blade?,0,other,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+409,blast_318,359,431,Vein shadow or brown streak?,90,glare,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+411,blast_110,320,639,Pale scratches or dried patch?,270,dried,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+412,blast_110,470,650,Damage to rear leaf?,270,other,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+413,blast_371,445,620,Discolouration alongside split?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+415,blast_276,560,155,Purple strip along leaf margin. Include?,90,margin,ESCALATE,Plausible rim with uncertain extent,31,Plausible rim with uncertain extent,,,backlog_triage
+416,blast_490,615,940,Dark streak along margin. Include?,90,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+417,blast_1086,489,1005,Dark stripe at bottom near fold. Include?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+418,blast_529,314,453,Dark band follows fold between leaves. Include?,90,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+419,blast_999,345,335,Is this torn margin physical damage?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+420,blast_325,800,220,Is this long discoloured margin damage?,90,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+421,blast_635,189,473,Is this elongated patch dried tissue with partial border?,0,dried,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,102,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+423,blast_738,260,129,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+424,blast_738,409,914,Is dark margin from tearing?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+425,blast_1013,724,664,Does pale slit extending along margin indicate tearing?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+426,blast_665,422,827,Is faint adjacent loop physical damage?,0,other,EXCLUDE,no distinct bordered mark at location,,,,,backlog_triage
+427,blast_665,531,900,Is edge discolouration caused by tearing?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+428,blast_929,647,901,Is long pale patch at margin mechanical damage?,0,margin,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,88,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+429,blast_1110,483,144,Is brown streak beside torn edge damage?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+430,blast_1110,543,243,Is dark streak in shaded fold discoloured tissue?,0,folded,EXCLUDE,shadow without separate rim,,,,,backlog_triage
+431,blast_1110,666,889,Does brown ring reach damaged leaf margin?,0,margin,ESCALATE,Plausible rim with uncertain extent,40,Plausible rim with uncertain extent,,,backlog_triage
+432,blast_458,825,621,Does purple streak along margin reflect damage?,270,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+433,blast_1077,528,964,Is pale streak beside yellow fold physical damage?,0,folded,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,78,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+434,blast_855,375,628,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+435,blast_855,082,750,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+436,blast_855,075,842,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+437,blast_711,380,754,Does dark spot touch leaf margin?,0,margin,EXCLUDE,below_escalation_cap,16,Round dark spot. Confirm separate class policy,,,backlog_triage
+438,blast_711,491,850,Is dark tissue beside tear mechanical damage?,0,torn,ESCALATE,Plausible rim with uncertain extent,27,Plausible rim with uncertain extent,,,backlog_triage
+439,blast_692,596,263,Does purple streak run into dry margin?,0,dried,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+440,blast_692,494,368,Is faded streak part of fold or distinct mark?,0,folded,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+441,blast_1317,311,344,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+442,blast_1317,408,355,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+443,blast_1317,361,420,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+444,blast_1317,356,448,Is pale patch dried tissue?,0,dried,EXCLUDE,no distinct bordered mark at location,,,,,backlog_triage
+445,blast_1321,215,301,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+446,blast_1321,305,309,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+447,blast_1321,262,397,Is pale patch dried tissue?,0,dried,EXCLUDE,no distinct bordered mark at location,,,,,backlog_triage
+448,blast_741,673,733,Is missing tissue from tear?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+449,blast_393,315,237,Is pale band on fold physical damage?,90,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+450,blast_1288,426,838,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+451,blast_1288,401,990,Is brown strip on leaf margin damage?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+452,blast_426,640,731,Is dark patch continuous with dried margin?,0,dried,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,107,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+453,blast_630,520,422,Does pale patch have continuous border?,0,other,OUTLINE,visible bordered tissue,,,3,,backlog_triage
+454,blast_630,064,467,Does pale patch cross fold?,0,folded,ESCALATE,Plausible rim with uncertain extent,70,Plausible rim with uncertain extent,,,backlog_triage
+455,blast_630,315,480,Is long pale streak dried tissue or bordered lesion?,0,dried,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,128,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+456,blast_630,774,451,Is tan spot connected to streak?,0,other,OUTLINE,visible bordered tissue,,,4,,backlog_triage
+457,blast_1002,354,224,Is leaf edge torn?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+458,blast_1320,157,375,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+459,blast_334,657,586,Is strip part of margin?,90,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+460,blast_351,295,450,Does dark band belong to damaged margin?,0,margin,ESCALATE,Plausible rim with uncertain extent,68,Plausible rim with uncertain extent,,,backlog_triage
+461,blast_351,024,457,Is strip on edge physical damage?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+462,blast_1199,603,422,Is pale patch dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+463,blast_1199,538,544,Is adjacent slit physical damage?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+464,blast_438,669,489,Is long strip shadow or margin damage?,270,margin,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+465,blast_438,650,730,Does dark band follow damaged margin?,270,margin,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+466,blast_13,382,191,Is discolouration beside leaf edge damage?,90,margin,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+467,blast_13,429,797,Is streak beside split vein physical damage or surface debris?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+468,blast_62,246,126,Does dark band follow margin?,90,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+469,blast_1003,021,555,Is dark area shadow along folded vein?,0,folded,EXCLUDE,shadow without separate rim,,,,,backlog_triage
+470,blast_1291,515,724,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+471,blast_1291,558,771,Is pale strip on leaf margin damage?,0,margin,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+472,blast_507,740,917,Is dark opening physical tear?,270,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+473,blast_546,340,680,Is border absent below pale patch?,0,other,ESCALATE,Plausible rim with uncertain extent,49,Plausible rim with uncertain extent,,,backlog_triage
+474,blast_546,580,706,Does long strip follow margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+475,blast_546,120,734,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+476,blast_819,013,478,Is clipped strip beside margin damage?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+477,blast_50,722,520,Does long streak follow damaged margin?,90,margin,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+478,blast_50,706,821,Is streak confined to margin?,90,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+479,blast_504,647,185,Is dark line part of fold beside grey abrasion?,90,abrasion,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+480,blast_739,532,791,Is hole physical damage?,0,other,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+481,blast_481,815,396,Does pale streak beside tip have dark border?,0,other,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+482,blast_514,283,1022,Is clipped band on margin?,90,margin,EXCLUDE,image boundary cuts off mark below minimum span,,,,,backlog_triage
+483,blast_514,331,008,Is colour along margin damage?,90,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+484,blast_1262,623,472,Is brown fleck associated with abrasion?,0,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+485,blast_1262,676,467,Does discolouration sit beside tear?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+486,blast_1262,478,546,Is pale area dried tissue?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+487,blast_1244,548,801,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+488,blast_1244,560,846,Is pale patch beside streak bounded by damaged tissue?,0,other,ESCALATE,Plausible rim with uncertain extent,45,Plausible rim with uncertain extent,,,backlog_triage
+489,blast_513,265,514,Is strip along damaged margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+490,blast_487,281,481,Is pale area contiguous with damaged edge?,90,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+491,blast_487,552,799,Does lesion touch tear?,90,torn,ESCALATE,Plausible rim with uncertain extent,61,Plausible rim with uncertain extent,,,backlog_triage
+492,blast_534,435,556,Is pale linear mark scratch?,0,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+494,blast_1254,730,456,Is angular dark object debris?,0,other,EXCLUDE,surface debris,,,,,backlog_triage
+495,blast_321,451,878,Is continuous brown line vein damage?,90,other,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+497,blast_930,579,683,Is elongated pale mark at margin associated with tear?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+498,blast_1282,406,818,Is fleck on torn margin?,0,torn,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+500,blast_1001,312,300,Is margin torn?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+501,blast_549,459,847,Is streak alongside tear?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+502,blast_952,734,025,Is brown band dried blade?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+503,blast_952,389,307,Is patch interrupted by overlapping blade at margin?,0,margin,ESCALATE,Plausible rim with uncertain extent,96,Plausible rim with uncertain extent,,,backlog_triage
+504,blast_347,982,501,Is streak dried tissue with adjacent marks?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+505,blast_347,945,522,Is fleck on abrasion?,0,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+506,blast_347,972,539,Is mark on dried strip?,0,dried,EXCLUDE,below_escalation_cap,17,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+507,blast_347,851,611,Is mark beside margin damage?,0,margin,OUTLINE,visible bordered tissue,,,4,,backlog_triage
+508,blast_290,490,649,Is streak part of split?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+509,blast_290,502,807,Is tissue beside tear damaged?,90,torn,ESCALATE,Plausible rim with uncertain extent,28,Plausible rim with uncertain extent,,,backlog_triage
+510,blast_345,951,554,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+511,blast_444,539,071,Is pale streak along vein scar tissue?,270,other,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+512,blast_444,618,114,Is diffuse strip part of fold?,270,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+513,blast_419,497,562,Is brown mark beside split mechanical?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+514,blast_429,174,757,Is fleck on dried streak?,0,dried,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+515,blast_61,631,318,Is dark tissue continuous with dried margin?,90,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+517,blast_61,565,794,Does brown shading follow fold?,90,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+518,blast_664,524,129,Is streak beside margin damage?,0,margin,OUTLINE,visible bordered tissue,,,3,,backlog_triage
+520,blast_1280,352,543,Is diffuse orange patch discolouration only?,0,other,EXCLUDE,no distinct bordered mark at location,,,,,backlog_triage
+521,blast_1280,354,565,Does orange patch lack dark tissue?,0,other,EXCLUDE,no distinct bordered mark at location,,,,,backlog_triage
+522,blast_1280,375,510,Is patch yellowing without dark border?,0,other,EXCLUDE,no distinct bordered mark at location,,,,,backlog_triage
+523,blast_537,198,326,Is brown tissue alongside scratch?,90,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+524,blast_537,196,675,Is dark strip alongside split margin?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+525,blast_77,411,323,"large lesion, too blurred to place an edge, include at photo level?",90,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+526,blast_735,644,218,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+527,blast_735,691,915,Is opening physical damage?,0,other,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+528,blast_509,248,475,Is linear discoloration crease damage?,0,other,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+529,blast_274,351,503,"large lesion, too blurred to place an edge, include at photo level?",90,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+530,blast_274,419,987,"large lesion, too blurred to place an edge, include at photo level?",90,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+532,blast_545,321,490,Is pale strip along torn margin?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+533,blast_521,187,040,Is streak along dried margin?,90,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+534,blast_727,419,355,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+535,blast_727,532,878,Is opening physical damage?,0,other,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+536,blast_634,401,399,Is dark mark at margin damaged tissue?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+537,blast_634,505,473,Does pale patch lack dark rim?,0,other,EXCLUDE,no distinct bordered mark at location,,,,,backlog_triage
+538,blast_634,238,494,Is long stripe dried tissue?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+539,blast_634,012,493,Is pale patch at frame edge dried damage?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+541,blast_1192,446,788,Does brown strip follow fold?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+542,blast_1297,247,651,Is faded ring on dried patch?,0,dried,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,29,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+543,blast_1297,304,652,Is long streak scratch damage?,0,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+544,blast_1211,285,025,Is margin dry or damaged?,0,dried,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+545,blast_1211,680,738,Is edge in contact with crossing leaf shadow?,0,margin,ESCALATE,Plausible rim with uncertain extent,31,Plausible rim with uncertain extent,,,backlog_triage
+546,blast_945,290,181,Is dark spot connected to damaged edge?,0,margin,OUTLINE,visible bordered tissue,,,3,,backlog_triage
+547,blast_1312,550,895,Is discoloration along margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+548,blast_381,822,667,Is strip part of torn tip?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+549,blast_1256,687,571,Does incomplete rim surround abrasion near margin?,0,abrasion,OUTLINE,visible bordered tissue,,,1,,backlog_triage
+551,blast_1197,501,557,Is dark streak beside split?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+552,blast_1197,533,489,Is tissue on fold damaged?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+553,blast_1197,509,771,Is grey line fold shadow?,0,folded,EXCLUDE,shadow without separate rim,,,,,backlog_triage
+554,blast_346,390,526,Is streak along vein abrasion?,0,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+555,blast_503,761,449,Is dark line crease shadow?,0,glare,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+556,blast_1107,578,554,Is mark touching physical leaf margin?,0,margin,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+557,blast_997,477,889,Is streak along vein fold?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+558,blast_1073,359,660,Is pale patch continuous with damaged margin?,0,margin,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+560,blast_1111,349,068,Is dried strip at torn tip physical damage?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+561,blast_1111,389,226,Is red tissue at interface of dried margin?,0,dried,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,28,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+562,blast_1111,454,324,Is pale line inside fold or spot?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+563,blast_1111,620,940,Is brown tissue beside margin damage?,0,margin,ESCALATE,Plausible rim with uncertain extent,34,Plausible rim with uncertain extent,,,backlog_triage
+564,blast_926,642,661,Does pale stripe follow damaged margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+565,blast_515,409,053,Is dark tissue along split?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+566,blast_515,387,157,Does streak follow fold?,90,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+567,blast_515,242,222,Does mark run into leaf edge?,90,margin,ESCALATE,Plausible rim with uncertain extent,66,Plausible rim with uncertain extent,,,backlog_triage
+568,blast_515,421,381,Is linear mark beside tear?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+569,blast_500,594,594,Is pale line scratch damage?,0,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+570,blast_1193,534,026,Is brown mark along margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+571,blast_1193,477,704,Is elongated mark beside split?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+572,blast_1193,503,646,Is dark tissue on fold?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+573,blast_1150,190,897,Is brown fleck connected to margin damage?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+574,blast_1150,935,602,Is patch on torn tip?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+575,blast_950,526,449,Is dark area connected to margin?,0,margin,OUTLINE,visible bordered tissue,,,6,,backlog_triage
+576,blast_1304,582,463,Is mark associated with tear?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+578,blast_510,492,451,Is long stripe crease damage?,0,other,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+580,blast_488,478,850,Is longitudinal opening a tear?,90,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+581,blast_1302,484,791,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+582,blast_948,603,375,Is edge mark margin damage?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+583,blast_948,622,139,Is dark strip at margin torn?,0,torn,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+584,blast_1118,580,32,Is fleck on margin?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+585,blast_1118,526,232,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+586,blast_1000,454,801,Is this dark vein discoloration or distinct elongated lesion?,0,other,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+588,blast_555,927,429,Is upper black streak beside tear?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+589,blast_555,149,446,Is long brown streak caused by crease?,0,other,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+590,blast_555,228,632,Is this pale scraped area with brown margins physical damage?,0,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+591,blast_556,823,509,Is this beside physical tear?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+592,blast_556,629,568,Is long black band damage along split?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+593,blast_958,314,199,Are marks on dried margin damage?,0,dried,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,33,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+594,blast_958,332,353,Does spot cross leaf margin?,0,margin,EXCLUDE,below_escalation_cap,21,Round dark spot. Confirm separate class policy,,,backlog_triage
+595,blast_958,329,435,Is band along split physical damage?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+596,blast_958,336,491,Are parallel lines next to tear damaged?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+597,blast_958,348,559,Is discoloration along edge a lesion?,0,margin,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,41,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+598,blast_958,354,914,Is spot on pale margin?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+599,blast_958,358,1020,Is small edge mark physical damage?,0,margin,EXCLUDE,image boundary cuts off mark below minimum span,,,,,backlog_triage
+600,blast_961,309,30,Is upper pair on drying margin?,0,dried,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,29,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+601,blast_961,325,171,Is brown mark along fold?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+602,blast_961,329,236,Is dark streak on edge?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+603,blast_961,333,295,Is this beside tear?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+604,blast_961,346,354,Is margin discoloration mechanical?,0,margin,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,39,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+605,blast_961,353,683,Is this on edge of folded leaf?,0,folded,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+606,blast_961,358,801,Does dark band follow split?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+607,blast_961,491,894,Is edge damage present?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+608,blast_961,381,998,Is dried leaf tip damaged?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+609,blast_961,464,884,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+610,blast_560,480,60,Is this streak along fold damaged?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+611,blast_560,915,419,Does mark touch split below?,0,torn,OUTLINE,visible bordered tissue,,,14,,backlog_triage
+612,blast_956,409,192,Are paired marks on dried margin?,0,dried,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,31,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+613,blast_956,412,301,Is margin damaged?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+614,blast_956,441,345,Is this beside drying edge?,0,dried,EXCLUDE,below_escalation_cap,24,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+615,blast_956,438,421,Is discoloration along torn edge?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+616,blast_956,448,478,Is dark band along split?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+617,blast_956,470,541,Does spot touch margin?,0,margin,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,40,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+618,blast_956,500,897,Is fleck against dry margin?,0,dried,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+619,blast_956,508,1010,Is edge streak physical damage?,0,margin,EXCLUDE,image boundary cuts off mark below minimum span,,,,,backlog_triage
+621,blast_963,498,271,Is gray streak margin damage?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+622,blast_963,514,311,Is dark area on margin?,0,margin,EXCLUDE,below_escalation_cap,17,Round dark spot. Confirm separate class policy,,,backlog_triage
+623,blast_963,518,375,Is dark strip physical damage?,0,other,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+624,blast_963,532,427,Is this on dry fold?,0,dried,EXCLUDE,below_escalation_cap,19,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+625,blast_963,546,484,Does spot touch dried margin?,0,dried,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,35,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+626,blast_963,591,903,Is long streak edge damage?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+627,blast_963,724,994,Is spot on drying edge?,0,dried,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+628,blast_963,695,982,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+629,blast_951,599,274,Is this margin damage?,0,margin,EXCLUDE,below_escalation_cap,19,Plausible rim with uncertain extent,,,backlog_triage
+630,blast_951,595,536,Is this mark on leaf edge?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+631,blast_557,610,528,Is this pale patch beside scratch?,0,abrasion,OUTLINE,visible bordered tissue,,,7,,backlog_triage
+632,blast_557,415,603,Does long streak follow split?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+634,blast_962,389,156,Is edge damaged?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+635,blast_962,413,211,Does mark cross dry leaf margin?,0,dried,EXCLUDE,below_escalation_cap,16,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+636,blast_962,410,266,Is brown band margin discoloration?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+637,blast_962,416,322,Is streak beside tear?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+638,blast_962,435,383,Is this edge damage?,0,margin,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,36,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+639,blast_962,455,697,Is dark area on margin?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+640,blast_962,460,815,Is dark band along margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+641,blast_962,585,915,Is this edge damage?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+643,blast_1270,500,701,Is spot right against margin damaged?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+644,blast_486,940,424,Does pale streak border scratch?,0,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+646,blast_486,669,502,Does spot continue along crease?,0,other,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+647,blast_486,585,531,Is linear discoloration a scratch?,0,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+648,blast_486,414,604,Is dark strip part of long leaf split?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+649,blast_486,769,660,Is dried elongated mark below split damage?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+650,blast_486,821,938,Is mark beside crease damage?,0,other,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+651,blast_558,463,544,Is this brown line a vein scratch?,0,abrasion,EXCLUDE,vein or linear streak without separate rim,,,,,backlog_triage
+652,blast_558,063,773,Is dark patch within scratch?,0,abrasion,EXCLUDE,surface abrasion without separate rim,,,,,backlog_triage
+653,blast_559,663,53,Is dark streak touching top margin?,0,margin,OUTLINE,visible bordered tissue,,,12,,backlog_triage
+654,blast_559,681,126,Is this caused by a fold?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+655,PDD02249,32,177,Is strip at leaf margin damage?,0,margin,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+656,PDD02249,370,273,Is folded edge torn?,0,torn,ESCALATE,Plausible rim with uncertain extent,117,Plausible rim with uncertain extent,,,backlog_triage
+657,PDD02249,437,508,Is patch on damaged edge?,0,margin,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+658,PDD02249,695,630,Is long pale margin damage?,0,margin,ESCALATE,Plausible rim with uncertain extent,92,Plausible rim with uncertain extent,,,backlog_triage
+659,PDD02249,769,358,Does patch continue alongside split?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+660,PDD02249,275,860,Is this tear damage?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+663,PDD03840,545,564,Is pink patch at margin damage?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+664,PDD03840,626,980,Is pale patch on margin damage?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+665,PDD03840,647,1308,Is edge drying?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+667,PDD03191,899,483,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+668,PDD03039,530,624,Is this tissue on folded tip?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+669,PDD03039,516,701,Does pale band follow crease?,0,other,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+670,PDD03039,715,611,Is long margin damage?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+671,PDD03039,870,649,Is dried strip physical damage?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+672,PDD03039,490,886,Is this tear damage?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+673,PDD03039,259,880,Is tan tip damage?,0,other,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+674,PDD03039,629,1128,Is pale band at edge damage?,0,margin,ESCALATE,Plausible rim with uncertain extent,81,Plausible rim with uncertain extent,,,backlog_triage
+675,PDD03039,729,1144,Are dark rims beside dried tip?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+676,PDD03785,741,514,Is blurred pink tip damage?,0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+678,PDD04398,280,610,Does dark edge continue into broken tip?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+679,PDD04398,464,793,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,ESCALATE,Large soft focus mark. Confirm pixel versus photo level use,87,Large soft focus mark. Confirm pixel versus photo level use,,yes,backlog_triage
+680,PDD03197,492,404,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+681,PDD03197,523,865,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+682,PDD03197,596,1122,Does dark band run into torn margin?,0,torn,ESCALATE,Plausible rim with uncertain extent,65,Plausible rim with uncertain extent,,,backlog_triage
+683,PDD03197,730,1063,Is long strip margin damage?,0,margin,OUTLINE,visible bordered tissue,,,1,,backlog_triage
+684,PDD03197,284,1312,Is edge drying?,0,dried,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+685,PDD02120,433,583,Is patch beside folded tip damage?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+686,PDD02120,612,579,Is pink margin torn?,0,torn,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+687,PDD02120,550,1095,Is large patch on split margin?,0,torn,ESCALATE,Plausible rim with uncertain extent,79,Plausible rim with uncertain extent,,,backlog_triage
+689,PDD02120,86,881,Is folded tip dry?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+690,PDD02320,448,442,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+691,PDD02320,573,507,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+692,PDD02320,989,431,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+693,PDD02320,414,731,Is blurred strip at edge damage?,0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+695,PDD04010,455,730,Is grey band on split blade?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+696,PDD03380,564,883,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+697,PDD02701,511,841,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+699,PDD02701,557,885,Is broad pale streak margin damage?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+700,PDD02701,204,719,Is edge split?,0,torn,EXCLUDE,below_escalation_cap,23,Plausible rim with uncertain extent,,,backlog_triage
+701,PDD02701,232,753,Is streak alongside margin?,0,margin,OUTLINE,visible bordered tissue,,,2,,backlog_triage
+702,PDD02701,386,858,Is pink edge torn?,0,torn,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+703,PDD02701,807,329,Is bright tip dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+704,PDD03720,609,246,Is fleck on folded edge?,0,folded,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+705,PDD03720,493,724,Is reddish strip torn?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+706,PDD03720,1014,451,Is patch contiguous with split margin?,0,torn,ESCALATE,Plausible rim with uncertain extent,137,Plausible rim with uncertain extent,,,backlog_triage
+707,PDD03720,921,802,Is patch at crease damage?,0,other,OUTLINE,visible bordered tissue,,,3,,backlog_triage
+708,PDD03720,430,909,Is pale blade torn?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+709,PDD03720,1051,366,Is narrow mark beside split?,0,torn,ESCALATE,Plausible rim with uncertain extent,41,Plausible rim with uncertain extent,,,backlog_triage
+710,PDD03535,664,485,Is dried tip physical damage?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+711,PDD03615,374,859,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+712,PDD03615,47,686,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+713,PDD03615,104,679,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+714,PDD03615,100,718,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+715,PDD02957,591,927,Is tan strip drying along margin?,0,dried,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+716,PDD02705,409,671,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+717,PDD02705,502,623,Is bleached edge torn?,0,torn,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+718,PDD02705,340,736,Does pink strip follow margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+719,PDD03338,351,640,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+720,PDD03338,602,468,Is folded tip damaged?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+721,PDD03616,513,820,Is central pale blade dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+722,PDD03616,147,1316,Is lower margin drying?,0,dried,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+723,PDD03200,20,616,Is strip on torn edge?,0,torn,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+724,PDD03200,510,715,Is pink edge split?,0,torn,OUTLINE,visible bordered tissue,,,4,,backlog_triage
+725,PDD03200,434,740,Is streak touching margin?,0,margin,ESCALATE,Plausible rim with uncertain extent,59,Plausible rim with uncertain extent,,,backlog_triage
+726,PDD03200,350,888,Does band follow margin damage?,0,margin,OUTLINE,visible bordered tissue,,,5,,backlog_triage
+727,PDD03200,419,897,Is neighbouring edge torn?,0,torn,ESCALATE,Plausible rim with uncertain extent,96,Plausible rim with uncertain extent,,,backlog_triage
+728,PDD03200,692,702,Is white patch glare?,0,glare,ESCALATE,Plausible rim with uncertain extent,32,Plausible rim with uncertain extent,,,backlog_triage
+730,PDD03200,238,600,Is leaf split under crossing blade?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+731,PDD03200,211,665,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+732,PDD04344,423,805,Is dark margin damage?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+735,PDD04344,780,763,Is bent tip torn?,0,torn,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+736,PDD03758,456,548,Is faint mark on margin?,0,margin,ESCALATE,Plausible rim with uncertain extent,39,Plausible rim with uncertain extent,,,backlog_triage
+737,PDD03758,452,612,Is white centre next to tear?,0,torn,OUTLINE,"bright centre beside tear, visible extent only",,,3,,backlog_triage
+740,PDD03758,196,1000,Is long pale strip margin damage?,0,margin,ESCALATE,Plausible rim with uncertain extent,111,Plausible rim with uncertain extent,,,backlog_triage
+741,PDD03758,233,950,Is opposite margin torn?,0,torn,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+742,PDD03758,601,1167,Is tan edge dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+743,PDD03758,478,1243,Is pale patch missing dark border?,0,other,OUTLINE,"bright centre, visible extent only",,,4,,backlog_triage
+745,PDD03331,582,662,Does overexposure obscure border?,0,other,ESCALATE,Plausible rim with uncertain extent,125,Plausible rim with uncertain extent,,,backlog_triage
+747,PDD03331,933,958,Is neighbouring margin torn?,0,torn,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+748,PDD03331,996,899,Does pale patch follow margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+750,PDD03831,275,522,Does patch run along edge?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+751,PDD03831,494,403,Is faint rim at clipped tip damage?,0,other,ESCALATE,Plausible rim with uncertain extent,33,Plausible rim with uncertain extent,,,backlog_triage
+752,PDD03831,538,421,Is edge split?,0,torn,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+753,PDD03831,460,792,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+754,PDD03831,504,754,Is pale strip on damaged edge?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+755,PDD03831,387,1330,Is long strip margin damage?,0,margin,ESCALATE,Plausible rim with uncertain extent,129,Plausible rim with uncertain extent,,,backlog_triage
+756,PDD03862,419,889,Is tan strip margin damage?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+757,PDD03862,993,836,Is tip damaged?,0,other,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+758,PDD02250,580,411,Is tip curled or torn?,0,torn,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+759,PDD03021,672,706,Is broad brown side dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+760,PDD03021,463,674,Is tan tip damaged?,0,other,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+761,PDD03017,501,789,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,ESCALATE,Large soft focus mark. Confirm pixel versus photo level use,72,Large soft focus mark. Confirm pixel versus photo level use,,yes,backlog_triage
+762,PDD03017,623,636,Is tip folded or dried?,0,dried,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+763,PDD02214,354,160,Is pale streak on margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+764,PDD02214,537,437,Is folded tip damaged?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+765,PDD03081,381,869,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+766,PDD03081,358,830,Is bleached strip a tear?,0,torn,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+767,PDD03081,306,924,Is lower edge torn?,0,torn,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+768,PDD04433,249,734,Are raised white specks insects?,0,other,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+769,PDD04433,437,1137,Is leaf split?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+770,PDD03503,46,666,Is long strip at edge damage?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+771,PDD03503,201,986,Is purple band on folded edge?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+772,PDD03503,154,1022,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+773,PDD03360,513,718,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+774,PDD03360,556,430,Is long streak on left margin damage?,0,margin,ESCALATE,Plausible rim with uncertain extent,90,Plausible rim with uncertain extent,,,backlog_triage
+776,PDD02153,532,480,Are these streaks on damaged crease?,0,other,ESCALATE,Plausible rim with uncertain extent,126,Plausible rim with uncertain extent,,,backlog_triage
+777,PDD02153,508,808,Is large white patch torn?,0,torn,ESCALATE,Plausible rim with uncertain extent,132,Plausible rim with uncertain extent,,,backlog_triage
+778,PDD02153,442,712,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+779,PDD02153,437,789,Is pink stripe on folded margin?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+780,PDD04293,310,895,Is pink blade entirely dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+781,PDD04293,342,350,Is curled leaf torn?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+782,PDD04293,755,660,Is pink tip damaged?,0,other,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+783,PDD03479,458,603,Is tip drying?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+784,PDD03479,770,509,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+785,PDD02270,205,106,Is strip at margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+787,PDD02270,807,865,Is mottled patch against panicle damaged at edge?,0,margin,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+788,PDD02270,261,795,Is folded tip torn?,0,torn,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+789,PDD03398,427,814,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+790,PDD03398,445,949,Is blurred mark touching edge?,0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+791,PDD03398,503,822,Is long strip on left margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+792,PDD03398,541,844,Is right strip on fold?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+793,PDD03398,564,1123,Is patch touching edge behind blade?,0,margin,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+794,PDD03398,862,761,Is grey strip margin damage?,0,margin,OUTLINE,visible bordered tissue,,,1,,backlog_triage
+795,PDD03398,711,1237,Is folded tip dried?,0,dried,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+796,PDD04265,569,524,Is entire bent blade dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+797,PDD04265,787,327,Is pale bend physical damage?,0,other,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+798,PDD02449,409,715,Is folded tip dried?,0,dried,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,112,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+800,PDD02449,424,866,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+801,PDD03402,296,732,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+802,PDD03402,342,661,Is patch on bleached edge?,0,margin,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+803,PDD03402,760,1143,Is patch at margin damage?,0,margin,ESCALATE,Plausible rim with uncertain extent,44,Plausible rim with uncertain extent,,,backlog_triage
+804,PDD03402,796,1087,Is strip along edge?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+805,PDD03402,882,983,Is pale strip a tear?,0,torn,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+806,PDD03402,526,319,Is narrow line at edge damage?,0,margin,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+807,PDD03251,439,694,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+808,PDD03251,561,756,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+809,PDD03251,398,681,Is thin streak along edge?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+810,PDD03251,624,731,Does pale patch follow crease?,0,other,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+811,PDD03251,658,1014,Does shadow along fold obscure mark?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+812,PDD03251,536,1290,Is light patch glare?,0,glare,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+813,PDD02634,336,927,Is pale tip dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+814,PDD02634,180,460,Are long pale strips on torn leaf?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+815,PDD02634,154,501,Is yellow streak beside crease damage?,0,other,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+818,PDD02634,670,1060,Is entire blade dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+819,PDD02634,814,1146,Is narrow tip torn?,0,torn,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+820,PDD02634,674,554,Is upper strip dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+821,PDD02752,254,1032,Is tan strip dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+822,PDD02752,755,722,Is bent blade torn?,0,torn,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+823,PDD03679,597,590,Is tip drying?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+824,PDD02781,369,633,Does lesion reach margin at fold?,0,folded,ESCALATE,Plausible rim with uncertain extent,83,Plausible rim with uncertain extent,,,backlog_triage
+825,PDD02781,355,762,Does narrow streak follow margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+826,PDD02781,385,749,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+827,PDD02781,412,1023,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+828,PDD02781,492,1398,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+829,PDD02781,274,745,Is pale area on folded tip?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+830,PDD03025,469,844,Is pink strip fully dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+831,PDD03025,661,900,Is neighbouring blade dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+832,PDD03025,836,840,Is folded tip drying?,0,dried,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+833,PDD03781,586,763,Is bent blade dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+834,PDD03231,283,738,Is long band along margin damage?,0,margin,ESCALATE,Plausible rim with uncertain extent,85,Plausible rim with uncertain extent,,,backlog_triage
+836,PDD03231,101,939,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+837,PDD02242,365,499,Is bleached blade dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+838,PDD02242,509,684,Is folded brown strip dry?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+839,PDD02242,819,591,Is bent tip damaged?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+840,PDD02242,673,1326,Is strip beside split?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+842,PDD02635,395,904,Is strip on folded margin?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+843,PDD03878,502,710,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+844,PDD03878,452,815,Is long tan band beside crease?,0,other,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+845,PDD04031,404,859,Is pale strip torn?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+846,PDD04031,575,471,Is pink blade dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+847,PDD04182,783,710,Is tip drying?,0,dried,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+848,PDD02579,234,769,Is pale strip torn?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+850,PDD02579,447,358,Is pink strip dried?,0,dried,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+851,PDD02650,648,640,Is curved blade dried?,0,dried,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+852,PDD02650,815,408,Is pale blade beside fold damaged?,0,folded,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+853,PDD03951,586,266,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+854,PDD03951,562,394,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+855,PDD03951,487,821,Is strip at torn edge?,0,torn,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+856,PDD03951,487,1304,Is pale margin dry?,0,dried,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+857,PDD03951,268,990,Is rough patch insect damage?,0,other,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+858,PDD02543,438,384,Is tip dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+859,PDD02543,587,652,Does tan strip run along tear?,0,torn,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+860,PDD02543,769,910,Is pink patch margin damage?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+861,PDD03006,693,644,Is entire folded tip dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+862,PDD03006,580,963,Is pale strip glare?,0,glare,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+863,PDD02545,250,1009,Does horizontal image displacement obscure stripe?,0,other,EXCLUDE,image distortion at mark,,,,,backlog_triage
+865,PDD04426,518,318,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+866,PDD04426,461,677,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+867,PDD04426,876,1053,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+868,PDD02376,294,858,Is tan patch caused by fold?,0,folded,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+869,PDD02451,231,862,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+870,PDD02451,259,942,Is pink streak on margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+871,PDD04292,346,608,Is margin damaged beside fold?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+872,PDD04292,402,491,Is curled tip torn?,0,torn,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+873,PDD04292,537,769,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+874,PDD02869,513,775,Is crossing stem dry?,0,dried,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+875,PDD02869,407,1253,Is tip dried?,0,dried,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+876,PDD02570,478,640,Is entire blade dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+877,PDD04439,615,855,Does glare hide upper border of purple band across fold?,0,folded,OUTLINE,"glare obscures upper edge, visible extent only",,,1,,backlog_triage
+878,PDD04240,336,225,Does glare conceal upper end of tan mark?,0,glare,ESCALATE,Plausible rim with uncertain extent,52,Plausible rim with uncertain extent,,,backlog_triage
+879,PDD04240,311,153,Is pale edge damaged?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+881,PDD04240,792,529,Is mark hidden by foreground blade?,0,other,ESCALATE,Plausible rim with uncertain extent,33,Plausible rim with uncertain extent,,,backlog_triage
+882,PDD04047,424,872,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+883,PDD04047,465,862,Is broad white strip margin damage?,0,margin,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+884,PDD04047,557,1129,Is strip beside torn edge?,0,torn,ESCALATE,Plausible rim with uncertain extent,45,Plausible rim with uncertain extent,,,backlog_triage
+885,PDD03501,367,155,Is tip dried?,0,dried,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,90,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+886,PDD03501,550,278,Is split beside patch physical damage?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+887,PDD03501,758,399,Does glare conceal border at bent tip?,0,folded,ESCALATE,Plausible rim with uncertain extent,142,Plausible rim with uncertain extent,,,backlog_triage
+888,PDD03501,916,668,Is pale band along margin damage?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+889,PDD03501,1040,1170,Are adjoining pale marks continuous with folded margin?,0,folded,ESCALATE,Plausible rim with uncertain extent,48,Plausible rim with uncertain extent,,,backlog_triage
+891,PDD02489,475,1306,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+892,PDD02489,198,423,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+893,PDD02489,792,1020,Is brown band hidden under crossing blade?,0,other,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+894,PDD03882,391,985,Does pink streak follow split?,0,torn,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+895,PDD03882,379,927,Is pale strip dry?,0,dried,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+896,PDD02728,198,371,Does dark cluster run along edge?,0,margin,ESCALATE,Round dark spot. Confirm separate class policy,30,Round dark spot. Confirm separate class policy,,,backlog_triage
+897,PDD02728,426,893,Is bleached tip torn?,0,torn,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+898,PDD02267,590,865,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+899,PDD02267,543,1046,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+900,PDD02267,605,1036,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+901,PDD02267,576,1110,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+902,PDD02267,756,1130,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+903,PDD02267,719,1218,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+905,PDD02267,813,1010,Is bent tip damaged?,0,folded,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+906,PDD03462,866,881,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+907,PDD03462,736,891,Is pale margin drying?,0,dried,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+908,PDD03462,543,497,Is tan blade torn?,0,torn,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+910,PDD03187,678,830,Is bent tip dry?,0,dried,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+911,PDD02771,321,814,Is foreground margin drying?,0,dried,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+912,PDD03424,721,835,Is pale band on split edge?,0,torn,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+913,PDD03568,54,502,Is strip on margin damage?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+914,PDD03568,286,590,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+915,PDD03568,329,540,Is faint strip on torn edge?,0,torn,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+916,PDD03568,546,623,Does pink streak touch margin?,0,margin,ESCALATE,Plausible rim with uncertain extent,34,Plausible rim with uncertain extent,,,backlog_triage
+917,PDD03568,382,790,Is band alongside margin damage?,0,margin,OUTLINE,visible bordered tissue,,,5,,backlog_triage
+918,PDD03568,466,823,Is edge torn?,0,torn,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+919,PDD03568,727,603,Is white area glare?,0,glare,ESCALATE,Plausible rim with uncertain extent,29,Plausible rim with uncertain extent,,,backlog_triage
+920,PDD03568,934,721,Is dark strip on folded leaf?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+921,PDD03568,936,800,Is long pale band adjacent to split?,0,torn,ESCALATE,Plausible rim with uncertain extent,166,Plausible rim with uncertain extent,,,backlog_triage
+922,PDD03539,839,557,Is orange tip drying?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+923,PDD03215,416,632,Is white strip along edge damaged?,0,margin,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+924,PDD03215,395,638,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+925,PDD04414,628,419,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+926,PDD04414,316,590,Is streak on folded margin?,0,folded,ESCALATE,Plausible rim with uncertain extent,182,Plausible rim with uncertain extent,,,backlog_triage
+927,PDD04414,421,1088,Does purple strip follow right edge?,0,margin,ESCALATE,Plausible rim with uncertain extent,200,Plausible rim with uncertain extent,,,backlog_triage
+928,PDD02948,237,1010,Is long dark strip margin damage?,0,margin,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+929,PDD02948,207,1010,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+930,PDD02948,260,688,Is red margin damaged?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+931,PDD04022,465,804,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+932,PDD04022,442,1132,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+933,PDD04022,450,418,Is pale tip dry?,0,dried,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+934,PDD03092,479,633,Is pink patch torn at bend?,0,torn,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+935,PDD03092,616,646,Is reddish strip margin damage?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+936,PDD03092,566,1148,Does patch touch split edge?,0,torn,ESCALATE,Plausible rim with uncertain extent,80,Plausible rim with uncertain extent,,,backlog_triage
+937,PDD03092,750,1180,Is pink tip dried?,0,dried,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+938,PDD03566,464,816,Is pale blade dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+939,PDD03004,379,944,Is brown patch at split physical damage?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+940,PDD03004,349,1060,Is white patch abrasion?,0,abrasion,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+941,PDD03004,522,436,Is bleached margin torn?,0,torn,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+942,PDD02686,496,635,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+943,PDD02686,698,453,Is curled tip torn?,0,torn,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+944,PDD02533,314,829,Is tip broken and drying?,0,dried,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+945,PDD02533,664,222,Is faint streak on margin?,0,margin,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+946,PDD03920,497,541,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+947,PDD03920,268,709,Does streak follow folded edge?,0,folded,ESCALATE,Plausible rim with uncertain extent,192,Plausible rim with uncertain extent,,,backlog_triage
+948,PDD03920,364,1172,Is long purple patch on outer margin?,0,margin,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+949,PDD04295,571,627,Is narrowed leaf torn with drying tissue?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+950,PDD04295,320,980,Is patch around break mechanical?,0,other,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+951,PDD04295,168,408,Is pale strip along folded margin?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+952,PDD04295,875,1034,Is bleached patch a torn edge?,0,torn,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+953,PDD03210,548,610,Is curled tip completely dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+955,PDD03210,674,947,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+956,PDD02924,453,936,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+957,PDD02924,451,998,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+958,PDD02924,405,1196,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+959,PDD02924,528,455,Is discolouration on folded edge?,0,folded,ESCALATE,Plausible rim with uncertain extent,30,Plausible rim with uncertain extent,,,backlog_triage
+960,PDD02924,469,1101,Is pale stripe on margin?,0,margin,ESCALATE,Plausible rim with uncertain extent,27,Plausible rim with uncertain extent,,,backlog_triage
+961,PDD02924,558,487,Is tip dried out?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+962,PDD03598,654,942,Is curling tip dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+963,PDD03598,469,765,Is long dried blade mechanical damage?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+964,PDD03598,797,928,Is adjacent blade desiccated?,0,other,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+965,PDD03598,297,1028,Is thin strip along folded edge?,0,folded,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+966,PDD03997,280,891,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+967,PDD03997,439,445,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+968,PDD03997,695,489,Is brown streak on dried blade?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+969,PDD03997,763,744,Is curled tip torn?,0,torn,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+970,PDD04162,577,673,Is pale band along split physical damage?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+971,PDD04162,457,801,Is thin brown blade dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+972,PDD04162,658,611,Is tip with no border dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+973,PDD04162,789,781,Is curled blade bleached?,0,folded,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+975,PDD02409,494,615,Is pale blade broken?,0,other,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+976,PDD02409,294,1196,Is horizontal blade dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+978,PDD03584,749,605,Is streak on split margin?,0,torn,OUTLINE,visible bordered tissue,,,6,,backlog_triage
+979,PDD03584,651,713,Does purple band run along physical edge?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+980,PDD03584,500,792,Is margin torn?,0,torn,ESCALATE,Plausible rim with uncertain extent,47,Plausible rim with uncertain extent,,,backlog_triage
+981,PDD03584,704,1000,Is damage along leaf fold?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+983,PDD03584,827,1301,Do touching lesions run into torn margin?,0,torn,ESCALATE,Plausible rim with uncertain extent,82,Plausible rim with uncertain extent,,,backlog_triage
+984,PDD03584,862,1378,Is end continuous with edge crack?,0,torn,ESCALATE,Plausible rim with uncertain extent,40,Plausible rim with uncertain extent,,,backlog_triage
+985,PDD03584,839,1270,Is long blade dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+987,PDD03584,730,1428,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+989,PDD02446,489,716,Is white patch glare?,0,glare,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+990,PDD02446,552,1295,Is bright patch along margin?,0,margin,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+991,PDD02446,838,1055,Is pale patch cut by margin?,0,margin,ESCALATE,Plausible rim with uncertain extent,39,Plausible rim with uncertain extent,,,backlog_triage
+992,PDD02446,885,991,Is streak on edge?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+993,PDD02446,1002,919,Are pale strips on both margins?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+994,PDD02446,686,411,Is streak on edge?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+995,PDD02446,626,151,Is bent end dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+996,PDD03592,489,942,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+997,PDD03592,474,804,Is bleached region glare?,0,glare,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+998,PDD03592,522,811,Is outer strip marginal damage?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+999,PDD03592,650,720,Is purple end of bent leaf torn?,0,torn,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1000,PDD02145,481,606,Does brown streak follow left margin?,0,margin,ESCALATE,Plausible rim with uncertain extent,87,Plausible rim with uncertain extent,,,backlog_triage
+1002,PDD02145,542,719,Is curled blade broken?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1003,PDD02145,537,576,Does bright clipping obscure border along edge?,0,margin,OUTLINE,"bright clipping obscures edge, visible extent only",,,2,,backlog_triage
+1004,PDD03012,357,830,Is pale bent blade washed out?,0,folded,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+1005,PDD03012,436,989,Is dark stripe along leaf edge?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1006,PDD03012,460,1146,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1007,PDD02866,123,819,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1008,PDD02866,144,824,Is dark patch at occlusion on margin?,0,margin,ESCALATE,Plausible rim with uncertain extent,25,Plausible rim with uncertain extent,,,backlog_triage
+1009,PDD02866,170,831,Is dark strip on leaf edge?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1010,PDD02866,650,958,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1011,PDD04373,205,377,Is bent tip dried?,0,dried,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+1012,PDD04373,244,423,Is narrow mark along edge?,0,margin,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+1013,PDD04373,365,934,Is patch occluded by crossing leaf?,0,other,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+1014,PDD04373,785,1137,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1015,PDD04092,399,750,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1016,PDD04092,253,315,Is entire bent blade dry?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1017,PDD04092,785,789,Is salmon strip on margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1018,PDD03541,454,662,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1019,PDD03541,499,688,Is bleached strip along margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1020,PDD03507,484,500,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1022,PDD03507,769,606,Does tan patch follow damaged margin?,0,margin,ESCALATE,Plausible rim with uncertain extent,120,Plausible rim with uncertain extent,,,backlog_triage
+1023,PDD03507,801,1138,Is curved pale blade torn along edge?,0,torn,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1024,PDD03983,416,596,Is whole bent blade dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1025,PDD03983,531,1011,Is dark streak part of dried fold?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1026,PDD04255,135,277,Is strip along folded margin?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1027,PDD04255,483,471,Does bright end blend into dried fold?,0,dried,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,147,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+1028,PDD04255,1023,589,Is patch on outer margin?,0,margin,OUTLINE,visible bordered tissue,,,5,,backlog_triage
+1029,PDD04255,836,402,Is blade damaged at edge?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1031,PDD04255,657,957,Does patch wrap around fold?,0,folded,OUTLINE,visible bordered tissue,,,6,,backlog_triage
+1032,PDD04255,401,1057,Is isolated patch on margin?,0,margin,OUTLINE,visible bordered tissue,,,7,,backlog_triage
+1033,PDD04255,450,1079,Is dark mark on torn edge?,0,torn,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+1034,PDD02530,546,571,Is entire tip dried without dark border?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1035,PDD02530,600,681,Is narrow streak on margin?,0,margin,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1036,PDD02415,647,621,Is curled tip dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1037,PDD03928,401,613,Is curled tip dried out?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1038,PDD03928,666,932,Is narrow streak at torn end?,0,torn,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1039,PDD03928,252,1306,Is thin bent blade dried?,0,dried,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1040,PDD02163,501,536,Is bent tip torn?,0,torn,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1041,PDD02163,310,651,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1042,PDD02308,558,571,Is narrow strip on leaf margin?,0,margin,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+1043,PDD02308,630,988,Is patch abrasion?,0,abrasion,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1044,PDD03114,436,1056,Is curled end dry without border?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1045,PDD03114,476,893,Is brown tissue on dry blade?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1046,PDD03114,621,1128,Is narrow folded edge damaged?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1047,PDD03595,465,736,Does glare or a break divide long damaged strip?,0,glare,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1048,PDD03595,480,795,Does pale area merge with dried margin?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1049,PDD03595,597,796,Is speckling connected along edge?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1050,PDD03595,655,889,Is tip dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1051,PDD02171,256,221,Is strip on left margin?,0,margin,ESCALATE,Plausible rim with uncertain extent,148,Plausible rim with uncertain extent,,,backlog_triage
+1052,PDD02171,605,553,Is curled blade torn?,0,torn,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1053,PDD02122,552,676,Is pale folded blade dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1054,PDD02122,717,695,Is long beige strip borderless?,0,other,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1055,PDD02122,785,311,Is hooked tip dry?,0,dried,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1056,PDD02122,248,1055,Is streak part of dried blade?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1057,PDD03790,253,354,Is folded tip bleached?,0,folded,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1058,PDD03790,244,925,Is discolouration along margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1059,PDD03790,222,871,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1060,PDD03790,211,1002,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1061,PDD04247,775,878,Is brown stripe on edge?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1062,PDD04247,708,610,Is pale blade dried?,0,dried,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1063,PDD04212,803,183,Is strip on narrow blade edge?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1065,PDD04212,198,852,Is curled blade borderless?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1066,PDD04212,364,796,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1067,PDD03717,406,858,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1068,PDD03717,365,811,Does dark line follow edge?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1069,PDD04231,420,343,Is pale strip on fold?,0,folded,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+1070,PDD04231,665,468,Does white region extend into dried fold?,0,dried,ESCALATE,Plausible rim with uncertain extent,137,Plausible rim with uncertain extent,,,backlog_triage
+1071,PDD04231,834,601,Is band along damaged margin?,0,margin,ESCALATE,Plausible rim with uncertain extent,94,Plausible rim with uncertain extent,,,backlog_triage
+1072,PDD04231,810,715,Is upper streak on leaf margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1073,PDD04231,430,692,Is thin line along margin?,0,margin,ESCALATE,Plausible rim with uncertain extent,32,Plausible rim with uncertain extent,,,backlog_triage
+1074,PDD04231,870,1168,Is upper strip on split edge?,0,torn,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+1075,PDD04231,148,227,Is dark area on leaf boundary?,0,other,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+1076,PDD03808,502,549,Does patch straddle folded tip?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1077,PDD03808,723,575,Is pale band along margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1078,PDD03808,697,1084,Is dried end damaged across whole blade?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1079,PDD02755,329,144,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1080,PDD02755,687,882,Is blade split along pale band?,0,torn,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1081,PDD02755,695,783,Is orange strip along blade edge?,0,margin,ESCALATE,Possible rim on senescing tissue. Confirm scoring policy,51,Possible rim on senescing tissue. Confirm scoring policy,,,backlog_triage
+1082,PDD02667,347,335,Is entire broken blade dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1083,PDD02667,434,601,Is patch continuous with dry margin?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1084,PDD02667,508,856,Is dark line a physical crack?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+1085,PDD02160,319,801,Is blade dry without dark rim?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1086,PDD02160,454,889,Is purple strip on narrow edge?,0,margin,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1087,PDD02160,470,410,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1088,PDD03954,685,1183,Is tip dry?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1089,PDD03954,671,1136,Is partial patch hidden by dry blade?,0,dried,ESCALATE,Plausible rim with uncertain extent,28,Plausible rim with uncertain extent,,,backlog_triage
+1090,PDD03954,887,473,Is white strip marginal damage?,0,margin,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+1092,PDD03954,765,1129,Is white patch abrasion?,0,abrasion,EXCLUDE,fleck or narrow mark below minimum span,,,,,backlog_triage
+1093,PDD02369,366,705,Is pointed tip dried?,0,dried,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1094,PDD02194,422,898,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1095,PDD02194,470,660,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1096,PDD02194,550,380,Is pale tip clipped by glare?,0,glare,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+1097,PDD02194,659,138,Is pale strip part of drying blade?,0,dried,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1099,PDD02148,901,701,Does streak extend into edge of bent blade?,0,folded,ESCALATE,Plausible rim with uncertain extent,103,Plausible rim with uncertain extent,,,backlog_triage
+1100,PDD02148,725,1227,Is margin split?,0,torn,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1101,PDD02148,803,1093,Is tan strip dried out?,0,dried,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1102,PDD02148,489,954,Is pale band on blade edge?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1104,PDD04243,729,453,Is hook bleached?,0,folded,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+1106,PDD03835,619,790,Is broken end dry across blade?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1107,PDD03835,813,916,Is brown tip torn?,0,torn,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1108,PDD02368,563,530,Is outer streak along edge?,0,margin,ESCALATE,Plausible rim with uncertain extent,113,Plausible rim with uncertain extent,,,backlog_triage
+1109,PDD02368,533,539,Does glare obscure inner boundary?,0,glare,ESCALATE,Plausible rim with uncertain extent,74,Plausible rim with uncertain extent,,,backlog_triage
+1110,PDD02368,437,835,Is narrow strip on margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1111,PDD02368,495,650,Is streak on dried margin?,0,dried,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+1112,PDD02368,510,489,Is pale streak borderless?,0,other,EXCLUDE,no distinct bordered mark at location,,,,,backlog_triage
+1113,PDD03728,335,444,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1114,PDD03728,619,932,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1115,PDD03728,280,1289,Is pale strip on edge of curved blade?,0,margin,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1116,PDD04372,563,554,Is streak partially hidden on fold?,0,folded,ESCALATE,Plausible rim with uncertain extent,65,Plausible rim with uncertain extent,,,backlog_triage
+1117,PDD04372,579,828,Is pale blade torn?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+1118,PDD04372,759,850,Is blade folded over?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1119,PDD04372,758,1029,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1120,PDD02262,303,832,Is curled end dry without border?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1121,PDD02262,517,1157,Is pointed tip torn?,0,torn,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1122,PDD02262,534,1118,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1123,PDD03000,277,606,Is curled strip physical damage?,0,folded,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1124,PDD03000,213,732,Is long dark band on margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1125,PDD03000,126,985,Is band continuous along margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1127,PDD02861,205,1288,Is pale streak along folded tip?,0,folded,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1128,PDD02861,634,614,Is narrow blade dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1129,PDD02861,282,1056,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1130,PDD02229,646,940,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1131,PDD02229,658,583,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1132,PDD02229,480,575,Is strip along folded edge?,0,folded,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1133,PDD02229,399,823,Is patch occluded at margin?,0,margin,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1134,PDD04036,465,557,Is entire blade dry?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1135,PDD04036,225,1052,Is white split a tear?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+1136,PDD04036,736,857,Is pale strip on margin?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1137,PDD02850,642,685,Is purple blade dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1138,PDD02850,818,1021,Is stripe on torn tip?,0,torn,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1140,PDD04298,559,576,Is patch along dried tip?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1141,PDD04454,411,727,Is pale blade dried?,0,dried,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+1142,PDD04454,683,353,Is hook bent or dried?,0,dried,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1143,PDD03982,551,745,Is dark outline from torn tip?,0,torn,ESCALATE,Plausible rim with uncertain extent,51,Plausible rim with uncertain extent,,,backlog_triage
+1144,PDD03982,498,1228,Is discolouration marginal?,0,margin,ESCALATE,Plausible rim with uncertain extent,52,Plausible rim with uncertain extent,,,backlog_triage
+1145,PDD03982,442,1238,Is partly hidden patch on leaf edge?,0,margin,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1146,PDD03982,359,1175,Is dark line along overlapping edges?,0,margin,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1150,PDD03068,239,532,Is entire broken tip dried?,0,dried,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1151,PDD03068,436,897,Is dark line a tear?,0,torn,EXCLUDE,split or frayed tissue without separate rim,,,,,backlog_triage
+1152,PDD03068,337,702,Is pale strip on margin?,0,margin,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1153,PDD04009,194,583,Is curled strip damaged?,0,folded,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1154,PDD04009,151,728,Is dark band along outer edge?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1155,PDD03036,253,501,Is curled blade torn?,0,torn,EXCLUDE,dry or bleached tissue without separate rim,,,,,backlog_triage
+1156,PDD03036,210,720,Is band along outer edge?,0,margin,EXCLUDE,marginal discolouration without separate rim,,,,,backlog_triage
+1157,PDD03036,421,816,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1158,PDD02213,180,1041,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1159,PDD02213,209,1081,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1161,PDD02213,671,780,Is white blade split?,0,torn,EXCLUDE,fold or overlapping blade without distinct bordered mark,,,,,backlog_triage
+1162,PDD02266,451,1020,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1163,PDD02266,480,1079,"large lesion, too blurred to place an edge, include at photo level?",0,blurred,EXCLUDE,blurred photo level positive only,,,,yes,backlog_triage
+1164,PDD02266,582,708,Is patch against leaf margin?,0,margin,EXCLUDE,bright or bleached area without visible rim,,,,,backlog_triage
+1165,PDD02266,613,196,Is spot cut by blade edge?,0,margin,OUTLINE,visible bordered tissue,,,1,,backlog_triage

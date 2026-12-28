@@ -1,0 +1,121 @@
+photo_id,approx_x,approx_y,long_axis_px,category,question,why_escalated
+PDD04414,421,1088,200,margin,Does purple strip follow right edge?,Plausible rim with uncertain extent
+PDD03920,268,709,192,folded,Does streak follow folded edge?,Plausible rim with uncertain extent
+PDD04414,316,590,182,folded,Is streak on folded margin?,Plausible rim with uncertain extent
+PDD03568,936,800,166,torn,Is long pale band adjacent to split?,Plausible rim with uncertain extent
+PDD02171,256,221,148,margin,Is strip on left margin?,Plausible rim with uncertain extent
+PDD04255,483,471,147,dried,Does bright end blend into dried fold?,Possible rim on senescing tissue. Confirm scoring policy
+PDD03501,758,399,142,folded,Does glare conceal border at bent tip?,Plausible rim with uncertain extent
+PDD03720,1014,451,137,torn,Is patch contiguous with split margin?,Plausible rim with uncertain extent
+PDD04231,665,468,137,dried,Does white region extend into dried fold?,Plausible rim with uncertain extent
+PDD02153,508,808,132,torn,Is large white patch torn?,Plausible rim with uncertain extent
+PDD03831,387,1330,129,margin,Is long strip margin damage?,Plausible rim with uncertain extent
+blast_630,315,480,128,dried,Is long pale streak dried tissue or bordered lesion?,Possible rim on senescing tissue. Confirm scoring policy
+PDD02153,532,480,126,other,Are these streaks on damaged crease?,Plausible rim with uncertain extent
+PDD03331,582,662,125,other,Does overexposure obscure border?,Plausible rim with uncertain extent
+PDD03507,769,606,120,margin,Does tan patch follow damaged margin?,Plausible rim with uncertain extent
+PDD02249,370,273,117,torn,Is folded edge torn?,Plausible rim with uncertain extent
+PDD02368,563,530,113,margin,Is outer streak along edge?,Plausible rim with uncertain extent
+PDD02449,409,715,112,dried,Is folded tip dried?,Possible rim on senescing tissue. Confirm scoring policy
+PDD03758,196,1000,111,margin,Is long pale strip margin damage?,Plausible rim with uncertain extent
+blast_426,640,731,107,dried,Is dark patch continuous with dried margin?,Possible rim on senescing tissue. Confirm scoring policy
+PDD02148,901,701,103,folded,Does streak extend into edge of bent blade?,Plausible rim with uncertain extent
+blast_635,189,473,102,dried,Is this elongated patch dried tissue with partial border?,Possible rim on senescing tissue. Confirm scoring policy
+blast_313,367,403,98,dried,Is edge dried or torn?,Plausible rim with uncertain extent
+blast_952,389,307,96,margin,Is patch interrupted by overlapping blade at margin?,Plausible rim with uncertain extent
+PDD03200,419,897,96,torn,Is neighbouring edge torn?,Plausible rim with uncertain extent
+blast_1088,510,698,94,margin,Is long streak on yellowing edge damage?,Possible rim on senescing tissue. Confirm scoring policy
+PDD04231,834,601,94,margin,Is band along damaged margin?,Plausible rim with uncertain extent
+PDD02249,695,630,92,margin,Is long pale margin damage?,Plausible rim with uncertain extent
+blast_821,691,583,90,blurred,"large lesion, too blurred to place an edge, include at photo level?",Large soft focus mark. Confirm pixel versus photo level use
+PDD03360,556,430,90,margin,Is long streak on left margin damage?,Plausible rim with uncertain extent
+PDD03501,367,155,90,dried,Is tip dried?,Possible rim on senescing tissue. Confirm scoring policy
+blast_88,534,501,88,torn,Is patch directly beside long split from tearing?,Plausible rim with uncertain extent
+blast_929,647,901,88,margin,Is long pale patch at margin mechanical damage?,Possible rim on senescing tissue. Confirm scoring policy
+PDD04398,464,793,87,blurred,"large lesion, too blurred to place an edge, include at photo level?",Large soft focus mark. Confirm pixel versus photo level use
+PDD02145,481,606,87,margin,Does brown streak follow left margin?,Plausible rim with uncertain extent
+PDD03231,283,738,85,margin,Is long band along margin damage?,Plausible rim with uncertain extent
+PDD02781,369,633,83,folded,Does lesion reach margin at fold?,Plausible rim with uncertain extent
+PDD03584,827,1301,82,torn,Do touching lesions run into torn margin?,Plausible rim with uncertain extent
+blast_136,407,590,81,margin,Is narrow strip beside leaf margin physical damage?,Plausible rim with uncertain extent
+blast_881,494,417,81,blurred,"large lesion, too blurred to place an edge, include at photo level?",Large soft focus mark. Confirm pixel versus photo level use
+PDD03039,629,1128,81,margin,Is pale band at edge damage?,Plausible rim with uncertain extent
+PDD03092,566,1148,80,torn,Does patch touch split edge?,Plausible rim with uncertain extent
+PDD02120,550,1095,79,torn,Is large patch on split margin?,Plausible rim with uncertain extent
+blast_313,414,320,78,torn,Does brown patch follow torn margin?,Plausible rim with uncertain extent
+blast_1077,528,964,78,folded,Is pale streak beside yellow fold physical damage?,Possible rim on senescing tissue. Confirm scoring policy
+PDD02368,533,539,74,glare,Does glare obscure inner boundary?,Plausible rim with uncertain extent
+blast_934,544,602,72,folded,Can dark patch be separated from deep fold shadow?,Plausible rim with uncertain extent
+PDD03017,501,789,72,blurred,"large lesion, too blurred to place an edge, include at photo level?",Large soft focus mark. Confirm pixel versus photo level use
+blast_183,347,236,71,torn,Is marginal strip alongside split mechanical damage?,Plausible rim with uncertain extent
+blast_630,064,467,70,folded,Does pale patch cross fold?,Plausible rim with uncertain extent
+blast_1182,422,358,68,margin,Is long dark strip at frayed margin mechanical damage?,Possible rim on senescing tissue. Confirm scoring policy
+blast_351,295,450,68,margin,Does dark band belong to damaged margin?,Plausible rim with uncertain extent
+blast_515,242,222,66,margin,Does mark run into leaf edge?,Plausible rim with uncertain extent
+PDD03197,596,1122,65,torn,Does dark band run into torn margin?,Plausible rim with uncertain extent
+PDD04372,563,554,65,folded,Is streak partially hidden on fold?,Plausible rim with uncertain extent
+blast_5,474,606,62,torn,Is tissue beside torn edge?,Plausible rim with uncertain extent
+blast_487,552,799,61,torn,Does lesion touch tear?,Plausible rim with uncertain extent
+PDD03200,434,740,59,margin,Is streak touching margin?,Plausible rim with uncertain extent
+blast_1248,464,279,56,other,Is pale tissue exposed by scraping along this streak?,Plausible rim with uncertain extent
+blast_439,641,301,52,dried,Is dark patch beside dried margin physical damage?,Possible rim on senescing tissue. Confirm scoring policy
+blast_448,598,1002,52,margin,Is dark area touching edge separate from shadow?,Plausible rim with uncertain extent
+PDD04240,336,225,52,glare,Does glare conceal upper end of tan mark?,Plausible rim with uncertain extent
+PDD03982,498,1228,52,margin,Is discolouration marginal?,Plausible rim with uncertain extent
+PDD02755,695,783,51,margin,Is orange strip along blade edge?,Possible rim on senescing tissue. Confirm scoring policy
+PDD03982,551,745,51,torn,Is dark outline from torn tip?,Plausible rim with uncertain extent
+blast_1205,313,596,49,margin,Does this partial pale patch indicate damage to leaf margin?,Plausible rim with uncertain extent
+blast_1075,372,760,49,margin,Does pale patch follow margin damage?,Plausible rim with uncertain extent
+blast_546,340,680,49,other,Is border absent below pale patch?,Plausible rim with uncertain extent
+blast_260,683,932,48,torn,Is purple tissue along this deep crease associated with tearing?,Plausible rim with uncertain extent
+PDD03501,1040,1170,48,folded,Are adjoining pale marks continuous with folded margin?,Plausible rim with uncertain extent
+PDD03584,500,792,47,torn,Is margin torn?,Plausible rim with uncertain extent
+blast_451,675,930,46,margin,Does this pair touch damaged leaf margin?,Plausible rim with uncertain extent
+blast_1244,560,846,45,other,Is pale patch beside streak bounded by damaged tissue?,Plausible rim with uncertain extent
+PDD04047,557,1129,45,torn,Is strip beside torn edge?,Plausible rim with uncertain extent
+PDD03402,760,1143,44,margin,Is patch at margin damage?,Plausible rim with uncertain extent
+blast_449,561,771,43,torn,Is dark tissue on fold or beside tear?,Plausible rim with uncertain extent
+blast_43,422,876,42,glare,Is dark mark partly hidden under foreground blade shadow?,Plausible rim with uncertain extent
+blast_404,544,483,42,torn,Is dark area adjacent to torn leaf margin?,Plausible rim with uncertain extent
+blast_1261,664,662,41,margin,Does pale area with partial rim near edge indicate missing tissue?,Plausible rim with uncertain extent
+blast_958,348,559,41,margin,Is discoloration along edge a lesion?,Possible rim on senescing tissue. Confirm scoring policy
+PDD03720,1051,366,41,torn,Is narrow mark beside split?,Plausible rim with uncertain extent
+blast_69,523,753,40,glare,Does crossing leaf conceal damage near shadow?,Plausible rim with uncertain extent
+blast_1110,666,889,40,margin,Does brown ring reach damaged leaf margin?,Plausible rim with uncertain extent
+blast_956,470,541,40,margin,Does spot touch margin?,Possible rim on senescing tissue. Confirm scoring policy
+PDD03584,862,1378,40,torn,Is end continuous with edge crack?,Plausible rim with uncertain extent
+blast_961,346,354,39,margin,Is margin discoloration mechanical?,Possible rim on senescing tissue. Confirm scoring policy
+PDD03758,456,548,39,margin,Is faint mark on margin?,Plausible rim with uncertain extent
+PDD02446,838,1055,39,margin,Is pale patch cut by margin?,Plausible rim with uncertain extent
+blast_450,469,335,38,margin,Does pale centre meet leaf margin?,Plausible rim with uncertain extent
+blast_479,279,780,36,other,Is pale centre bounded on right?,Plausible rim with uncertain extent
+blast_237,610,396,36,torn,Is pale area on torn edge separate?,Possible rim on senescing tissue. Confirm scoring policy
+blast_962,435,383,36,margin,Is this edge damage?,Possible rim on senescing tissue. Confirm scoring policy
+blast_963,546,484,35,dried,Does spot touch dried margin?,Possible rim on senescing tissue. Confirm scoring policy
+blast_1111,620,940,34,margin,Is brown tissue beside margin damage?,Plausible rim with uncertain extent
+PDD03568,546,623,34,margin,Does pink streak touch margin?,Plausible rim with uncertain extent
+blast_958,314,199,33,dried,Are marks on dried margin damage?,Possible rim on senescing tissue. Confirm scoring policy
+PDD03831,494,403,33,other,Is faint rim at clipped tip damage?,Plausible rim with uncertain extent
+PDD04240,792,529,33,other,Is mark hidden by foreground blade?,Plausible rim with uncertain extent
+blast_183,370,237,32,torn,Is inner stripe part of same tear?,Plausible rim with uncertain extent
+blast_124,262,578,32,torn,Does disrupted margin indicate tearing beside pale mark?,Possible rim on senescing tissue. Confirm scoring policy
+PDD03200,692,702,32,glare,Is white patch glare?,Plausible rim with uncertain extent
+PDD04231,430,692,32,margin,Is thin line along margin?,Plausible rim with uncertain extent
+blast_1242,551,512,31,torn,Does upper dark streak follow split vein?,Plausible rim with uncertain extent
+blast_276,560,155,31,margin,Purple strip along leaf margin. Include?,Plausible rim with uncertain extent
+blast_1211,680,738,31,margin,Is edge in contact with crossing leaf shadow?,Plausible rim with uncertain extent
+blast_956,409,192,31,dried,Are paired marks on dried margin?,Possible rim on senescing tissue. Confirm scoring policy
+PDD02728,198,371,30,margin,Does dark cluster run along edge?,Round dark spot. Confirm separate class policy
+PDD02924,528,455,30,folded,Is discolouration on folded edge?,Plausible rim with uncertain extent
+blast_454,122,292,29,margin,Is dark tissue part of marginal damage?,Round dark spot. Confirm separate class policy
+blast_1297,247,651,29,dried,Is faded ring on dried patch?,Possible rim on senescing tissue. Confirm scoring policy
+blast_961,309,30,29,dried,Is upper pair on drying margin?,Possible rim on senescing tissue. Confirm scoring policy
+PDD03568,727,603,29,glare,Is white area glare?,Plausible rim with uncertain extent
+blast_3,490,826,28,other,Does pale patch have complete brown border?,Plausible rim with uncertain extent
+blast_290,502,807,28,torn,Is tissue beside tear damaged?,Plausible rim with uncertain extent
+blast_1111,389,226,28,dried,Is red tissue at interface of dried margin?,Possible rim on senescing tissue. Confirm scoring policy
+PDD03954,671,1136,28,dried,Is partial patch hidden by dry blade?,Plausible rim with uncertain extent
+blast_140,455,761,27,folded,Is patch beside fold damaged tissue?,Round dark spot. Confirm separate class policy
+blast_711,491,850,27,torn,Is dark tissue beside tear mechanical damage?,Plausible rim with uncertain extent
+PDD02924,469,1101,27,margin,Is pale stripe on margin?,Plausible rim with uncertain extent
+PDD02866,144,824,25,margin,Is dark patch at occlusion on margin?,Plausible rim with uncertain extent

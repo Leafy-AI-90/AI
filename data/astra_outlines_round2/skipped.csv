@@ -3636,3 +3636,903 @@ PDD03036,208,834,below minimum size
 PDD02266,588,640,below minimum size
 PDD02266,539,739,below minimum size
 PDD02266,475,203,dust or soil
+blast_152,423,660,extension of existing mark without separate rim
+blast_226,481,142,dry or bleached tissue without separate rim
+blast_244,626,574,fold or overlapping blade without distinct bordered mark
+blast_244,580,197,split or frayed tissue without separate rim
+blast_1213,359,467,split or frayed tissue without separate rim
+blast_332,221,872,split or frayed tissue without separate rim
+blast_332,242,990,dry or bleached tissue without separate rim
+blast_332,228,418,marginal discolouration without separate rim
+blast_572,450,423,split or frayed tissue without separate rim
+blast_99,443,62,surface abrasion without separate rim
+blast_125,253,185,split or frayed tissue without separate rim
+blast_434,404,487,dry or bleached tissue without separate rim
+blast_1112,212,495,fold or overlapping blade without distinct bordered mark
+blast_256,373,491,no distinct bordered mark at location
+blast_73,367,625,split or frayed tissue without separate rim
+blast_1203,207,790,split or frayed tissue without separate rim
+blast_232,652,853,vein or linear streak without separate rim
+blast_360,451,513,vein or linear streak without separate rim
+blast_85,567,613,fold or overlapping blade without distinct bordered mark
+blast_85,762,209,dry or bleached tissue without separate rim
+blast_102,288,926,marginal discolouration without separate rim
+blast_93,271,4,marginal discolouration without separate rim
+blast_93,489,460,surface abrasion without separate rim
+blast_207,637,590,surface abrasion without separate rim
+blast_117,666,446,existing outline covers mark
+blast_267,500,525,split or frayed tissue without separate rim
+blast_267,879,230,fold or overlapping blade without distinct bordered mark
+blast_267,658,920,fleck or narrow mark below minimum span
+blast_869,414,502,fold or overlapping blade without distinct bordered mark
+blast_869,438,502,fold or overlapping blade without distinct bordered mark
+blast_869,477,525,shadow without separate rim
+blast_315,638,343,split or frayed tissue without separate rim
+blast_3,453,133,dry or bleached tissue without separate rim
+blast_63,594,944,vein or linear streak without separate rim
+blast_63,430,640,split or frayed tissue without separate rim
+blast_59,592,786,split or frayed tissue without separate rim
+blast_59,395,851,marginal discolouration without separate rim
+blast_764,510,404,split or frayed tissue without separate rim
+blast_571,480,570,split or frayed tissue without separate rim
+blast_1296,411,527,bright or bleached area without visible rim
+blast_9,820,452,marginal discolouration without separate rim
+blast_259,492,651,split or frayed tissue without separate rim
+blast_338,475,291,split or frayed tissue without separate rim
+blast_338,522,251,vein or linear streak without separate rim
+blast_338,458,3,image boundary cuts off mark below minimum span
+blast_27,340,141,surface abrasion without separate rim
+blast_387,394,430,extension of existing mark without separate rim
+blast_690,363,246,vein or linear streak without separate rim
+blast_1185,560,410,split or frayed tissue without separate rim
+blast_1190,459,70,dry or bleached tissue without separate rim
+blast_1190,546,682,split or frayed tissue without separate rim
+blast_278,421,890,split or frayed tissue without separate rim
+blast_763,440,441,split or frayed tissue without separate rim
+blast_715,390,762,surface debris
+blast_562,798,205,marginal discolouration without separate rim
+blast_562,675,579,shadow without separate rim
+blast_183,578,856,marginal discolouration without separate rim
+blast_379,293,298,surface abrasion without separate rim
+blast_762,376,544,split or frayed tissue without separate rim
+blast_187,571,177,surface abrasion without separate rim
+blast_870,483,412,surface abrasion without separate rim
+blast_291,448,303,split or frayed tissue without separate rim
+blast_291,400,831,split or frayed tissue without separate rim
+blast_1060,623,659,dry or bleached tissue without separate rim
+blast_1060,801,605,split or frayed tissue without separate rim
+blast_1060,802,0,image boundary cuts off mark below minimum span
+blast_308,386,372,surface abrasion without separate rim
+blast_1138,381,614,vein or linear streak without separate rim
+blast_889,508,852,fleck or narrow mark below minimum span
+blast_435,501,105,vein or linear streak without separate rim
+blast_435,510,475,split or frayed tissue without separate rim
+blast_97,444,348,fold or overlapping blade without distinct bordered mark
+blast_89,508,539,split or frayed tissue without separate rim
+blast_89,543,180,dry or bleached tissue without separate rim
+blast_238,392,425,marginal discolouration without separate rim
+blast_795,524,812,shadow without separate rim
+blast_757,588,360,fleck or narrow mark below minimum span
+blast_919,287,212,split or frayed tissue without separate rim
+blast_919,361,586,surface abrasion without separate rim
+blast_401,547,951,fold or overlapping blade without distinct bordered mark
+blast_135,559,963,marginal discolouration without separate rim
+blast_23,535,584,fleck or narrow mark below minimum span
+blast_451,263,211,fleck or narrow mark below minimum span
+blast_68,695,688,fold or overlapping blade without distinct bordered mark
+blast_16,441,428,no distinct bordered mark at location
+blast_474,552,983,below_escalation_cap
+blast_495,222,407,split or frayed tissue without separate rim
+blast_848,567,860,no distinct bordered mark at location
+blast_78,504,470,split or frayed tissue without separate rim
+blast_78,511,536,split or frayed tissue without separate rim
+blast_78,551,962,fold or overlapping blade without distinct bordered mark
+blast_78,618,1021,image boundary cuts off mark below minimum span
+blast_400,685,330,dry or bleached tissue without separate rim
+blast_469,290,1020,image boundary cuts off mark below minimum span
+blast_84,562,675,marginal discolouration without separate rim
+blast_84,651,1004,fleck or narrow mark below minimum span
+blast_917,425,228,split or frayed tissue without separate rim
+blast_917,483,614,split or frayed tissue without separate rim
+blast_160,514,504,split or frayed tissue without separate rim
+blast_786,345,24,dry or bleached tissue without separate rim
+blast_76,447,720,vein or linear streak without separate rim
+blast_366,421,583,split or frayed tissue without separate rim
+blast_366,1015,683,image boundary cuts off mark below minimum span
+blast_482,411,573,dry or bleached tissue without separate rim
+blast_662,645,369,split or frayed tissue without separate rim
+blast_108,422,690,split or frayed tissue without separate rim
+blast_873,557,480,surface abrasion without separate rim
+blast_1113,367,085,dry or bleached tissue without separate rim
+blast_57,703,526,surface abrasion without separate rim
+blast_55,503,520,split or frayed tissue without separate rim
+blast_765,495,505,split or frayed tissue without separate rim
+blast_896,484,905,vein or linear streak without separate rim
+blast_541,73,861,fleck or narrow mark below minimum span
+blast_1114,553,43,dry or bleached tissue without separate rim
+blast_80,421,221,surface abrasion without separate rim
+blast_619,487,587,surface abrasion without separate rim
+blast_339,440,452,split or frayed tissue without separate rim
+blast_339,425,786,split or frayed tissue without separate rim
+blast_894,449,875,vein or linear streak without separate rim
+blast_1062,516,597,split or frayed tissue without separate rim
+blast_1062,689,545,split or frayed tissue without separate rim
+blast_915,347,181,split or frayed tissue without separate rim
+blast_915,413,562,split or frayed tissue without separate rim
+blast_1326,225,315,surface debris
+blast_1326,277,312,surface debris
+blast_1326,792,361,surface debris
+blast_1,506,286,split or frayed tissue without separate rim
+blast_1,423,635,surface abrasion without separate rim
+blast_1,355,910,split or frayed tissue without separate rim
+blast_1,474,409,surface abrasion without separate rim
+blast_465,432,556,surface abrasion without separate rim
+blast_219,844,706,no distinct bordered mark at location
+blast_1070,533,396,existing outline covers mark
+blast_1070,653,558,split or frayed tissue without separate rim
+blast_1070,500,609,existing outline covers mark
+blast_225,730,767,split or frayed tissue without separate rim
+blast_161,477,756,dry or bleached tissue without separate rim
+blast_284,559,988,below_escalation_cap
+blast_357,482,147,vein or linear streak without separate rim
+blast_357,690,405,surface abrasion without separate rim
+blast_252,471,293,vein or linear streak without separate rim
+blast_14,372,348,surface abrasion without separate rim
+blast_67,743,503,vein or linear streak without separate rim
+blast_818,176,431,blurred photo level positive only
+blast_818,562,529,blurred photo level positive only
+blast_517,39,671,surface abrasion without separate rim
+blast_441,376,351,marginal discolouration without separate rim
+blast_282,486,950,fold or overlapping blade without distinct bordered mark
+blast_466,110,490,vein or linear streak without separate rim
+blast_335,314,173,shadow without separate rim
+blast_264,409,429,surface abrasion without separate rim
+blast_264,475,684,surface abrasion without separate rim
+blast_264,576,1018,image boundary cuts off mark below minimum span
+blast_827,496,177,dry or bleached tissue without separate rim
+blast_827,611,970,marginal discolouration without separate rim
+blast_323,275,546,extension of existing mark without separate rim
+blast_224,684,733,surface abrasion without separate rim
+blast_523,510,495,split or frayed tissue without separate rim
+blast_526,459,551,split or frayed tissue without separate rim
+blast_485,967,414,dry or bleached tissue without separate rim
+blast_485,112,578,surface abrasion without separate rim
+blast_348,517,491,surface abrasion without separate rim
+blast_359,488,479,split or frayed tissue without separate rim
+blast_1089,426,839,dry or bleached tissue without separate rim
+blast_506,421,023,marginal discolouration without separate rim
+blast_506,802,211,no distinct bordered mark at location
+blast_269,605,879,vein or linear streak without separate rim
+blast_272,476,712,fleck or narrow mark below minimum span
+blast_275,385,694,below_escalation_cap
+blast_275,254,818,below_escalation_cap
+blast_505,475,515,fleck or narrow mark below minimum span
+blast_1250,538,438,split or frayed tissue without separate rim
+blast_1106,456,401,marginal discolouration without separate rim
+blast_1106,460,435,fleck or narrow mark below minimum span
+blast_1071,301,945,split or frayed tissue without separate rim
+blast_1266,840,471,dry or bleached tissue without separate rim
+blast_641,674,382,no distinct bordered mark at location
+blast_829,804,520,fold or overlapping blade without distinct bordered mark
+blast_564,466,466,below_escalation_cap
+blast_564,471,836,split or frayed tissue without separate rim
+blast_564,518,995,split or frayed tissue without separate rim
+blast_1080,561,1019,image boundary cuts off mark below minimum span
+blast_1047,647,717,split or frayed tissue without separate rim
+blast_1092,403,539,fleck or narrow mark below minimum span
+blast_1092,392,435,split or frayed tissue without separate rim
+blast_1053,511,697,split or frayed tissue without separate rim
+blast_210,240,660,blurred photo level positive only
+blast_679,630,436,fleck or narrow mark below minimum span
+blast_824,927,569,blurred photo level positive only
+blast_1049,665,737,split or frayed tissue without separate rim
+blast_1049,489,512,fleck or narrow mark below minimum span
+blast_285,322,261,surface abrasion without separate rim
+blast_285,301,300,surface abrasion without separate rim
+blast_798,502,302,split or frayed tissue without separate rim
+blast_798,547,265,vein or linear streak without separate rim
+blast_798,477,542,surface abrasion without separate rim
+blast_670,717,878,blurred photo level positive only
+blast_1225,426,534,blurred photo level positive only
+blast_470,399,607,fold or overlapping blade without distinct bordered mark
+blast_1287,478,501,split or frayed tissue without separate rim
+blast_1287,574,651,fleck or narrow mark below minimum span
+blast_1287,374,533,dry or bleached tissue without separate rim
+blast_821,315,560,dry or bleached tissue without separate rim
+blast_712,484,454,split or frayed tissue without separate rim
+blast_666,522,820,split or frayed tissue without separate rim
+blast_666,530,049,shadow without separate rim
+blast_666,399,1015,below_escalation_cap
+blast_313,302,595,split or frayed tissue without separate rim
+blast_171,664,084,blurred photo level positive only
+blast_171,469,1007,image boundary cuts off mark below minimum span
+blast_826,625,085,dry or bleached tissue without separate rim
+blast_826,677,930,dry or bleached tissue without separate rim
+blast_374,642,442,split or frayed tissue without separate rim
+blast_374,652,557,fleck or narrow mark below minimum span
+blast_374,231,507,split or frayed tissue without separate rim
+blast_374,444,801,split or frayed tissue without separate rim
+blast_175,475,182,vein or linear streak without separate rim
+blast_175,479,428,split or frayed tissue without separate rim
+blast_175,495,740,blurred photo level positive only
+blast_231,647,067,split or frayed tissue without separate rim
+blast_231,423,568,marginal discolouration without separate rim
+blast_45,573,238,existing outline covers mark
+blast_1090,310,971,blurred photo level positive only
+blast_5,457,203,fold or overlapping blade without distinct bordered mark
+blast_5,731,021,split or frayed tissue without separate rim
+blast_336,675,659,split or frayed tissue without separate rim
+blast_319,827,12,blurred photo level positive only
+blast_1097,312,402,fleck or narrow mark below minimum span
+blast_423,255,574,fold or overlapping blade without distinct bordered mark
+blast_476,458,421,split or frayed tissue without separate rim
+blast_476,628,607,surface abrasion without separate rim
+blast_637,255,408,marginal discolouration without separate rim
+blast_637,345,484,surface abrasion without separate rim
+blast_637,115,493,surface abrasion without separate rim
+blast_1076,488,247,surface abrasion without separate rim
+blast_1076,500,483,split or frayed tissue without separate rim
+blast_726,527,699,blurred photo level positive only
+blast_726,456,847,blurred photo level positive only
+blast_726,491,874,blurred photo level positive only
+blast_726,550,877,split or frayed tissue without separate rim
+blast_520,473,193,split or frayed tissue without separate rim
+blast_520,390,556,surface debris
+blast_1278,454,59,marginal discolouration without separate rim
+blast_1278,321,538,below_escalation_cap
+blast_733,552,213,blurred photo level positive only
+blast_733,637,925,split or frayed tissue without separate rim
+blast_479,35,895,blurred photo level positive only
+blast_479,317,927,blurred photo level positive only
+blast_639,377,433,blurred photo level positive only
+blast_639,22,478,surface abrasion without separate rim
+blast_302,829,134,dry or bleached tissue without separate rim
+blast_302,889,66,dry or bleached tissue without separate rim
+blast_732,487,202,blurred photo level positive only
+blast_732,597,900,split or frayed tissue without separate rim
+blast_1075,385,587,dry or bleached tissue without separate rim
+blast_1075,351,865,marginal discolouration without separate rim
+blast_532,466,60,split or frayed tissue without separate rim
+blast_1245,489,815,blurred photo level positive only
+blast_823,861,580,blurred photo level positive only
+blast_823,651,571,blurred photo level positive only
+blast_823,790,634,blurred photo level positive only
+blast_420,485,880,split or frayed tissue without separate rim
+blast_81,497,569,vein or linear streak without separate rim
+blast_450,436,295,blurred photo level positive only
+blast_450,618,536,blurred photo level positive only
+blast_450,520,979,blurred photo level positive only
+blast_450,517,119,vein or linear streak without separate rim
+blast_450,326,762,fleck or narrow mark below minimum span
+blast_450,277,572,marginal discolouration without separate rim
+blast_1102,470,763,vein or linear streak without separate rim
+blast_1102,382,285,marginal discolouration without separate rim
+blast_1102,393,341,split or frayed tissue without separate rim
+blast_1102,394,405,fleck or narrow mark below minimum span
+blast_1102,399,438,fleck or narrow mark below minimum span
+blast_1095,465,674,fleck or narrow mark below minimum span
+blast_1095,465,646,marginal discolouration without separate rim
+blast_1095,444,532,split or frayed tissue without separate rim
+blast_1095,459,585,split or frayed tissue without separate rim
+blast_112,690,899,below_escalation_cap
+blast_1072,303,862,split or frayed tissue without separate rim
+blast_643,604,339,dry or bleached tissue without separate rim
+blast_933,638,142,fold or overlapping blade without distinct bordered mark
+blast_1032,722,208,surface abrasion without separate rim
+blast_1044,660,716,split or frayed tissue without separate rim
+blast_737,259,186,blurred photo level positive only
+blast_737,366,810,split or frayed tissue without separate rim
+blast_353,494,457,vein or linear streak without separate rim
+blast_891,255,18,blurred photo level positive only
+blast_891,465,328,blurred photo level positive only
+blast_683,534,392,fleck or narrow mark below minimum span
+blast_1293,511,535,fleck or narrow mark below minimum span
+blast_1265,339,486,blurred photo level positive only
+blast_1265,956,475,dry or bleached tissue without separate rim
+blast_538,396,189,surface abrasion without separate rim
+blast_437,445,580,fold or overlapping blade without distinct bordered mark
+blast_437,642,931,marginal discolouration without separate rim
+blast_369,18,873,finger outside leaf
+blast_427,23,563,image boundary cuts off mark below minimum span
+blast_1325,412,871,surface abrasion without separate rim
+blast_1325,355,960,vein or linear streak without separate rim
+blast_744,502,128,blurred photo level positive only
+blast_744,560,695,split or frayed tissue without separate rim
+blast_235,232,325,blurred photo level positive only
+blast_235,194,373,blurred photo level positive only
+blast_237,510,99,surface abrasion without separate rim
+blast_237,398,172,fold or overlapping blade without distinct bordered mark
+blast_237,413,210,dry or bleached tissue without separate rim
+blast_237,550,570,dry or bleached tissue without separate rim
+blast_237,536,378,below_escalation_cap
+blast_237,438,350,no distinct bordered mark at location
+blast_417,455,580,vein or linear streak without separate rim
+blast_1289,423,253,below_escalation_cap
+blast_1289,654,811,dry or bleached tissue without separate rim
+blast_436,452,501,vein or linear streak without separate rim
+blast_1010,405,739,split or frayed tissue without separate rim
+blast_1010,502,695,dry or bleached tissue without separate rim
+blast_496,386,540,fold or overlapping blade without distinct bordered mark
+blast_496,713,484,blurred photo level positive only
+blast_496,417,921,shadow without separate rim
+blast_730,347,243,blurred photo level positive only
+blast_730,501,856,split or frayed tissue without separate rim
+blast_508,578,819,marginal discolouration without separate rim
+blast_1088,533,855,split or frayed tissue without separate rim
+blast_663,526,349,split or frayed tissue without separate rim
+blast_318,359,431,vein or linear streak without separate rim
+blast_110,320,639,surface abrasion without separate rim
+blast_110,470,650,fold or overlapping blade without distinct bordered mark
+blast_371,445,620,split or frayed tissue without separate rim
+blast_490,615,940,marginal discolouration without separate rim
+blast_1086,489,1005,fold or overlapping blade without distinct bordered mark
+blast_529,314,453,fold or overlapping blade without distinct bordered mark
+blast_999,345,335,split or frayed tissue without separate rim
+blast_325,800,220,marginal discolouration without separate rim
+blast_738,260,129,blurred photo level positive only
+blast_738,409,914,split or frayed tissue without separate rim
+blast_1013,724,664,split or frayed tissue without separate rim
+blast_665,422,827,no distinct bordered mark at location
+blast_665,531,900,split or frayed tissue without separate rim
+blast_1110,483,144,split or frayed tissue without separate rim
+blast_1110,543,243,shadow without separate rim
+blast_458,825,621,marginal discolouration without separate rim
+blast_855,375,628,blurred photo level positive only
+blast_855,082,750,blurred photo level positive only
+blast_855,075,842,blurred photo level positive only
+blast_711,380,754,below_escalation_cap
+blast_692,596,263,marginal discolouration without separate rim
+blast_692,494,368,vein or linear streak without separate rim
+blast_1317,311,344,blurred photo level positive only
+blast_1317,408,355,blurred photo level positive only
+blast_1317,361,420,blurred photo level positive only
+blast_1317,356,448,no distinct bordered mark at location
+blast_1321,215,301,blurred photo level positive only
+blast_1321,305,309,blurred photo level positive only
+blast_1321,262,397,no distinct bordered mark at location
+blast_741,673,733,split or frayed tissue without separate rim
+blast_393,315,237,fold or overlapping blade without distinct bordered mark
+blast_1288,426,838,blurred photo level positive only
+blast_1288,401,990,marginal discolouration without separate rim
+blast_1002,354,224,split or frayed tissue without separate rim
+blast_1320,157,375,blurred photo level positive only
+blast_334,657,586,marginal discolouration without separate rim
+blast_351,024,457,marginal discolouration without separate rim
+blast_1199,603,422,dry or bleached tissue without separate rim
+blast_1199,538,544,split or frayed tissue without separate rim
+blast_438,669,489,fold or overlapping blade without distinct bordered mark
+blast_438,650,730,vein or linear streak without separate rim
+blast_13,382,191,split or frayed tissue without separate rim
+blast_13,429,797,split or frayed tissue without separate rim
+blast_62,246,126,marginal discolouration without separate rim
+blast_1003,021,555,shadow without separate rim
+blast_1291,515,724,blurred photo level positive only
+blast_1291,558,771,dry or bleached tissue without separate rim
+blast_507,740,917,split or frayed tissue without separate rim
+blast_546,580,706,marginal discolouration without separate rim
+blast_546,120,734,blurred photo level positive only
+blast_819,013,478,marginal discolouration without separate rim
+blast_50,722,520,split or frayed tissue without separate rim
+blast_50,706,821,marginal discolouration without separate rim
+blast_504,647,185,fold or overlapping blade without distinct bordered mark
+blast_739,532,791,split or frayed tissue without separate rim
+blast_481,815,396,vein or linear streak without separate rim
+blast_514,283,1022,image boundary cuts off mark below minimum span
+blast_514,331,008,marginal discolouration without separate rim
+blast_1262,623,472,surface abrasion without separate rim
+blast_1262,676,467,split or frayed tissue without separate rim
+blast_1262,478,546,dry or bleached tissue without separate rim
+blast_1244,548,801,blurred photo level positive only
+blast_513,265,514,marginal discolouration without separate rim
+blast_487,281,481,marginal discolouration without separate rim
+blast_534,435,556,surface abrasion without separate rim
+blast_1254,730,456,surface debris
+blast_321,451,878,vein or linear streak without separate rim
+blast_930,579,683,split or frayed tissue without separate rim
+blast_1282,406,818,fleck or narrow mark below minimum span
+blast_1001,312,300,split or frayed tissue without separate rim
+blast_549,459,847,split or frayed tissue without separate rim
+blast_952,734,025,dry or bleached tissue without separate rim
+blast_347,982,501,dry or bleached tissue without separate rim
+blast_347,945,522,surface abrasion without separate rim
+blast_347,972,539,below_escalation_cap
+blast_290,490,649,split or frayed tissue without separate rim
+blast_345,951,554,blurred photo level positive only
+blast_444,539,071,surface abrasion without separate rim
+blast_444,618,114,fold or overlapping blade without distinct bordered mark
+blast_419,497,562,split or frayed tissue without separate rim
+blast_429,174,757,fleck or narrow mark below minimum span
+blast_61,631,318,dry or bleached tissue without separate rim
+blast_61,565,794,fold or overlapping blade without distinct bordered mark
+blast_1280,352,543,no distinct bordered mark at location
+blast_1280,354,565,no distinct bordered mark at location
+blast_1280,375,510,no distinct bordered mark at location
+blast_537,198,326,surface abrasion without separate rim
+blast_537,196,675,split or frayed tissue without separate rim
+blast_77,411,323,blurred photo level positive only
+blast_735,644,218,blurred photo level positive only
+blast_735,691,915,split or frayed tissue without separate rim
+blast_509,248,475,fold or overlapping blade without distinct bordered mark
+blast_274,351,503,blurred photo level positive only
+blast_274,419,987,blurred photo level positive only
+blast_545,321,490,split or frayed tissue without separate rim
+blast_521,187,040,dry or bleached tissue without separate rim
+blast_727,419,355,blurred photo level positive only
+blast_727,532,878,split or frayed tissue without separate rim
+blast_634,401,399,fleck or narrow mark below minimum span
+blast_634,505,473,no distinct bordered mark at location
+blast_634,238,494,dry or bleached tissue without separate rim
+blast_634,012,493,dry or bleached tissue without separate rim
+blast_1192,446,788,fold or overlapping blade without distinct bordered mark
+blast_1297,304,652,surface abrasion without separate rim
+blast_1211,285,025,marginal discolouration without separate rim
+blast_1312,550,895,marginal discolouration without separate rim
+blast_381,822,667,split or frayed tissue without separate rim
+blast_1197,501,557,split or frayed tissue without separate rim
+blast_1197,533,489,fold or overlapping blade without distinct bordered mark
+blast_1197,509,771,shadow without separate rim
+blast_346,390,526,surface abrasion without separate rim
+blast_503,761,449,fold or overlapping blade without distinct bordered mark
+blast_1107,578,554,vein or linear streak without separate rim
+blast_997,477,889,fold or overlapping blade without distinct bordered mark
+blast_1073,359,660,dry or bleached tissue without separate rim
+blast_1111,349,068,dry or bleached tissue without separate rim
+blast_1111,454,324,fold or overlapping blade without distinct bordered mark
+blast_926,642,661,marginal discolouration without separate rim
+blast_515,409,053,split or frayed tissue without separate rim
+blast_515,387,157,fold or overlapping blade without distinct bordered mark
+blast_515,421,381,split or frayed tissue without separate rim
+blast_500,594,594,surface abrasion without separate rim
+blast_1193,534,026,marginal discolouration without separate rim
+blast_1193,477,704,split or frayed tissue without separate rim
+blast_1193,503,646,fold or overlapping blade without distinct bordered mark
+blast_1150,190,897,fleck or narrow mark below minimum span
+blast_1150,935,602,split or frayed tissue without separate rim
+blast_1304,582,463,split or frayed tissue without separate rim
+blast_510,492,451,vein or linear streak without separate rim
+blast_488,478,850,split or frayed tissue without separate rim
+blast_1302,484,791,blurred photo level positive only
+blast_948,603,375,fleck or narrow mark below minimum span
+blast_948,622,139,marginal discolouration without separate rim
+blast_1118,580,32,fleck or narrow mark below minimum span
+blast_1118,526,232,blurred photo level positive only
+blast_1000,454,801,vein or linear streak without separate rim
+blast_555,927,429,split or frayed tissue without separate rim
+blast_555,149,446,fold or overlapping blade without distinct bordered mark
+blast_555,228,632,surface abrasion without separate rim
+blast_556,823,509,split or frayed tissue without separate rim
+blast_556,629,568,split or frayed tissue without separate rim
+blast_958,332,353,below_escalation_cap
+blast_958,329,435,split or frayed tissue without separate rim
+blast_958,336,491,split or frayed tissue without separate rim
+blast_958,354,914,fleck or narrow mark below minimum span
+blast_958,358,1020,image boundary cuts off mark below minimum span
+blast_961,325,171,fold or overlapping blade without distinct bordered mark
+blast_961,329,236,marginal discolouration without separate rim
+blast_961,333,295,split or frayed tissue without separate rim
+blast_961,353,683,fleck or narrow mark below minimum span
+blast_961,358,801,split or frayed tissue without separate rim
+blast_961,491,894,fleck or narrow mark below minimum span
+blast_961,381,998,dry or bleached tissue without separate rim
+blast_961,464,884,blurred photo level positive only
+blast_560,480,60,fold or overlapping blade without distinct bordered mark
+blast_956,412,301,fleck or narrow mark below minimum span
+blast_956,441,345,below_escalation_cap
+blast_956,438,421,split or frayed tissue without separate rim
+blast_956,448,478,split or frayed tissue without separate rim
+blast_956,500,897,fleck or narrow mark below minimum span
+blast_956,508,1010,image boundary cuts off mark below minimum span
+blast_963,498,271,fleck or narrow mark below minimum span
+blast_963,514,311,below_escalation_cap
+blast_963,518,375,marginal discolouration without separate rim
+blast_963,532,427,below_escalation_cap
+blast_963,591,903,marginal discolouration without separate rim
+blast_963,724,994,fleck or narrow mark below minimum span
+blast_963,695,982,blurred photo level positive only
+blast_951,599,274,below_escalation_cap
+blast_951,595,536,fleck or narrow mark below minimum span
+blast_557,415,603,split or frayed tissue without separate rim
+blast_962,389,156,marginal discolouration without separate rim
+blast_962,413,211,below_escalation_cap
+blast_962,410,266,marginal discolouration without separate rim
+blast_962,416,322,split or frayed tissue without separate rim
+blast_962,455,697,fleck or narrow mark below minimum span
+blast_962,460,815,marginal discolouration without separate rim
+blast_962,585,915,fleck or narrow mark below minimum span
+blast_1270,500,701,fleck or narrow mark below minimum span
+blast_486,940,424,surface abrasion without separate rim
+blast_486,669,502,fold or overlapping blade without distinct bordered mark
+blast_486,585,531,surface abrasion without separate rim
+blast_486,414,604,split or frayed tissue without separate rim
+blast_486,769,660,dry or bleached tissue without separate rim
+blast_486,821,938,fold or overlapping blade without distinct bordered mark
+blast_558,463,544,vein or linear streak without separate rim
+blast_558,063,773,surface abrasion without separate rim
+blast_559,681,126,fold or overlapping blade without distinct bordered mark
+PDD02249,32,177,fold or overlapping blade without distinct bordered mark
+PDD02249,437,508,split or frayed tissue without separate rim
+PDD02249,769,358,split or frayed tissue without separate rim
+PDD02249,275,860,split or frayed tissue without separate rim
+PDD03840,545,564,marginal discolouration without separate rim
+PDD03840,626,980,marginal discolouration without separate rim
+PDD03840,647,1308,dry or bleached tissue without separate rim
+PDD03191,899,483,blurred photo level positive only
+PDD03039,530,624,fold or overlapping blade without distinct bordered mark
+PDD03039,516,701,fold or overlapping blade without distinct bordered mark
+PDD03039,715,611,marginal discolouration without separate rim
+PDD03039,870,649,dry or bleached tissue without separate rim
+PDD03039,490,886,split or frayed tissue without separate rim
+PDD03039,259,880,dry or bleached tissue without separate rim
+PDD03039,729,1144,dry or bleached tissue without separate rim
+PDD03785,741,514,blurred photo level positive only
+PDD04398,280,610,marginal discolouration without separate rim
+PDD03197,492,404,blurred photo level positive only
+PDD03197,523,865,blurred photo level positive only
+PDD03197,284,1312,marginal discolouration without separate rim
+PDD02120,433,583,fold or overlapping blade without distinct bordered mark
+PDD02120,612,579,marginal discolouration without separate rim
+PDD02120,86,881,dry or bleached tissue without separate rim
+PDD02320,448,442,blurred photo level positive only
+PDD02320,573,507,blurred photo level positive only
+PDD02320,989,431,blurred photo level positive only
+PDD02320,414,731,blurred photo level positive only
+PDD04010,455,730,split or frayed tissue without separate rim
+PDD03380,564,883,blurred photo level positive only
+PDD02701,511,841,blurred photo level positive only
+PDD02701,557,885,marginal discolouration without separate rim
+PDD02701,204,719,below_escalation_cap
+PDD02701,386,858,marginal discolouration without separate rim
+PDD02701,807,329,dry or bleached tissue without separate rim
+PDD03720,609,246,fleck or narrow mark below minimum span
+PDD03720,493,724,split or frayed tissue without separate rim
+PDD03720,430,909,split or frayed tissue without separate rim
+PDD03535,664,485,dry or bleached tissue without separate rim
+PDD03615,374,859,blurred photo level positive only
+PDD03615,47,686,blurred photo level positive only
+PDD03615,104,679,blurred photo level positive only
+PDD03615,100,718,blurred photo level positive only
+PDD02957,591,927,marginal discolouration without separate rim
+PDD02705,409,671,blurred photo level positive only
+PDD02705,502,623,dry or bleached tissue without separate rim
+PDD02705,340,736,marginal discolouration without separate rim
+PDD03338,351,640,blurred photo level positive only
+PDD03338,602,468,fold or overlapping blade without distinct bordered mark
+PDD03616,513,820,dry or bleached tissue without separate rim
+PDD03616,147,1316,marginal discolouration without separate rim
+PDD03200,20,616,fleck or narrow mark below minimum span
+PDD03200,238,600,split or frayed tissue without separate rim
+PDD03200,211,665,blurred photo level positive only
+PDD04344,423,805,marginal discolouration without separate rim
+PDD04344,780,763,fold or overlapping blade without distinct bordered mark
+PDD03758,233,950,marginal discolouration without separate rim
+PDD03758,601,1167,dry or bleached tissue without separate rim
+PDD03331,933,958,marginal discolouration without separate rim
+PDD03331,996,899,marginal discolouration without separate rim
+PDD03831,275,522,marginal discolouration without separate rim
+PDD03831,538,421,marginal discolouration without separate rim
+PDD03831,460,792,blurred photo level positive only
+PDD03831,504,754,marginal discolouration without separate rim
+PDD03862,419,889,marginal discolouration without separate rim
+PDD03862,993,836,split or frayed tissue without separate rim
+PDD02250,580,411,fold or overlapping blade without distinct bordered mark
+PDD03021,672,706,dry or bleached tissue without separate rim
+PDD03021,463,674,fold or overlapping blade without distinct bordered mark
+PDD03017,623,636,fold or overlapping blade without distinct bordered mark
+PDD02214,354,160,marginal discolouration without separate rim
+PDD02214,537,437,fold or overlapping blade without distinct bordered mark
+PDD03081,381,869,blurred photo level positive only
+PDD03081,358,830,dry or bleached tissue without separate rim
+PDD03081,306,924,marginal discolouration without separate rim
+PDD04433,249,734,fleck or narrow mark below minimum span
+PDD04433,437,1137,split or frayed tissue without separate rim
+PDD03503,46,666,marginal discolouration without separate rim
+PDD03503,201,986,fold or overlapping blade without distinct bordered mark
+PDD03503,154,1022,blurred photo level positive only
+PDD03360,513,718,blurred photo level positive only
+PDD02153,442,712,blurred photo level positive only
+PDD02153,437,789,fold or overlapping blade without distinct bordered mark
+PDD04293,310,895,dry or bleached tissue without separate rim
+PDD04293,342,350,split or frayed tissue without separate rim
+PDD04293,755,660,dry or bleached tissue without separate rim
+PDD03479,458,603,dry or bleached tissue without separate rim
+PDD03479,770,509,blurred photo level positive only
+PDD02270,205,106,marginal discolouration without separate rim
+PDD02270,807,865,fold or overlapping blade without distinct bordered mark
+PDD02270,261,795,dry or bleached tissue without separate rim
+PDD03398,427,814,blurred photo level positive only
+PDD03398,445,949,blurred photo level positive only
+PDD03398,503,822,marginal discolouration without separate rim
+PDD03398,541,844,fold or overlapping blade without distinct bordered mark
+PDD03398,564,1123,fold or overlapping blade without distinct bordered mark
+PDD03398,711,1237,fold or overlapping blade without distinct bordered mark
+PDD04265,569,524,dry or bleached tissue without separate rim
+PDD04265,787,327,fold or overlapping blade without distinct bordered mark
+PDD02449,424,866,blurred photo level positive only
+PDD03402,296,732,blurred photo level positive only
+PDD03402,342,661,bright or bleached area without visible rim
+PDD03402,796,1087,marginal discolouration without separate rim
+PDD03402,882,983,marginal discolouration without separate rim
+PDD03402,526,319,fold or overlapping blade without distinct bordered mark
+PDD03251,439,694,blurred photo level positive only
+PDD03251,561,756,blurred photo level positive only
+PDD03251,398,681,marginal discolouration without separate rim
+PDD03251,624,731,fold or overlapping blade without distinct bordered mark
+PDD03251,658,1014,fold or overlapping blade without distinct bordered mark
+PDD03251,536,1290,bright or bleached area without visible rim
+PDD02634,336,927,dry or bleached tissue without separate rim
+PDD02634,180,460,split or frayed tissue without separate rim
+PDD02634,154,501,fold or overlapping blade without distinct bordered mark
+PDD02634,670,1060,dry or bleached tissue without separate rim
+PDD02634,814,1146,marginal discolouration without separate rim
+PDD02634,674,554,dry or bleached tissue without separate rim
+PDD02752,254,1032,dry or bleached tissue without separate rim
+PDD02752,755,722,fold or overlapping blade without distinct bordered mark
+PDD03679,597,590,dry or bleached tissue without separate rim
+PDD02781,355,762,marginal discolouration without separate rim
+PDD02781,385,749,blurred photo level positive only
+PDD02781,412,1023,blurred photo level positive only
+PDD02781,492,1398,blurred photo level positive only
+PDD02781,274,745,fold or overlapping blade without distinct bordered mark
+PDD03025,469,844,dry or bleached tissue without separate rim
+PDD03025,661,900,dry or bleached tissue without separate rim
+PDD03025,836,840,fold or overlapping blade without distinct bordered mark
+PDD03781,586,763,dry or bleached tissue without separate rim
+PDD03231,101,939,blurred photo level positive only
+PDD02242,365,499,dry or bleached tissue without separate rim
+PDD02242,509,684,dry or bleached tissue without separate rim
+PDD02242,819,591,fold or overlapping blade without distinct bordered mark
+PDD02242,673,1326,split or frayed tissue without separate rim
+PDD02635,395,904,fold or overlapping blade without distinct bordered mark
+PDD03878,502,710,blurred photo level positive only
+PDD03878,452,815,fold or overlapping blade without distinct bordered mark
+PDD04031,404,859,split or frayed tissue without separate rim
+PDD04031,575,471,dry or bleached tissue without separate rim
+PDD04182,783,710,fold or overlapping blade without distinct bordered mark
+PDD02579,234,769,split or frayed tissue without separate rim
+PDD02579,447,358,fold or overlapping blade without distinct bordered mark
+PDD02650,648,640,fold or overlapping blade without distinct bordered mark
+PDD02650,815,408,bright or bleached area without visible rim
+PDD03951,586,266,blurred photo level positive only
+PDD03951,562,394,blurred photo level positive only
+PDD03951,487,821,dry or bleached tissue without separate rim
+PDD03951,487,1304,marginal discolouration without separate rim
+PDD03951,268,990,fleck or narrow mark below minimum span
+PDD02543,438,384,dry or bleached tissue without separate rim
+PDD02543,587,652,dry or bleached tissue without separate rim
+PDD02543,769,910,marginal discolouration without separate rim
+PDD03006,693,644,dry or bleached tissue without separate rim
+PDD03006,580,963,bright or bleached area without visible rim
+PDD02545,250,1009,image distortion at mark
+PDD04426,518,318,blurred photo level positive only
+PDD04426,461,677,blurred photo level positive only
+PDD04426,876,1053,blurred photo level positive only
+PDD02376,294,858,dry or bleached tissue without separate rim
+PDD02451,231,862,blurred photo level positive only
+PDD02451,259,942,marginal discolouration without separate rim
+PDD04292,346,608,fold or overlapping blade without distinct bordered mark
+PDD04292,402,491,dry or bleached tissue without separate rim
+PDD04292,537,769,blurred photo level positive only
+PDD02869,513,775,fold or overlapping blade without distinct bordered mark
+PDD02869,407,1253,marginal discolouration without separate rim
+PDD02570,478,640,dry or bleached tissue without separate rim
+PDD04240,311,153,marginal discolouration without separate rim
+PDD04047,424,872,blurred photo level positive only
+PDD04047,465,862,bright or bleached area without visible rim
+PDD03501,550,278,split or frayed tissue without separate rim
+PDD03501,916,668,marginal discolouration without separate rim
+PDD02489,475,1306,blurred photo level positive only
+PDD02489,198,423,blurred photo level positive only
+PDD02489,792,1020,split or frayed tissue without separate rim
+PDD03882,391,985,marginal discolouration without separate rim
+PDD03882,379,927,marginal discolouration without separate rim
+PDD02728,426,893,bright or bleached area without visible rim
+PDD02267,590,865,blurred photo level positive only
+PDD02267,543,1046,blurred photo level positive only
+PDD02267,605,1036,blurred photo level positive only
+PDD02267,576,1110,blurred photo level positive only
+PDD02267,756,1130,blurred photo level positive only
+PDD02267,719,1218,blurred photo level positive only
+PDD02267,813,1010,bright or bleached area without visible rim
+PDD03462,866,881,blurred photo level positive only
+PDD03462,736,891,marginal discolouration without separate rim
+PDD03462,543,497,fold or overlapping blade without distinct bordered mark
+PDD03187,678,830,fold or overlapping blade without distinct bordered mark
+PDD02771,321,814,marginal discolouration without separate rim
+PDD03424,721,835,marginal discolouration without separate rim
+PDD03568,54,502,fleck or narrow mark below minimum span
+PDD03568,286,590,blurred photo level positive only
+PDD03568,329,540,blurred photo level positive only
+PDD03568,466,823,marginal discolouration without separate rim
+PDD03568,934,721,fold or overlapping blade without distinct bordered mark
+PDD03539,839,557,dry or bleached tissue without separate rim
+PDD03215,416,632,bright or bleached area without visible rim
+PDD03215,395,638,blurred photo level positive only
+PDD04414,628,419,blurred photo level positive only
+PDD02948,237,1010,blurred photo level positive only
+PDD02948,207,1010,blurred photo level positive only
+PDD02948,260,688,marginal discolouration without separate rim
+PDD04022,465,804,blurred photo level positive only
+PDD04022,442,1132,blurred photo level positive only
+PDD04022,450,418,fold or overlapping blade without distinct bordered mark
+PDD03092,479,633,dry or bleached tissue without separate rim
+PDD03092,616,646,marginal discolouration without separate rim
+PDD03092,750,1180,bright or bleached area without visible rim
+PDD03566,464,816,dry or bleached tissue without separate rim
+PDD03004,379,944,split or frayed tissue without separate rim
+PDD03004,349,1060,split or frayed tissue without separate rim
+PDD03004,522,436,bright or bleached area without visible rim
+PDD02686,496,635,blurred photo level positive only
+PDD02686,698,453,fold or overlapping blade without distinct bordered mark
+PDD02533,314,829,fold or overlapping blade without distinct bordered mark
+PDD02533,664,222,split or frayed tissue without separate rim
+PDD03920,497,541,blurred photo level positive only
+PDD03920,364,1172,blurred photo level positive only
+PDD04295,571,627,dry or bleached tissue without separate rim
+PDD04295,320,980,split or frayed tissue without separate rim
+PDD04295,168,408,fold or overlapping blade without distinct bordered mark
+PDD04295,875,1034,marginal discolouration without separate rim
+PDD03210,548,610,dry or bleached tissue without separate rim
+PDD03210,674,947,blurred photo level positive only
+PDD02924,453,936,blurred photo level positive only
+PDD02924,451,998,blurred photo level positive only
+PDD02924,405,1196,blurred photo level positive only
+PDD02924,558,487,dry or bleached tissue without separate rim
+PDD03598,654,942,dry or bleached tissue without separate rim
+PDD03598,469,765,dry or bleached tissue without separate rim
+PDD03598,797,928,fold or overlapping blade without distinct bordered mark
+PDD03598,297,1028,marginal discolouration without separate rim
+PDD03997,280,891,blurred photo level positive only
+PDD03997,439,445,blurred photo level positive only
+PDD03997,695,489,dry or bleached tissue without separate rim
+PDD03997,763,744,fold or overlapping blade without distinct bordered mark
+PDD04162,577,673,split or frayed tissue without separate rim
+PDD04162,457,801,dry or bleached tissue without separate rim
+PDD04162,658,611,dry or bleached tissue without separate rim
+PDD04162,789,781,bright or bleached area without visible rim
+PDD02409,494,615,fold or overlapping blade without distinct bordered mark
+PDD02409,294,1196,dry or bleached tissue without separate rim
+PDD03584,651,713,marginal discolouration without separate rim
+PDD03584,704,1000,fold or overlapping blade without distinct bordered mark
+PDD03584,839,1270,dry or bleached tissue without separate rim
+PDD03584,730,1428,blurred photo level positive only
+PDD02446,489,716,bright or bleached area without visible rim
+PDD02446,552,1295,bright or bleached area without visible rim
+PDD02446,885,991,marginal discolouration without separate rim
+PDD02446,1002,919,marginal discolouration without separate rim
+PDD02446,686,411,marginal discolouration without separate rim
+PDD02446,626,151,dry or bleached tissue without separate rim
+PDD03592,489,942,blurred photo level positive only
+PDD03592,474,804,bright or bleached area without visible rim
+PDD03592,522,811,marginal discolouration without separate rim
+PDD03592,650,720,fold or overlapping blade without distinct bordered mark
+PDD02145,542,719,fold or overlapping blade without distinct bordered mark
+PDD03012,357,830,bright or bleached area without visible rim
+PDD03012,436,989,marginal discolouration without separate rim
+PDD03012,460,1146,blurred photo level positive only
+PDD02866,123,819,blurred photo level positive only
+PDD02866,170,831,marginal discolouration without separate rim
+PDD02866,650,958,blurred photo level positive only
+PDD04373,205,377,bright or bleached area without visible rim
+PDD04373,244,423,fleck or narrow mark below minimum span
+PDD04373,365,934,fleck or narrow mark below minimum span
+PDD04373,785,1137,blurred photo level positive only
+PDD04092,399,750,blurred photo level positive only
+PDD04092,253,315,dry or bleached tissue without separate rim
+PDD04092,785,789,marginal discolouration without separate rim
+PDD03541,454,662,blurred photo level positive only
+PDD03541,499,688,marginal discolouration without separate rim
+PDD03507,484,500,blurred photo level positive only
+PDD03507,801,1138,marginal discolouration without separate rim
+PDD03983,416,596,dry or bleached tissue without separate rim
+PDD03983,531,1011,dry or bleached tissue without separate rim
+PDD04255,135,277,fold or overlapping blade without distinct bordered mark
+PDD04255,836,402,marginal discolouration without separate rim
+PDD04255,450,1079,fleck or narrow mark below minimum span
+PDD02530,546,571,dry or bleached tissue without separate rim
+PDD02530,600,681,fold or overlapping blade without distinct bordered mark
+PDD02415,647,621,dry or bleached tissue without separate rim
+PDD03928,401,613,dry or bleached tissue without separate rim
+PDD03928,666,932,fold or overlapping blade without distinct bordered mark
+PDD03928,252,1306,marginal discolouration without separate rim
+PDD02163,501,536,fold or overlapping blade without distinct bordered mark
+PDD02163,310,651,blurred photo level positive only
+PDD02308,558,571,split or frayed tissue without separate rim
+PDD02308,630,988,dry or bleached tissue without separate rim
+PDD03114,436,1056,dry or bleached tissue without separate rim
+PDD03114,476,893,dry or bleached tissue without separate rim
+PDD03114,621,1128,fold or overlapping blade without distinct bordered mark
+PDD03595,465,736,dry or bleached tissue without separate rim
+PDD03595,480,795,dry or bleached tissue without separate rim
+PDD03595,597,796,marginal discolouration without separate rim
+PDD03595,655,889,dry or bleached tissue without separate rim
+PDD02171,605,553,dry or bleached tissue without separate rim
+PDD02122,552,676,dry or bleached tissue without separate rim
+PDD02122,717,695,marginal discolouration without separate rim
+PDD02122,785,311,fold or overlapping blade without distinct bordered mark
+PDD02122,248,1055,dry or bleached tissue without separate rim
+PDD03790,253,354,dry or bleached tissue without separate rim
+PDD03790,244,925,marginal discolouration without separate rim
+PDD03790,222,871,blurred photo level positive only
+PDD03790,211,1002,blurred photo level positive only
+PDD04247,775,878,marginal discolouration without separate rim
+PDD04247,708,610,fold or overlapping blade without distinct bordered mark
+PDD04212,803,183,marginal discolouration without separate rim
+PDD04212,198,852,fold or overlapping blade without distinct bordered mark
+PDD04212,364,796,blurred photo level positive only
+PDD03717,406,858,blurred photo level positive only
+PDD03717,365,811,marginal discolouration without separate rim
+PDD04231,420,343,split or frayed tissue without separate rim
+PDD04231,810,715,marginal discolouration without separate rim
+PDD04231,870,1168,bright or bleached area without visible rim
+PDD04231,148,227,fleck or narrow mark below minimum span
+PDD03808,502,549,fold or overlapping blade without distinct bordered mark
+PDD03808,723,575,marginal discolouration without separate rim
+PDD03808,697,1084,dry or bleached tissue without separate rim
+PDD02755,329,144,blurred photo level positive only
+PDD02755,687,882,fold or overlapping blade without distinct bordered mark
+PDD02667,347,335,dry or bleached tissue without separate rim
+PDD02667,434,601,dry or bleached tissue without separate rim
+PDD02667,508,856,split or frayed tissue without separate rim
+PDD02160,319,801,dry or bleached tissue without separate rim
+PDD02160,454,889,fold or overlapping blade without distinct bordered mark
+PDD02160,470,410,blurred photo level positive only
+PDD03954,685,1183,dry or bleached tissue without separate rim
+PDD03954,887,473,bright or bleached area without visible rim
+PDD03954,765,1129,fleck or narrow mark below minimum span
+PDD02369,366,705,fold or overlapping blade without distinct bordered mark
+PDD02194,422,898,blurred photo level positive only
+PDD02194,470,660,blurred photo level positive only
+PDD02194,550,380,bright or bleached area without visible rim
+PDD02194,659,138,fold or overlapping blade without distinct bordered mark
+PDD02148,725,1227,dry or bleached tissue without separate rim
+PDD02148,803,1093,fold or overlapping blade without distinct bordered mark
+PDD02148,489,954,marginal discolouration without separate rim
+PDD04243,729,453,bright or bleached area without visible rim
+PDD03835,619,790,dry or bleached tissue without separate rim
+PDD03835,813,916,dry or bleached tissue without separate rim
+PDD02368,437,835,marginal discolouration without separate rim
+PDD02368,495,650,bright or bleached area without visible rim
+PDD02368,510,489,no distinct bordered mark at location
+PDD03728,335,444,blurred photo level positive only
+PDD03728,619,932,blurred photo level positive only
+PDD03728,280,1289,fold or overlapping blade without distinct bordered mark
+PDD04372,579,828,split or frayed tissue without separate rim
+PDD04372,759,850,fold or overlapping blade without distinct bordered mark
+PDD04372,758,1029,blurred photo level positive only
+PDD02262,303,832,dry or bleached tissue without separate rim
+PDD02262,517,1157,dry or bleached tissue without separate rim
+PDD02262,534,1118,blurred photo level positive only
+PDD03000,277,606,dry or bleached tissue without separate rim
+PDD03000,213,732,marginal discolouration without separate rim
+PDD03000,126,985,marginal discolouration without separate rim
+PDD02861,205,1288,fold or overlapping blade without distinct bordered mark
+PDD02861,634,614,dry or bleached tissue without separate rim
+PDD02861,282,1056,blurred photo level positive only
+PDD02229,646,940,blurred photo level positive only
+PDD02229,658,583,blurred photo level positive only
+PDD02229,480,575,marginal discolouration without separate rim
+PDD02229,399,823,fold or overlapping blade without distinct bordered mark
+PDD04036,465,557,dry or bleached tissue without separate rim
+PDD04036,225,1052,split or frayed tissue without separate rim
+PDD04036,736,857,marginal discolouration without separate rim
+PDD02850,642,685,dry or bleached tissue without separate rim
+PDD02850,818,1021,dry or bleached tissue without separate rim
+PDD04298,559,576,dry or bleached tissue without separate rim
+PDD04454,411,727,bright or bleached area without visible rim
+PDD04454,683,353,fold or overlapping blade without distinct bordered mark
+PDD03982,442,1238,fold or overlapping blade without distinct bordered mark
+PDD03982,359,1175,fold or overlapping blade without distinct bordered mark
+PDD03068,239,532,dry or bleached tissue without separate rim
+PDD03068,436,897,split or frayed tissue without separate rim
+PDD03068,337,702,dry or bleached tissue without separate rim
+PDD04009,194,583,dry or bleached tissue without separate rim
+PDD04009,151,728,marginal discolouration without separate rim
+PDD03036,253,501,dry or bleached tissue without separate rim
+PDD03036,210,720,marginal discolouration without separate rim
+PDD03036,421,816,blurred photo level positive only
+PDD02213,180,1041,blurred photo level positive only
+PDD02213,209,1081,blurred photo level positive only
+PDD02213,671,780,fold or overlapping blade without distinct bordered mark
+PDD02266,451,1020,blurred photo level positive only
+PDD02266,480,1079,blurred photo level positive only
+PDD02266,582,708,bright or bleached area without visible rim
