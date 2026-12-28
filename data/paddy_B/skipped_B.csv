@@ -1,0 +1,501 @@
+photo_id,approx_x,approx_y,reason
+PDD02110,277,55,below minimum size
+PDD02110,377,26,below minimum size
+PDD02110,718,232,below minimum size
+PDD02110,496,481,below minimum size
+PDD02110,98,563,below minimum size
+PDD02110,656,462,below minimum size
+PDD02110,710,645,below minimum size
+PDD02110,761,790,below minimum size
+PDD02110,174,890,below minimum size
+PDD02110,38,913,below minimum size
+PDD02110,77,923,below minimum size
+PDD02110,71,941,below minimum size
+PDD02110,314,1176,below minimum size
+PDD02110,728,1225,below minimum size
+PDD02110,659,1386,below minimum size
+PDD02110,29,1296,below minimum size
+PDD02110,244,675,below minimum size
+PDD02110,980,560,below minimum size
+PDD02110,153,326,dry tip
+PDD02110,246,415,abrasion
+PDD02110,444,721,drying folded blade
+PDD02110,764,588,photograph level positive too blurred to place edge
+PDD02110,962,408,blurred margin discolouration
+PDD02110,253,709,split blade
+PDD02110,899,1153,dried tip
+PDD02110,839,1158,glare
+PDD02110,714,1193,abrasion
+PDD02110,269,493,dry blade
+PDD02111,499,220,below minimum size
+PDD02111,318,727,below minimum size
+PDD02111,326,728,below minimum size
+PDD02111,717,557,below minimum size
+PDD02111,924,305,below minimum size
+PDD02111,580,426,split and folded blade
+PDD02111,282,445,dry split
+PDD02111,122,752,drying tip
+PDD02111,206,929,surface abrasion
+PDD02111,36,899,dry margin
+PDD02111,509,746,shadow
+PDD02111,814,867,fold
+PDD02111,957,1294,dry stem
+PDD02112,208,138,below minimum size
+PDD02112,214,306,below minimum size
+PDD02112,249,287,below minimum size
+PDD02112,317,368,below minimum size
+PDD02112,346,394,below minimum size
+PDD02112,358,414,below minimum size
+PDD02112,427,226,below minimum size
+PDD02112,619,249,below minimum size
+PDD02112,609,441,below minimum size
+PDD02112,842,415,below minimum size
+PDD02112,951,439,below minimum size
+PDD02112,1006,204,below minimum size
+PDD02112,796,635,below minimum size
+PDD02112,840,651,below minimum size
+PDD02112,784,715,below minimum size
+PDD02112,854,737,below minimum size
+PDD02112,927,730,below minimum size
+PDD02112,950,1030,below minimum size
+PDD02112,945,1054,below minimum size
+PDD02112,396,901,below minimum size
+PDD02112,297,1158,below minimum size
+PDD02112,699,612,below minimum size
+PDD02112,526,554,below minimum size
+PDD02112,261,652,below minimum size
+PDD02112,587,615,below minimum size
+PDD02112,990,333,below minimum size
+PDD02112,994,665,below minimum size
+PDD02112,411,570,dry tip
+PDD02112,459,712,scratch
+PDD02112,607,403,glare on crossing blade
+PDD02112,827,631,split margin
+PDD02112,944,922,dry split tip
+PDD02112,256,1052,dry blade
+PDD02112,683,672,abrasion
+PDD02113,246,143,below minimum size
+PDD02113,313,190,below minimum size
+PDD02113,668,301,below minimum size
+PDD02113,576,643,below minimum size
+PDD02113,144,1092,below minimum size
+PDD02113,182,1121,below minimum size
+PDD02113,317,335,margin discolouration
+PDD02113,326,566,dust
+PDD02113,416,520,twisted dry blade
+PDD02113,445,721,torn dry tip
+PDD02113,480,856,abrasion
+PDD02113,541,950,dry split
+PDD02113,60,986,blurred abrasion
+PDD02113,132,1036,longitudinal split
+PDD02114,433,210,below minimum size
+PDD02114,690,412,below minimum size
+PDD02114,978,454,below minimum size
+PDD02114,531,519,below minimum size
+PDD02114,262,612,below minimum size
+PDD02114,771,635,below minimum size
+PDD02114,714,711,below minimum size
+PDD02114,51,752,below minimum size
+PDD02114,137,783,below minimum size
+PDD02114,372,775,below minimum size
+PDD02114,389,780,below minimum size
+PDD02114,786,910,below minimum size
+PDD02114,586,885,below minimum size
+PDD02114,1058,1124,below minimum size
+PDD02114,122,354,photograph level positive too blurred to place edge
+PDD02114,174,405,photograph level positive too blurred to place edge
+PDD02114,496,428,dry tip
+PDD02114,809,691,drying blade
+PDD02114,42,737,photograph level positive too blurred to place edge
+PDD02114,101,727,photograph level positive too blurred to place edge
+PDD02114,96,767,photograph level positive too blurred to place edge
+PDD02114,434,912,photograph level positive too blurred to place edge
+PDD02115,173,201,below minimum size
+PDD02115,465,136,below minimum size
+PDD02115,263,330,below minimum size
+PDD02115,279,352,below minimum size
+PDD02115,293,352,below minimum size
+PDD02115,298,364,below minimum size
+PDD02115,299,387,below minimum size
+PDD02115,384,345,below minimum size
+PDD02115,365,379,below minimum size
+PDD02115,489,374,below minimum size
+PDD02115,595,444,below minimum size
+PDD02115,682,450,below minimum size
+PDD02115,680,463,below minimum size
+PDD02115,727,449,below minimum size
+PDD02115,756,352,below minimum size
+PDD02115,786,455,below minimum size
+PDD02115,851,416,below minimum size
+PDD02115,811,623,below minimum size
+PDD02115,761,641,below minimum size
+PDD02115,345,466,below minimum size
+PDD02115,99,480,below minimum size
+PDD02115,104,504,below minimum size
+PDD02115,77,562,below minimum size
+PDD02115,84,589,below minimum size
+PDD02115,146,700,below minimum size
+PDD02115,169,760,below minimum size
+PDD02115,169,794,below minimum size
+PDD02115,171,813,below minimum size
+PDD02115,196,815,below minimum size
+PDD02115,214,853,below minimum size
+PDD02115,215,865,below minimum size
+PDD02115,232,938,below minimum size
+PDD02115,242,935,below minimum size
+PDD02115,330,648,below minimum size
+PDD02115,288,709,below minimum size
+PDD02115,290,717,below minimum size
+PDD02115,306,714,below minimum size
+PDD02115,303,725,below minimum size
+PDD02115,276,821,below minimum size
+PDD02115,271,849,below minimum size
+PDD02115,271,980,below minimum size
+PDD02115,274,992,below minimum size
+PDD02115,219,1008,below minimum size
+PDD02115,494,692,below minimum size
+PDD02115,486,720,below minimum size
+PDD02115,491,720,below minimum size
+PDD02115,486,743,below minimum size
+PDD02115,513,766,below minimum size
+PDD02115,418,1049,below minimum size
+PDD02115,482,953,below minimum size
+PDD02115,451,984,below minimum size
+PDD02115,217,1113,below minimum size
+PDD02115,229,1110,below minimum size
+PDD02115,259,1142,below minimum size
+PDD02115,326,1234,below minimum size
+PDD02115,343,1258,below minimum size
+PDD02115,946,955,below minimum size
+PDD02115,653,927,below minimum size
+PDD02115,661,945,below minimum size
+PDD02115,681,941,below minimum size
+PDD02115,690,973,below minimum size
+PDD02115,692,986,below minimum size
+PDD02115,378,648,below minimum size
+PDD02115,376,664,below minimum size
+PDD02115,429,486,below minimum size
+PDD02115,445,491,below minimum size
+PDD02115,367,599,below minimum size
+PDD02115,458,1126,below minimum size
+PDD02115,681,534,below minimum size
+PDD02115,673,549,below minimum size
+PDD02115,435,651,below minimum size
+PDD02115,854,1044,below minimum size
+PDD02115,100,1199,below minimum size
+PDD02115,108,1203,below minimum size
+PDD02115,655,455,long dry blade
+PDD02115,156,356,dry margin
+PDD02115,223,912,fold with small dark crease
+PDD02115,950,703,dried curled edge
+PDD02115,744,820,dry tip
+PDD02115,197,1330,abrasion
+PDD02116,548,5,below minimum size
+PDD02116,550,22,below minimum size
+PDD02116,551,35,below minimum size
+PDD02116,904,320,below minimum size
+PDD02116,919,344,below minimum size
+PDD02116,606,564,below minimum size
+PDD02116,646,695,below minimum size
+PDD02116,616,921,below minimum size
+PDD02116,869,775,below minimum size
+PDD02116,927,711,below minimum size
+PDD02116,480,1022,below minimum size
+PDD02116,432,1116,below minimum size
+PDD02116,575,1145,below minimum size
+PDD02116,1061,188,insect
+PDD02116,573,464,dry split blade
+PDD02116,716,764,continuous dry crease along curled blade
+PDD02116,904,748,dry margin on rear blade
+PDD02116,992,660,yellow streak without dark border
+PDD02116,237,1027,photograph level positive too blurred to place edge
+PDD02116,234,1199,dry stem
+PDD02116,218,564,dry blade
+PDD02116,475,482,dry blade
+PDD02116,905,499,abrasion
+PDD02116,356,1112,dry stem
+PDD02118,451,695,below minimum size
+PDD02118,780,657,below minimum size
+PDD02118,858,638,below minimum size
+PDD02118,852,651,below minimum size
+PDD02118,161,845,below minimum size
+PDD02118,505,981,below minimum size
+PDD02118,545,1175,below minimum size
+PDD02118,543,1186,below minimum size
+PDD02118,754,372,below minimum size
+PDD02118,907,639,below minimum size
+PDD02118,909,622,below minimum size
+PDD02118,421,562,folded dry blade
+PDD02118,840,518,dry streak
+PDD02118,807,273,folded tip
+PDD02118,441,422,split
+PDD02118,301,219,dry margin
+PDD02118,951,694,dry blade
+PDD02118,222,644,dry margin
+PDD02118,702,971,fold
+PDD02118,847,813,dry blade
+PDD02119,150,292,below minimum size
+PDD02119,254,303,below minimum size
+PDD02119,321,313,below minimum size
+PDD02119,115,383,below minimum size
+PDD02119,869,518,below minimum size
+PDD02119,201,1195,below minimum size
+PDD02119,146,1233,below minimum size
+PDD02119,1071,964,below minimum size
+PDD02119,813,1121,below minimum size
+PDD02119,96,1422,below minimum size
+PDD02119,899,487,torn margin
+PDD02119,874,646,scratch
+PDD02119,622,562,glare on broken blade
+PDD02119,309,601,dry blade
+PDD02119,328,720,linear dry veins
+PDD02119,698,858,linear dry veins
+PDD02119,834,1067,defocused discolouration
+PDD02119,290,992,defocused discolouration
+PDD02119,236,966,defocused discolouration
+PDD02119,365,1004,defocused discolouration
+PDD02119,531,1001,defocused discolouration
+PDD02119,961,1156,dry tip
+PDD02119,1014,210,broken tip
+PDD02121,560,698,below minimum size
+PDD02121,584,1154,below minimum size
+PDD02121,320,637,photograph level positive too blurred to place edge
+PDD02121,235,1119,photograph level positive too blurred to place edge
+PDD02121,376,917,abrasion
+PDD02121,716,345,broken tip
+PDD02121,644,470,split
+PDD02121,275,284,shadow
+PDD02121,590,1249,defocused margin
+PDD02121,814,1022,dry tip
+PDD02121,667,925,abrasion
+PDD02121,845,1117,fold
+PDD02121,1007,563,glare
+PDD02123,15,151,below minimum size
+PDD02123,101,178,below minimum size
+PDD02123,198,267,below minimum size
+PDD02123,348,180,below minimum size
+PDD02123,363,228,below minimum size
+PDD02123,351,269,below minimum size
+PDD02123,599,201,below minimum size
+PDD02123,601,240,below minimum size
+PDD02123,590,251,below minimum size
+PDD02123,734,28,below minimum size
+PDD02123,924,79,below minimum size
+PDD02123,919,128,below minimum size
+PDD02123,875,331,below minimum size
+PDD02123,837,447,below minimum size
+PDD02123,426,449,below minimum size
+PDD02123,266,500,below minimum size
+PDD02123,319,515,below minimum size
+PDD02123,258,550,below minimum size
+PDD02123,296,567,below minimum size
+PDD02123,310,587,below minimum size
+PDD02123,364,584,below minimum size
+PDD02123,387,601,below minimum size
+PDD02123,373,619,below minimum size
+PDD02123,391,614,below minimum size
+PDD02123,406,609,below minimum size
+PDD02123,716,604,below minimum size
+PDD02123,752,515,below minimum size
+PDD02123,616,514,below minimum size
+PDD02123,641,617,below minimum size
+PDD02123,835,678,below minimum size
+PDD02123,934,774,below minimum size
+PDD02123,1032,714,below minimum size
+PDD02123,167,601,below minimum size
+PDD02123,352,690,below minimum size
+PDD02123,69,719,below minimum size
+PDD02123,127,742,below minimum size
+PDD02123,145,757,below minimum size
+PDD02123,226,860,below minimum size
+PDD02123,353,874,below minimum size
+PDD02123,311,833,below minimum size
+PDD02123,65,820,below minimum size
+PDD02123,414,846,below minimum size
+PDD02123,607,812,below minimum size
+PDD02123,756,1017,below minimum size
+PDD02123,734,1023,below minimum size
+PDD02123,840,1316,below minimum size
+PDD02123,843,1370,below minimum size
+PDD02123,840,1428,below minimum size
+PDD02123,952,1173,below minimum size
+PDD02123,1000,1027,below minimum size
+PDD02123,308,1141,below minimum size
+PDD02123,327,1164,below minimum size
+PDD02123,308,1307,below minimum size
+PDD02123,346,1292,below minimum size
+PDD02123,895,1269,below minimum size
+PDD02123,47,1373,below minimum size
+PDD02123,45,957,below minimum size
+PDD02123,189,288,dry tip
+PDD02123,483,386,photograph level positive too blurred to place edge
+PDD02123,564,283,defocused discolouration
+PDD02123,507,885,photograph level positive too blurred to place edge
+PDD02123,237,1290,longitudinal split with glare
+PDD02123,754,1037,dry margin below individual spots
+PDD02123,675,1378,blurred dry edge
+PDD02124,184,18,below minimum size
+PDD02124,177,61,below minimum size
+PDD02124,597,102,below minimum size
+PDD02124,678,117,below minimum size
+PDD02124,711,43,below minimum size
+PDD02124,710,211,below minimum size
+PDD02124,701,329,below minimum size
+PDD02124,705,359,below minimum size
+PDD02124,716,387,below minimum size
+PDD02124,705,415,below minimum size
+PDD02124,727,437,below minimum size
+PDD02124,328,553,below minimum size
+PDD02124,165,631,below minimum size
+PDD02124,555,639,below minimum size
+PDD02124,772,552,below minimum size
+PDD02124,972,943,below minimum size
+PDD02124,319,1109,below minimum size
+PDD02124,438,1250,below minimum size
+PDD02124,332,917,below minimum size
+PDD02124,373,1344,below minimum size
+PDD02124,495,1004,below minimum size
+PDD02124,368,668,below minimum size
+PDD02124,381,667,below minimum size
+PDD02124,340,285,dry edge behind leaf
+PDD02124,295,445,folded dry margin
+PDD02124,998,181,photograph level positive too blurred to place edge
+PDD02124,396,703,dry margin
+PDD02124,134,452,broken tip
+PDD02124,541,430,dry twisted tip
+PDD02124,644,555,dry edge continuous along curled blade
+PDD02124,544,704,fold continuing down blade
+PDD02124,23,982,dry blade
+PDD02125,473,74,below minimum size
+PDD02125,477,73,below minimum size
+PDD02125,333,113,below minimum size
+PDD02125,330,127,below minimum size
+PDD02125,482,228,below minimum size
+PDD02125,549,217,below minimum size
+PDD02125,1049,324,below minimum size
+PDD02125,1055,430,below minimum size
+PDD02125,1058,435,below minimum size
+PDD02125,1049,472,below minimum size
+PDD02125,581,449,below minimum size
+PDD02125,657,523,below minimum size
+PDD02125,661,529,below minimum size
+PDD02125,663,535,below minimum size
+PDD02125,660,546,below minimum size
+PDD02125,678,508,below minimum size
+PDD02125,719,561,below minimum size
+PDD02125,753,570,below minimum size
+PDD02125,138,743,below minimum size
+PDD02125,538,797,below minimum size
+PDD02125,526,812,below minimum size
+PDD02125,603,781,below minimum size
+PDD02125,607,798,below minimum size
+PDD02125,112,904,below minimum size
+PDD02125,537,1071,below minimum size
+PDD02125,576,1038,below minimum size
+PDD02125,678,488,dry tip
+PDD02125,453,629,split blade
+PDD02125,646,710,photograph level positive too blurred to place edge
+PDD02125,398,924,dried blade
+PDD02125,939,790,dry tip
+PDD02125,991,762,torn blade
+PDD02125,615,987,dry tip
+PDD02125,758,1110,dry edge
+PDD02125,257,529,glare
+PDD02125,884,645,dry blade
+PDD02126,691,37,below minimum size
+PDD02126,916,24,below minimum size
+PDD02126,902,56,below minimum size
+PDD02126,1013,136,below minimum size
+PDD02126,838,249,below minimum size
+PDD02126,615,221,below minimum size
+PDD02126,358,350,below minimum size
+PDD02126,710,330,below minimum size
+PDD02126,792,360,below minimum size
+PDD02126,872,363,below minimum size
+PDD02126,697,468,below minimum size
+PDD02126,749,426,below minimum size
+PDD02126,759,366,below minimum size
+PDD02126,575,418,below minimum size
+PDD02126,598,396,below minimum size
+PDD02126,637,398,below minimum size
+PDD02126,665,396,below minimum size
+PDD02126,686,393,below minimum size
+PDD02126,239,585,below minimum size
+PDD02126,416,591,below minimum size
+PDD02126,424,605,below minimum size
+PDD02126,432,613,below minimum size
+PDD02126,418,625,below minimum size
+PDD02126,438,641,below minimum size
+PDD02126,472,587,below minimum size
+PDD02126,456,627,below minimum size
+PDD02126,459,650,below minimum size
+PDD02126,527,859,below minimum size
+PDD02126,673,628,below minimum size
+PDD02126,555,723,below minimum size
+PDD02126,633,691,below minimum size
+PDD02126,845,806,below minimum size
+PDD02126,120,912,below minimum size
+PDD02126,672,960,below minimum size
+PDD02126,841,1079,below minimum size
+PDD02126,385,796,below minimum size
+PDD02126,229,790,below minimum size
+PDD02126,540,788,below minimum size
+PDD02126,737,1045,below minimum size
+PDD02126,692,910,below minimum size
+PDD02126,608,855,below minimum size
+PDD02126,212,423,parallel longitudinal scratches
+PDD02126,485,645,split drying margin
+PDD02126,797,397,dry edge on split blade
+PDD02126,675,643,dry margin
+PDD02126,301,909,tear
+PDD02126,955,803,folded dry edge
+PDD02126,348,1268,dry blade
+PDD02126,686,1037,glare
+PDD02126,158,805,dry edge
+PDD02127,88,41,below minimum size
+PDD02127,111,86,below minimum size
+PDD02127,214,29,below minimum size
+PDD02127,497,110,below minimum size
+PDD02127,146,277,below minimum size
+PDD02127,181,339,below minimum size
+PDD02127,382,161,below minimum size
+PDD02127,633,277,below minimum size
+PDD02127,1014,418,below minimum size
+PDD02127,273,463,below minimum size
+PDD02127,274,568,below minimum size
+PDD02127,957,534,below minimum size
+PDD02127,481,578,below minimum size
+PDD02127,593,602,below minimum size
+PDD02127,537,671,below minimum size
+PDD02127,550,690,below minimum size
+PDD02127,550,696,below minimum size
+PDD02127,487,675,below minimum size
+PDD02127,563,743,below minimum size
+PDD02127,543,913,below minimum size
+PDD02127,572,814,below minimum size
+PDD02127,704,853,below minimum size
+PDD02127,608,812,below minimum size
+PDD02127,896,1141,below minimum size
+PDD02127,217,1224,below minimum size
+PDD02127,594,1421,below minimum size
+PDD02127,177,1370,below minimum size
+PDD02127,174,1386,below minimum size
+PDD02127,623,1081,below minimum size
+PDD02127,956,1139,below minimum size
+PDD02127,758,629,below minimum size
+PDD02127,805,633,below minimum size
+PDD02127,900,669,below minimum size
+PDD02127,829,443,below minimum size
+PDD02127,691,291,below minimum size
+PDD02127,534,1068,below minimum size
+PDD02127,161,43,photograph level positive too blurred to place edge
+PDD02127,184,96,photograph level positive too blurred to place edge
+PDD02127,204,149,photograph level positive too blurred to place edge
+PDD02127,310,134,dry folded tip
+PDD02127,878,115,photograph level positive too blurred to place edge
+PDD02127,609,462,photograph level positive too blurred to place edge
+PDD02127,605,887,glare
+PDD02127,554,1001,dry split
+PDD02127,548,1117,glare on drying blade
+PDD02127,188,881,abrasion
+PDD02127,78,722,dry margin
