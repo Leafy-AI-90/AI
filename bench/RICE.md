@@ -27,4 +27,22 @@ python bench/train.py --arch 0 --out runs/screen0
 python bench/report.py runs
 ```
 
-compatibility.csv records random weight shape checks, plus 1 epoch software checks on 16 train and 2 validation photos for 3 models. Timings use 10 post warmup CPU calls under concurrent load. No inference about relative speed is justified. run.json saves all validation counts and configuration. Exclude pilots from rankings. Model weight downloads for other architectures require working provider access. A separate longer CPU baseline uses 3 epochs and learning rate 0.002.
+compatibility.csv records random weight shape checks, plus 1 epoch software checks on 16 train and 2 validation photos for all 14 models. Timings use 10 post warmup CPU calls under concurrent load. No inference about relative speed is justified. run.json saves all validation counts and configuration. Exclude pilots from rankings. Model weight downloads for other architectures require working provider access. A separate longer CPU baseline uses 3 epochs and learning rate 0.002.
+
+## Follow up comparisons
+
+Run matched inference on the existing checkpoint and the same validation grid. The app uses starts at integer multiples of size minus overlap until the last tile covers the right or bottom edge. The Hann implementation samples pixel centres and floors each axis at 0.001. paired.py resamples whole groups within each source and estimates candidate minus reference pooled lesion IoU, with 10,000 draws at fixed threshold. Intervals are conditional on trained weights. Treat small group counts as exploratory. Keep per seed results separate.
+
+```
+python bench/overlap.py runs/screen0 overlap.json --overlap 64
+python bench/paired.py runs/screen0 overlap.json --threshold 0.85
+python bench/export_lesion.py runs/screen0 --threshold 0.85
+```
+
+Export requires ONNX and ONNX Runtime. Only the V3 Pyramid path was tested for export here. Other architectures may require operator changes or compression before app import. The original 3 epoch CPU pilot covered 536 training photographs and 138 validation photographs, with one random crop per training photograph in each epoch. The app package retains nonoverlapping tiles. Short pipeline checks covered 384 and 512 px, 64 px overlap, jitter and Tversky. They are implementation checks only.
+
+### Observations from local runs
+
+Overlap evaluation used identical 3 epoch weights and 138 validation images. Direction differed between sources at fixed threshold 0.85. Only two independent Paddy Doctor groups contributed, so this is insufficient to mandate overlap. Recheck weighting and capture scale with more groups. Keep held out data locked.
+
+The first ConvNeXt pilot stopped under memory pressure at batch size 8. Its retry uses 2. Use one common feasible batch size in formal comparisons. Baseline input is 256 pixels. The DINOv2 adapter resizes to 252 for the 14 pixel patch grid. Model timings include CPU scheduling and should not determine a deployment winner.

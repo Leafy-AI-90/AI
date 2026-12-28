@@ -1,15 +1,15 @@
-index,model,trainable_parameters,forward_256,completed_cpu_pilot,pilot_train_frames,pilot_validation_frames,median_cpu_ms_per_tile,process_peak_mib,checkpoint_bytes
-0,Frozen V3 Large / Pyramid,22144,pass,yes,16,2,58.03,548.06,11545727
-1,Tuned V3 Large / Pyramid,2838576,pass,yes,16,2,24.72,1037.95,11545727
-2,V3 Large / LR ASPP,3218138,pass,yes,16,2,64.35,1068.38,13067233
-3,V3 Large / UNet,6685825,pass,no,,,,,
-4,V3 Large / DeepLabV3Plus,4708353,pass,no,,,,,
-5,ResNet34 / UNet,24436369,pass,no,,,,,
-6,EfficientNet B0 / UNet,6251469,pass,no,,,,,
-7,V4 Conv Small / UNet,4975537,pass,no,,,,,
-8,V4 Conv Medium / FPN,9147601,pass,no,,,,,
-9,EfficientViT B1 / multiscale fusion,4700081,pass,no,,,,,
-10,MiT B0 / SegFormer,3714401,pass,no,,,,,
-11,MiT B1 / SegFormer,13677505,pass,no,,,,,
-12,ConvNeXt Tiny / UNet,31928753,pass,no,,,,,
-13,DINOv2 Small / linear probe,385,pass,no,,,,,
+index,model,trainable_parameters,forward_256,completed_cpu_pilot,pilot_train_frames,pilot_validation_frames,median_cpu_ms_per_tile,process_peak_mib,checkpoint_bytes,batch_size
+0,Frozen V3 Large / Pyramid,22144,pass,yes,16,2,58.03,548.06,11545727,8
+1,Tuned V3 Large / Pyramid,2838576,pass,yes,16,2,24.72,1037.95,11545727,8
+2,V3 Large / LR ASPP,3218138,pass,yes,16,2,64.35,1068.38,13067233,8
+3,V3 Large / UNet,6685825,pass,yes,16,2,382.03,1512.7,26969007,8
+4,V3 Large / DeepLabV3Plus,4708353,pass,yes,16,2,651.51,1415.49,19066549,8
+5,ResNet34 / UNet,24436369,pass,yes,16,2,439.38,1590.22,97902103,8
+6,EfficientNet B0 / UNet,6251469,pass,yes,16,2,271.7,1959.42,25309123,8
+7,V4 Conv Small / UNet,4975537,pass,yes,16,2,406.35,1139.6,20111187,8
+8,V4 Conv Medium / FPN,9147601,pass,yes,16,2,381.5,1304.37,37016753,8
+9,EfficientViT B1 / multiscale fusion,4700081,pass,yes,16,2,209.95,1369.88,18954145,8
+10,MiT B0 / SegFormer,3714401,pass,yes,16,2,466.18,1217.33,14917211,8
+11,MiT B1 / SegFormer,13677505,pass,yes,16,2,267.36,1704.21,54769755,8
+12,ConvNeXt Tiny / UNet,31928753,pass,yes,16,2,693.41,1308.63,127804731,2
+13,DINOv2 Small / linear probe,385,pass,yes,16,2,424.54,573.42,88282491,8

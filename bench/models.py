@@ -137,7 +137,9 @@ class Challenger(nn.Module):
             }.get(i, smp.Unet)
             self.net = cls(
                 encoder_name=name,
-                encoder_weights="imagenet" if pretrained else None,
+                encoder_weights=(True if name.startswith("tu-") else "imagenet")
+                if pretrained
+                else None,
                 classes=1,
             )
         if i in (0, 13):
