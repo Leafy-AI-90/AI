@@ -1,0 +1,15 @@
+index,model,trainable_parameters,forward_256,completed_cpu_pilot,pilot_train_frames,pilot_validation_frames,median_cpu_ms_per_tile,process_peak_mib,checkpoint_bytes
+0,Frozen V3 Large / Pyramid,22144,pass,yes,16,2,58.03,548.06,11545727
+1,Tuned V3 Large / Pyramid,2838576,pass,yes,16,2,24.72,1037.95,11545727
+2,V3 Large / LR ASPP,3218138,pass,yes,16,2,64.35,1068.38,13067233
+3,V3 Large / UNet,6685825,pass,no,,,,,
+4,V3 Large / DeepLabV3Plus,4708353,pass,no,,,,,
+5,ResNet34 / UNet,24436369,pass,no,,,,,
+6,EfficientNet B0 / UNet,6251469,pass,no,,,,,
+7,V4 Conv Small / UNet,4975537,pass,no,,,,,
+8,V4 Conv Medium / FPN,9147601,pass,no,,,,,
+9,EfficientViT B1 / multiscale fusion,4700081,pass,no,,,,,
+10,MiT B0 / SegFormer,3714401,pass,no,,,,,
+11,MiT B1 / SegFormer,13677505,pass,no,,,,,
+12,ConvNeXt Tiny / UNet,31928753,pass,no,,,,,
+13,DINOv2 Small / linear probe,385,pass,no,,,,,
