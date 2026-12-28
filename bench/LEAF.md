@@ -29,3 +29,25 @@ validation.json contains config and rows ordered by photo ID, instance ID, sourc
 ## App testing
 
 RiceTapPilot.zip targets leafy-rgb-v2 frame mode in app-leaf-selection. It accepts RGB floats in [0,1] and normalized pixel centre coordinates in x,y order. It outputs one probability plane. Export compares PyTorch with ONNX Runtime on two inputs. Packaging checks click response, shape, names and probability bounds. Only package rice tap models. This is a development build for testing selection, without validated severity or field claims. Use original photographs, verify visible extent, and reject merged or incomplete masks.
+
+## Paired blade challenge
+
+I traced two visible blades per photograph in six additional RiceLeafDiseaseBD training pool photographs. These are preview traces on 320 px views, mapped back to 1024 px native coordinates. I checked both outlines together and verified that no two raster masks share pixels. Treat these as provisional research annotations. All six photographs were absent from initial leaf training. These records remain separate from original labels.
+
+```
+python bench/switch.py runs/rice
+python bench/refine.py --photos photos --base runs/rice --out runs/strong
+python bench/refine.py --photos photos --base runs/rice --out runs/soft --lr .0003 --steps 120 --penalty .12
+python bench/refine.py --photos photos --base runs/rice --out runs/wide --lr .0005 --steps 180 --penalty .15 --context
+python bench/switch.py runs/wide
+```
+
+Each corrective update pairs two prompts on one photograph with four examples sampled from original training labels. The additional penalty averages foreground probability on the other blade. WideContext uses two dilated convolutions at the lowest resolution. Compare these as exploratory recipes because both update length and learning rate change. The last two photographs, blast_106 and blast_17, do not enter corrective updates. These were visually inspected and should not be used for independent evaluation.
+
+In switch.png the left column shows the input. Middle and right columns show different red taps on that same photograph. Cyan displays model output. Magenta traces mark intended visible extent. Inspect omitted ends and selection of neighbouring blades. Do not infer field readiness from successful ONNX export.
+
+## Pilot status
+
+Both original and wide rice exports passed ONNX numerical checks and fed the app branch's TypeScript mask functions on four shared validation photographs. These were desktop integration checks. Android inference, camera behaviour, manual tap usability and severity remain unvalidated. The wider model can still omit ends, miss secondary blades and include neighbouring tissue. Reject those masks during testing.
+
+Shanghai training used 128 px and three epochs for each arm after memory pressure. Rice used 256 px and twelve epochs for each initial arm. Development evaluation includes 45 selected rice blades and 184 Shanghai plants at three simulated taps each. Corrective variants ran separately. No original model file was replaced.

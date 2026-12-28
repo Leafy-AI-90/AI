@@ -35,7 +35,8 @@ def pack(folder):
     meta = {
         "format": "leafy-rgb-v2",
         "role": "leaf",
-        "version": f"rice-tap-pilot-{n}-s{a['seed']}",
+        "version": ("wide-" if a.get("context") else "")
+        + f"rice-tap-pilot-{n}-s{a['seed']}",
         "trained": date.isoformat(),
         "mode": "frame",
         "size": n,
