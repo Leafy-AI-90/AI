@@ -1,0 +1,20 @@
+{
+  "python": "3.13.18 (main, Oct 26 2026, 14:10:48) [MSC v.1944 64 bit (AMD64)]",
+  "torch": "2.10.0+cpu",
+  "torchvision": "0.25.0+cpu",
+  "pillow": "13.0.0",
+  "numpy": "2.5.5",
+  "threads": 4,
+  "threshold": 0.85,
+  "bootstrap_rng": 42,
+  "draws": 10000,
+  "unit": "photograph",
+  "n_validation": 115,
+  "checked_masks": 575,
+  "replayed_photo_predictions": 345,
+  "decoder_sha256": [
+    "43be56393ce7360ddf9fc876c1dbd381eb20e52d4b65f7274020c00e9555c041",
+    "5fc1b7b13c5ce3b7abc17a9b96a74ae0895be48b89b5c1a1de8621d9a28c556a",
+    "21d6c45e1cbc4b81c7061fd7b91958e7ad5e063b5423363423ce7da6457fc680"
+  ]
+}

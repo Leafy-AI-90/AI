@@ -1,0 +1,5 @@
+Verified Bok_Choy_Dataset.zip
+Reference 8a71edcd01d297b8a9d281530b4e6214233e82ad
+bok_split.csv 4f3f8d0b58a59940079e7243c3dbdb24220dc0d137d8ed214351a8d1a3f63b88
+leaf_outlines_v2.csv 07166ac8ddf7eb0f3e873196281e13aedd1ed5954436100c9883be459c6f54a4
+Matched 575 ordered assignments and 909 polygon records including 52288 vertices.

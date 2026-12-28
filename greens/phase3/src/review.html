@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Leafy AI · Choy sum review</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#183b32;--muted:#546d64;--green:#116145;--line:#d6e1d8;--paper:#f5f7f3;--accent:#cfe78c}
+body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.45 "Segoe UI",sans-serif}
+button,a,label[for]{cursor:pointer}
+button,select,input,textarea,label[for]{font:inherit;color:inherit;background:white;border:1px solid #bdcec2;border-radius:7px;padding:7px 10px;min-width:0}
+button:hover,label[for]:hover{border-color:var(--green);background:#ecf4e6}
+button.active,.active,.primary,.primary:hover{background:var(--green);color:white;border-color:var(--green)}
+button:disabled{opacity:.45;cursor:default}
+a{color:var(--green)}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:15px;padding:15px 2vw;background:#133e34;color:white}
+header button,header label{background:none;border:1px solid #74a292;color:white}
+header label[for]:hover,header button:hover{background:#216451}
+header button#export{background:var(--accent);color:#12382b;border-color:transparent;font-weight:600}
+h1,h2,p{margin:0}h1{font-size:21px;font-weight:600;letter-spacing:-.3px}h2{font-size:18px}
+small,.muted{color:var(--muted);font-size:12px}
+header small{color:#c1dfbb}header div:first-child{margin-right:auto}
+main{display:grid;grid-template-columns:229px minmax(0,1fr) 288px;gap:14px;padding:16px 1.6vw}
+section,aside{min-width:0;border:1px solid var(--line);border-radius:13px;background:white}
+section{overflow:hidden}aside{padding:15px}
+nav,.flex{display:flex;flex-wrap:wrap;align-items:center;gap:7px}
+nav{padding:11px 13px}nav button{font-size:13px;padding:6px 9px}
+input,select,textarea{width:100%}textarea{resize:vertical}#search,#filter,#source{margin-top:8px}
+#rail{overflow:auto;max-height:calc(100vh - 318px);min-height:240px;margin:11px -5px 0;padding:0 5px}
+#rail button{width:100%;text-align:left;padding:5px;display:flex;align-items:center;gap:8px;margin:4px 0;border-color:transparent}
+#rail button.selected{background:#e5efda;border-color:#7da56e}
+#rail img{width:56px;height:54px;object-fit:cover;border-radius:4px}
+#rail b{font-size:13px}small{display:block}
+#board{background:#152720;position:relative;overflow:hidden}
+svg{display:block;width:100%;height:clamp(380px,63vh,920px);touch-action:none;user-select:none}
+svg polygon,svg circle{cursor:pointer;vector-effect:non-scaling-stroke}
+svg circle{cursor:move}#board span{position:absolute;left:12px;bottom:10px;background:#142720de;color:white;border-radius:6px;padding:4px 8px;pointer-events:none;font-size:12px}
+.legend{padding:6px 14px;background:#f1f6ee;font-size:12px}#help{padding:12px 15px;min-height:56px;font-size:13px}
+#help.warn{color:#a33224;background:#fff2e2}
+#leaves{margin:12px 0;max-height:175px;overflow-y:auto;padding:2px}#leaves button{position:relative;padding:6px 10px;border-bottom-width:4px}
+#leaves button[data-state=accept]{border-bottom-color:#86d893}
+#leaves button[data-state=reject]{border-bottom-color:#d77263}
+#leaves button[data-state=flag]{border-bottom-color:#f0b843}
+#leaves button.active{outline:2px solid #143e30;outline-offset:0}#leaves button{font-variant-numeric:tabular-nums}
+#leaves button[data-state=accept]:not(.active){background:#e5f3df}
+#leaves button[data-state=reject]:not(.active){background:#ffede8}
+#leaves button[data-state=flag]:not(.active){background:#fff1ce}
+#leaves button{padding:4px 8px}
+#note{margin:10px 0 14px}
+#actions button{flex:1;font-weight:600;padding:8px 4px}
+#actions .reject.active{background:#a54232}#actions .flag.active{background:#946015}
+hr{border:0;border-top:1px solid var(--line);margin:14px 0}
+.info{font-size:13px;overflow-wrap:anywhere}.info p{margin:5px 0}
+#status{max-width:230px}#status.err{color:#ffda90}
+#next{width:100%;margin-top:10px}
+progress{width:100%;accent-color:#bde577;height:8px;display:block}
+#history{margin-left:auto}
+@media(max-width:1050px){main{grid-template-columns:minmax(0,1fr) 270px}aside:first-child{grid-column:1/-1;display:flex;align-items:center;flex-wrap:wrap;gap:6px;padding:8px}#rail{display:flex;min-height:0;width:100%;margin:0;gap:4px}#rail button{min-width:166px}#search,#filter,#source{margin:0;width:160px}}
+@media(max-width:700px){main{display:flex;flex-direction:column;padding:7px;gap:8px}svg{height:51vh}header{gap:8px}#rail img{height:36px;width:36px}#rail button{min-width:150px}#search,#filter,#source{width:31%;padding:5px;font-size:12px}#tot{width:100%}h1{font-size:18px}}
+</style>
+<header>
+<div><small>LEAFY AI &nbsp; / &nbsp; PHASE 03</small><h1>Choy sum · New leaves</h1></div>
+<div><div id="counts"></div><progress id="progress"></progress></div>
+<small id="status">New outlines only · pending review</small>
+<input type="file" id="load" hidden accept=".json"><label for="load">Import</label><button id="export">Export review</button></header>
+<main><aside><b id="tot"></b>
+<input id="search" type="search" placeholder="Photo ID or credit" aria-label="Search photos">
+<select id="filter" aria-label="Review filter"><option value="">All leaves</option><option value="pending">Pending</option><option value="flag">Flagged</option><option value="accept">Accepted</option><option value="reject">Rejected</option><option value="low">Low confidence</option><option value="caution">Crop or damage check</option></select>
+<select id="source" aria-label="Collection"><option value="">All photos</option><option value="new">Commons</option><option value="prior">Earlier pilot</option></select><div id="rail"></div></aside>
+<section><nav><button id="prev" title="Previous photo">←</button><b id="position"></b><button id="forward" title="Next photo">→</button><div id="history" class="flex"><button id="minus">−</button><button id="fit">Fit</button><button id="plus">+</button><button id="focusLeaf">Zoom to leaf</button></div></nav>
+<div id="board"><svg id="canvas" xmlns="http://www.w3.org/2000/svg" aria-label="Photo with editable leaf outlines"></svg><span id="badge"></span></div>
+<nav><button id="hide">Hide outlines</button><button id="solo">Selected only</button><button id="ref">Hide reviewed</button><button id="edit">Edit points</button><button id="new">Add leaf</button><button id="finish" hidden>Set tap</button><button id="undo">Undo</button><button id="reset">Reset leaf</button></nav><div class="legend"><b>New</b> &nbsp; <span style="color:#8c6100">Selected</span> &nbsp; <span style="color:#077b4e">Reviewed · locked</span> &nbsp; <span style="color:#b65527">Flagged / rejected · locked</span></div><div id="help" role="status"></div></section>
+<aside><div class="flex"><h2 id="picture"></h2><small id="dims"></small></div>
+<div id="leaves" class="flex"></div><b id="verdict"></b><p id="note"></p>
+<div class="flex" id="actions"><button class="accept">Accept</button><button class="flag">Flag</button><button class="reject">Reject</button></div>
+<div style="margin:10px 0 5px" class="flex"><span>Reviewer note</span><button id="pending" style="margin-left:auto;padding:2px 6px;font-size:12px">Mark pending</button></div>
+<textarea aria-label="Reviewer note" id="memo" rows="2" placeholder="Crop identity, edge, damage…"></textarea>
+<div style="display:flex;gap:12px;font-size:13px"><label><input type="checkbox" id="autozoom" style="width:auto"> Auto zoom</label><label><input type="checkbox" id="advance" style="width:auto"> Auto next</label></div><button class="primary" id="next">Next pending leaf →</button><small style="margin:8px 0">A accept · F flag · R reject · N next<br>Z zoom · S selected only</small><hr>
+<div class="info"><b>Photo context</b><p id="context"></p><p id="group"></p><small id="prior"></small><hr><a id="credit" target="_blank" rel="noreferrer">Source photograph ↗</a><p id="author"></p><small id="rights"></small></div>
+</aside></main>
+<script>
+const data=__DATA__;
+const $=s=>document.getElementById(s),photos=data.photos,clone=x=>JSON.parse(JSON.stringify(x)),key='leafy.phase3.'+data.version,states=['pending','accept','flag','reject'];
+const svg=$('canvas'),base=photos.map(p=>({id:p.id,sha:p.sha,width:p.w,height:p.h,leaves:p.leaves.map((l,i)=>({id:i+1,xy:l.xy,tap:l.tap,state:'pending',memo:''}))}));
+let rows=clone(base),i=0,j=0,box,shown=true,mode='view',draft=[],undo=[],drag=null,filtered=[],rev=0;
+const row=()=>rows[i],leaf=()=>row().leaves[j],meta=()=>photos[i],all=()=>rows.flatMap(r=>r.leaves);
+function orient(a,b,c){return (b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0])}
+function on(a,b,t){return orient(a,b,t)===0&&[0,1].every(k=>(t[k]-a[k])*(t[k]-b[k])<=0)}
+function cut(a,b,c,d){
+return on(a,b,c)||on(a,b,d)||on(c,d,a)||on(c,d,b)||(orient(a,b,c)*orient(a,b,d)<0&&orient(c,d,a)*orient(c,d,b)<0)}
+function inside(poly,t){
+let yes=false;
+for(let k=0;k<poly.length;k++){let a=poly[k],b=poly[(k+1)%poly.length];if(on(a,b,t))return false;
+if((a[1]>t[1])!==(b[1]>t[1])&&t[0]<(b[0]-a[0])*(t[1]-a[1])/(b[1]-a[1])+a[0])yes=!yes}
+return yes}
+function valid(l,r){
+const p=l.xy,n=p.length;
+if(n<3||n>500||![...p,l.tap].every(q=>Array.isArray(q)&&q.length===2&&q.every((v,k)=>Number.isInteger(v)&&v>=0&&v<(k?r.height:r.width))))return 'Keep all points within the photo.';
+if(new Set(p.map(String)).size!==n)return 'Remove repeated points.';
+for(let a=0;a<n;a++){
+let x=p[a],y=p[(a+1)%n],z=p[(a+2)%n];
+if(on(x,y,z)||on(y,z,x))return 'The boundary doubles back.';
+for(let b=a+2;b<n;b++)if(!(a===0&&b===n-1)&&cut(x,y,p[b],p[(b+1)%n]))return 'The outline crosses itself.'}
+return inside(p,l.tap)?'':'Place the tap strictly inside the outline.'}
+function collides(l,m){
+const p=l.xy,q=m.xy;
+return inside(p,q[0])||inside(q,p[0])||p.some((a,k)=>q.some((b,h)=>cut(a,p[(k+1)%p.length],b,q[(h+1)%q.length])))}
+function conflict(k,h,l){return photos[k].locked.some(a=>!(a.state==='flag'&&photos[k].leaves[h]?.revision===a.id)&&collides(a,l))}
+function check(obj){
+if(obj.version!==data.version||obj.schema!==3||obj.parent!==data.parent||obj.photos.length!==base.length)throw Error('Different collection.');
+obj.photos.forEach((r,k)=>{
+const a=base[k];if(['id','sha','width','height'].some(t=>a[t]!==r[t])||r.leaves.length<a.leaves.length||r.leaves.length>150)throw Error('Photo mismatch.');
+r.leaves.forEach((l,h)=>{if(l.id!==h+1||!states.includes(l.state)||typeof l.memo!=='string'||valid(l,r))throw Error('Invalid boundary or decision '+r.id+' #'+(h+1));
+if(l.state==='accept'&&conflict(k,h,l))throw Error('Overlap with a locked leaf.');if(l.state==='accept'&&r.leaves.slice(0,h).some(m=>m.state==='accept'&&collides(l,m)))throw Error('Accepted leaves touch or overlap.')})});return obj.photos}
+function pack(){return {schema:3,parent:data.parent,version:data.version,coordinates:'oriented preview pixels, origin top left, x right and y down',photos:rows}}
+function report(s,bad=false){$('status').textContent=s;$('status').className=bad?'err':''}
+function save(){rev++;try{localStorage.setItem(key,JSON.stringify(pack()));report('Saved locally · Export to keep a copy')}catch(e){report('Storage unavailable · Export to save',true)}}
+function hint(msg){$('help').className=msg?'warn':'';$('help').textContent=msg||(mode==='edit'?'Drag points or tap marker. Click the outline to insert a point. Right-click a point to remove it.':mode==='draw'?'Click around the visible blade. Choose Set tap to finish. Undo removes the last point.':mode==='tap'?'Click inside your outline to place the tap.':'Select a new blade by number or outline. Dashed outlines are locked. Check crop identity, visible blade edges and the central tap. Drag to pan and scroll to zoom.')}
+function caution(m,h){return /hole|tear|torn|perforat|slit|crop identity|species|taxon|verify identity|confirm identity|uncertain crop|verify crop|confirm crop|verify cultivar|damage/i.test(m.note+' '+(m.leaves[h]?.note||''))||m.id.startsWith('W71903')}
+function rail(scroll=false){
+let a=all(),p=a.filter(l=>l.state==='pending').length;
+$('counts').textContent=(a.length-p)+' / '+a.length+' reviewed · '+a.filter(l=>l.state==='accept').length+' accepted';
+$('progress').max=a.length;$('progress').value=a.length-p;
+let q=$('search').value.trim().toLowerCase(),f=$('filter').value,s=$('source').value;
+filtered=photos.map((m,k)=>k).filter(k=>{const m=photos[k];return (!q||[m.id,m.author,m.group,m.title].join(' ').toLowerCase().includes(q))&&(!s||s===(m.prior?'prior':'new'))&&(!f||rows[k].leaves.some((l,h)=>f==='caution'?caution(m,h):f==='low'?m.leaves[h]?.confidence==='low':l.state===f))});
+$('tot').textContent=filtered.length+' of '+rows.length+' photos';
+const list=$('rail');list.replaceChildren();
+for(const k of filtered){
+const m=photos[k],l=rows[k].leaves,n=l.filter(x=>x.state==='pending').length;
+let b=document.createElement('button');b.className=i===k?'selected':'';
+b.innerHTML='<img alt="" src="'+m.thumb+'"><div><b>'+m.id+'</b><small>'+l.length+' '+(l.length===1?'leaf':'leaves')+' · '+(n?n+' left':'done')+'</small></div>';
+b.onclick=()=>go(k);list.append(b)}
+if(!filtered.length)list.textContent='No matches. Current photo stays open.';
+if(scroll)list.querySelector('.selected')?.scrollIntoView({block:'nearest',inline:'nearest'});
+$('position').textContent=filtered.includes(i)?(filtered.indexOf(i)+1)+' / '+filtered.length:'Outside filter'}
+function fit(){box=[0,0,meta().w,meta().h];view()}
+function view(){svg.setAttribute('viewBox',box.join(' '))}
+function zoom(f,c){
+let w=meta().w,h=meta().h,k=Math.min(w/box[2],Math.max(w/(16*box[2]),f));c=c||[box[0]+box[2]/2,box[1]+box[3]/2];
+box=[c[0]+(box[0]-c[0])*k,c[1]+(box[1]-c[1])*k,box[2]*k,box[3]*k];constrain();paint()}
+function constrain(){for(let k=0;k<2;k++)box[k]=Math.max(0,Math.min(box[k],(k?meta().h:meta().w)-box[k+2]));view()}
+let showRefs=true,solo=false;
+$('solo').onclick=()=>{solo=!solo;shown=true;$('solo').classList.toggle('active',solo);$('solo').textContent=solo?'Show all new':'Selected only';render()};
+$('ref').onclick=()=>{showRefs=!showRefs;$('ref').textContent=showRefs?'Hide reviewed':'Show reviewed';paint()};
+function paint(){
+let m=meta(),r=row(),unit=1/(svg.getScreenCTM()?.a||1),html='';
+if(shown&&showRefs)for(const l of m.locked){
+const c=l.state==='accept'?'#54ec9f':l.state==='flag'?'#ff9631':'#ff796b';
+html+='<polygon style="pointer-events:none" points="'+l.xy.join(' ')+'" stroke="'+c+'" stroke-width="1.8" stroke-dasharray="5 4" fill="'+c+'" fill-opacity=".075"/>'}
+if(shown)r.leaves.forEach((l,h)=>{
+if(solo&&h!==j)return;let cur=h===j,c=cur?'#ffdc55':l.state==='reject'?'#ff9e8d':l.state==='accept'?'#c2fa87':'#9feaff';
+let [x,y]=l.tap;
+html+='<polygon data-index="'+h+'" points="'+l.xy.join(' ')+'" stroke="'+c+'" stroke-linejoin="round" stroke-width="'+(cur?2.5:1.6)+'" fill="'+c+'" fill-opacity="'+(cur?.18:.06)+'"/>';
+html+='<circle data-index="'+h+'" data-point="-1" cx="'+x+'" cy="'+y+'" r="'+10*unit+'" stroke="'+c+'" stroke-width="2" fill="#13342b"/><text pointer-events="none" fill="white" text-anchor="middle" x="'+x+'" y="'+(y+4*unit)+'" font-size="'+(11*unit)+'">'+(h+1)+'</text>';
+if(cur&&mode==='edit')l.xy.forEach(([x,y],k)=>html+='<circle data-index="'+h+'" data-point="'+k+'" cx="'+x+'" cy="'+y+'" r="'+4.5*unit+'" stroke="#122e24" stroke-width="1" fill="#ffdc55"/>')});
+if(draft.length)html+='<polyline points="'+draft.join(' ')+'" stroke="#fff" stroke-width="'+2*unit+'" fill="#fff4"/>'+draft.map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="'+3*unit+'" fill="white"/>').join('');
+$('marks').innerHTML=html;$('badge').textContent=shown?'Leaf '+(j+1)+' of '+r.leaves.length+'  ·  '+(m.w/box[2]).toFixed(1)+'×':'Original view';
+}
+function render(scroll=false){
+let m=meta(),l=leaf(),orig=m.leaves[j],busy=['draw','tap'].includes(mode);
+$('picture').textContent=m.id;$('dims').textContent=m.native+' px';
+$('context').textContent=(caution(m,j)?'Check crop identity and internal damage. ':'')+m.note;$('author').textContent=m.author+' · '+m.license;
+$('rights').textContent='Resized photo with draft overlay. '+(m.license.includes('nc')?'Noncommercial use only. ':'')+'New drafts excluded from both baseline models.';
+$('group').textContent='Keep together · '+m.group;$('prior').textContent=m.prior?'Earlier pilot · '+m.prior:'Phase 2 · Commons';
+$('credit').href=m.page;$('credit').textContent=m.source+' ↗';
+$('leaves').replaceChildren();row().leaves.forEach((x,h)=>{let b=document.createElement('button');b.textContent=h+1;b.title=x.state;b.dataset.state=x.state;b.className=j===h?'active':'';b.onclick=()=>select(h);b.disabled=busy;$('leaves').append(b)});
+$('verdict').textContent=(orig?.revision?'Revision ':'Leaf ')+(j+1)+' · '+({accept:'accepted',reject:'rejected',flag:'flagged',pending:'pending'})[l.state]+' · '+(orig?orig.confidence+' confidence':'user outline');
+$('note').textContent=(orig?.note||'Added during review.')+(orig&&JSON.stringify([l.xy,l.tap])!==JSON.stringify([orig.xy,orig.tap])?' Geometry edited.':'');
+$('memo').value=l.memo;
+for(const b of $('actions').children){b.classList.toggle('active',b.classList.contains(l.state));b.disabled=busy}
+$('undo').disabled=busy?!draft.length:!undo.length;
+$('reset').disabled=busy||!orig;$('finish').hidden=mode!=='draw';$('finish').disabled=draft.length<3;
+$('edit').className=mode==='edit'?'active':'';$('new').textContent=busy?'Cancel':'Add leaf';
+$('hide').textContent=shown?'Hide outlines':'Show outlines';
+for(const k of ['edit','hide','pending','next','memo','prev','forward','search','filter','source','export','load'])$(k).disabled=busy;
+paint();hint();rail(scroll);const panel=$('leaves'),chosen=panel.querySelector('.active');if(chosen){let delta=chosen.getBoundingClientRect().top-panel.getBoundingClientRect().top;if(delta<0||delta+chosen.offsetHeight>panel.clientHeight)panel.scrollTop+=delta-panel.clientHeight/2}}
+function select(h){j=h;mode='view';shown=true;render();if($('autozoom').checked)$('focusLeaf').click()}
+function go(k,h){
+if(draft.length){hint('Finish or cancel your new outline first.');return}
+i=k;let f=$('filter').value;
+j=h??Math.max(0,row().leaves.findIndex((l,t)=>f==='caution'?caution(meta(),t):f==='low'?meta().leaves[t]?.confidence==='low':l.state===(f||'pending')));
+mode='view';shown=true;drag=null;
+svg.innerHTML='<image width="'+meta().w+'" height="'+meta().h+'" preserveAspectRatio="none" href="'+meta().src+'"/><g id="marks"></g>';
+fit();render(true);if($('autozoom').checked)$('focusLeaf').click()}
+function remember(before){undo.push({i,j,r:before});if(undo.length>150)undo.shift()}
+function change(fn){let before=clone(row());fn();remember(before);save();render()}
+function commit(l){
+const error=valid(l,row());if(error){paint();hint(error);return}
+change(()=>{l.state='pending';row().leaves[j]=l})}
+function decide(state){
+if(state==='accept'&&conflict(i,j,leaf())){hint('The proposed boundary overlaps a locked outline. Adjust it before accepting.');return}
+if(state==='accept'&&row().leaves.some((l,h)=>h!==j&&l.state==='accept'&&collides(leaf(),l))){hint('These accepted outlines would touch or overlap. Adjust the boundaries first.');return}
+change(()=>leaf().state=state);if(state!=='pending'&&$('advance').checked)$('next').click()}
+for(let b of $('actions').children)b.onclick=()=>decide(b.classList[0]);
+$('pending').onclick=()=>decide('pending');
+$('memo').oninput=e=>{leaf().memo=e.target.value;save()};
+$('reset').onclick=()=>commit({...clone(base[i].leaves[j]),memo:leaf().memo});
+$('undo').onclick=()=>{if(draft.length){if(mode==='tap')mode='draw';else draft.pop();render();return}
+let t=undo.pop();if(!t)return;rows[t.i]=t.r;save();go(t.i,Math.min(t.j,t.r.leaves.length-1))};
+$('new').onclick=()=>{mode=['draw','tap'].includes(mode)?'view':'draw';draft=[];shown=true;render()};
+$('finish').onclick=()=>{mode='tap';render()};
+$('hide').onclick=()=>{shown=!shown;mode='view';render()};
+$('edit').onclick=()=>{shown=true;mode=mode==='edit'?'view':'edit';render()};
+$('plus').onclick=()=>zoom(.7);$('minus').onclick=()=>zoom(1/.7);$('fit').onclick=()=>{fit();paint()};
+$('focusLeaf').onclick=()=>{let p=leaf().xy,dim=k=>p.map(v=>v[k]),lo=k=>Math.min(...dim(k)),hi=k=>Math.max(...dim(k));fit();zoom(1.65*Math.max((hi(0)-lo(0))/meta().w,(hi(1)-lo(1))/meta().h),[0,0]);for(let k=0;k<2;k++)box[k]=(hi(k)+lo(k)-box[k+2])/2;constrain();paint()};
+function shift(d){if(filtered.length){let a=filtered.indexOf(i);go(filtered[a<0?0:(a+d+filtered.length)%filtered.length])}}
+$('prev').onclick=()=>shift(-1);$('forward').onclick=()=>shift(1);
+$('next').onclick=()=>{
+let ids=rows.flatMap((r,k)=>r.leaves.map((l,h)=>[k,h,l.state])),k=ids.findIndex(([a,b])=>a===i&&b===j);
+let next=ids.slice(k+1).concat(ids.slice(0,k+1)).find(t=>t[2]==='pending');
+if(!next){hint('All leaves reviewed. Export the decisions to keep a portable copy.');return}
+$('search').value=$('filter').value=$('source').value='';go(next[0],next[1])};
+for(let id of ['filter','source','search'])$(id).oninput=()=>{rail();if(filtered.length)go(filtered.includes(i)?i:filtered[0])};
+function point(e){let v=new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse());return [Math.round(v.x),Math.round(v.y)]}
+function covered(t){return t.every((v,k)=>v>=0&&v<(k?meta().h:meta().w))}
+svg.onwheel=e=>{e.preventDefault();if(!drag)zoom(e.deltaY>0?1.15:1/1.15,point(e))};
+svg.onpointerdown=e=>{
+if(e.button!==0||drag)return;let t=point(e),a=e.target.dataset;
+if(['draw','tap'].includes(mode)){
+if(!covered(t))return;
+if(mode==='draw'){draft.push(t);render();return}
+let l={id:row().leaves.length+1,xy:clone(draft),tap:t,state:'pending',memo:''},msg=valid(l,row());if(msg){hint(msg);return}
+change(()=>{row().leaves.push(l);j=l.id-1;draft=[];mode='view'});return}
+if(a.index!==undefined&&Number(a.index)!==j){select(Number(a.index));return}
+if(mode==='edit'&&a.index!==undefined){
+if(a.point!==undefined){drag={k:Number(a.point),before:clone(leaf())};svg.setPointerCapture(e.pointerId);return}
+let l=clone(leaf()),dist=Infinity,k=0;
+l.xy.forEach((p,h)=>{let q=l.xy[(h+1)%l.xy.length],dx=q[0]-p[0],dy=q[1]-p[1],s=Math.max(0,Math.min(1,((t[0]-p[0])*dx+(t[1]-p[1])*dy)/(dx*dx+dy*dy))),d=Math.hypot(p[0]+s*dx-t[0],p[1]+s*dy-t[1]);if(d<dist){dist=d;k=h}});
+if(dist*svg.getScreenCTM().a<9){l.xy.splice(k+1,0,t);commit(l);return}}
+drag={start:[e.clientX,e.clientY],box:[...box],scale:svg.getScreenCTM().a};svg.setPointerCapture(e.pointerId)};
+svg.onpointermove=e=>{if(!drag)return;
+if(drag.box){box[0]=drag.box[0]-(e.clientX-drag.start[0])/drag.scale;box[1]=drag.box[1]-(e.clientY-drag.start[1])/drag.scale;constrain();return}
+let t=point(e);if(!covered(t))return;if(drag.k<0)leaf().tap=t;else leaf().xy[drag.k]=t;paint()};
+function stop(cancel){let d=drag;drag=null;if(!d?.before)return;let l=leaf();row().leaves[j]=d.before;if(!cancel&&JSON.stringify(l)!==JSON.stringify(d.before))commit(l);else paint()}
+svg.onpointerup=()=>stop(false);svg.onpointercancel=()=>stop(true);
+svg.oncontextmenu=e=>{e.preventDefault();let a=e.target.dataset;if(mode==='edit'&&Number(a.index)===j&&Number(a.point)>=0){let l=clone(leaf());l.xy.splice(Number(a.point),1);commit(l)}};
+$('export').onclick=()=>{
+try{let obj=pack();check(obj);let a=document.createElement('a');a.download='Leafy-expansion-'+data.version+'-'+Date.now()+'.json';a.href=URL.createObjectURL(new Blob([JSON.stringify(obj,null,2)],{type:'application/json'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000);report('Review JSON prepared · Check downloads')}
+catch(e){report('Export failed · '+e.message,true)}};
+$('load').onchange=async e=>{
+let f=e.target.files[0];if(!f)return;let before=rev;
+try{const updated=check(JSON.parse(await f.text()));if(before!==rev)throw Error('New edits during import.');
+if(confirm('Replace local decisions with this review file? Export your current review first to preserve it.')){rows=updated;undo=[];draft=[];save();go(0)}}
+catch(e){report('Import refused · '+e.message,true)}finally{e.target.value=''}};
+check(pack());
+try{let old=localStorage.getItem(key);if(old){rows=check(JSON.parse(old));report('Restored local review')}}catch(e){report('Local review unavailable · Use JSON export',true)}
+document.addEventListener('keydown',e=>{
+if(e.target.matches('input,textarea,select')||e.repeat||e.metaKey||e.ctrlKey||e.altKey||mode!=='view')return;
+let k=e.key.toLowerCase();if(k==='n')$('next').click();if(k==='a')decide('accept');if(k==='f')decide('flag');if(k==='r')decide('reject');if(k==='z')$('focusLeaf').click();if(k==='s')$('solo').click();
+});
+go(0);window.onresize=paint;
+</script></html>

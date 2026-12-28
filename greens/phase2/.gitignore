@@ -1,0 +1,8 @@
+__pycache__/
+photos/
+sources/
+queue/
+review/
+annotations/*_work/
+*.log
+.local/

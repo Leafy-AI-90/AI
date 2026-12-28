@@ -1,0 +1,97 @@
+{
+  "archive": "Bok_Choy_Dataset.zip",
+  "at_width_height": {
+    "train": 18
+  },
+  "bytes": 187474918,
+  "checksums": {
+    "match": 580,
+    "mismatch": 575
+  },
+  "count_per_photo": {
+    "1": 397,
+    "2": 81,
+    "3": 47,
+    "4": 42,
+    "5": 7,
+    "6": 1
+  },
+  "direction_lines": 864,
+  "flagged_cross_split": 16,
+  "flagged_plant_pairs": 45,
+  "invalid": {
+    "train": 6,
+    "val": 1
+  },
+  "line_ending_recoveries": 0,
+  "on_outer_edge": {
+    "train": 92,
+    "val": 20
+  },
+  "overlapping": {
+    "train": 60,
+    "val": 11
+  },
+  "photos": {
+    "train": 460,
+    "val": 115
+  },
+  "plant_features": 71714,
+  "polygons": {
+    "train": {
+      "bokchoy": 288,
+      "bokchoy_root": 156,
+      "bokchoy_yellow": 125,
+      "bokchoy_yellow_root": 156
+    },
+    "val": {
+      "bokchoy": 73,
+      "bokchoy_root": 39,
+      "bokchoy_yellow": 32,
+      "bokchoy_yellow_root": 40
+    }
+  },
+  "regular_files": 1156,
+  "sha256": "0f7bee36bddab4fcd1a35b40de8bc14d18a1ba3f35c6f397691455c650d07160",
+  "software": {
+    "numpy": "2.4.2",
+    "opencv": "4.13.0",
+    "pillow": "13.0.0",
+    "python": "3.13.18",
+    "shapely": "2.1.2"
+  },
+  "thumbnail_audit": {
+    "candidate_pairs": 20155,
+    "components_including_singles": 55,
+    "cross_split_pairs": 6507,
+    "exact_bytes_pairs": 0,
+    "exact_rgb_pairs": 0,
+    "largest_component": 519,
+    "mixed_component_photos": {
+      "train": 416,
+      "val": 103
+    },
+    "mixed_components": 1,
+    "non_singleton_components": 2,
+    "pairs_checked": 165025,
+    "photos": 575,
+    "strongest_all": [
+      "hik_0436",
+      "hik_0437",
+      0.99174079,
+      "rot_ccw_0"
+    ],
+    "strongest_train_val": [
+      "hik_0280",
+      "hik_0505",
+      0.99159697,
+      "rot_ccw_0"
+    ]
+  },
+  "union_pixels_256": {
+    "train": 5281503,
+    "val": 1335114
+  },
+  "vertices": 52288,
+  "zip_entries": 1159
+}

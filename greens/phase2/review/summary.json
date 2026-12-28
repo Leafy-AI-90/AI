@@ -1,0 +1,36 @@
+{
+  "version": "3acb19ac8c3b",
+  "raw_blades": 126,
+  "withheld": 15,
+  "records": 281,
+  "downloaded": 249,
+  "reserved": 200,
+  "batches": {
+    "A": 9,
+    "B": 9,
+    "C": 12,
+    "D": 9,
+    "E": 9,
+    "F": 12
+  },
+  "inspected": 60,
+  "photos": 49,
+  "leaves": 111,
+  "new_photos": 35,
+  "new_leaves": 80,
+  "legacy_validation": 6,
+  "groups": 16,
+  "confidence": {
+    "high": 43,
+    "medium": 63,
+    "low": 5
+  },
+  "licenses": {
+    "CC0": 27,
+    "CC BY-SA 3.0": 1,
+    "CC BY-SA 4.0": 6,
+    "Public domain": 1,
+    "cc-by-nc": 14
+  },
+  "min_tap_clearance": 7.9
+}

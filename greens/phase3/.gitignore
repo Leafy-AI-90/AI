@@ -1,0 +1,7 @@
+data/
+guides/
+runs/
+review/
+annotations/*_work/
+__pycache__/
+*.log

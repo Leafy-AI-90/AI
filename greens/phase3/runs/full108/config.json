@@ -1,0 +1,20 @@
+{
+  "run": "full108",
+  "seed": 37,
+  "epochs": 40,
+  "leaves": 108,
+  "photos": 48,
+  "groups": 16,
+  "threshold": 0.5,
+  "weights": "bok_v1/seed_0",
+  "torch": "2.10.0+cpu",
+  "torchvision": "0.25.0+cpu",
+  "python": "3.13.18",
+  "manifest": "561f9797c9bff63010b468cdb9d5a9cc103cb9e7a6fd10fdd86fe42628557827",
+  "export": "9cafbf4a86d40ae537860cacbffda37eac96323dcd3818117334ebc05980b45e",
+  "transfer_sha": "43be56393ce7360ddf9fc876c1dbd381eb20e52d4b65f7274020c00e9555c041",
+  "code": {
+    "tap.py": "20fe5c54b9eff9ce0b70bab63f168b1986d6c06706ff29fd96eee2795e2a63d9",
+    "train.py": "c6527c8e35733b473bbf77baa6115bd5787fa7b75011e8858ce9e083ebcad079"
+  }
+}

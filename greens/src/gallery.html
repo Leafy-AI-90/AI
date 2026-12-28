@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Shanghai bok choy · Validation review · Leafy AI</title>
+<style>
+:root{--ink:#183a34;--green:#086046;--mute:#526863;--rule:#d7dfd9;--paper:#fbfcf9;--pale:#e5f2e9;--correct:#45d5be;--miss:#ffbd45;--extra:#ed80c2}
+*{box-sizing:border-box}
+body{margin:0;background:#f1f4ef;color:var(--ink);font:15px/1.45 "Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{width:min(1390px,94%);margin:auto}
+.caution{margin:0 0 13px;padding:12px 17px;border-left:4px solid #aa6306;background:#fdf3da;color:#603a0a;border-radius:4px;font-size:14px}
+.caution a{color:inherit;font-weight:600}
+.caution strong{display:block;margin-bottom:2px;font-size:15px}
+.tag{font-size:12px;font-weight:600;color:#8a4600;background:#fff0cd;padding:3px 8px;border-radius:4px}
+.item .flag{color:#8a4600;font-weight:600}
+.secondary{margin-top:10px;border-top:1px solid var(--rule);padding-top:7px;color:#164839}
+.secondary strong{font-size:21px;font-weight:600;line-height:1.25}
+.secondary span{display:block;font-size:13px}
+td.left{text-align:left;font-size:14px}
+tr.compare td{border-bottom:1px solid #aac4b9}
+tr.compare:last-child td{border-bottom:none}
+header{background:#123f36;color:#f8fff7}
+.bar,.row,.brand,.modes,.legend{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.bar,.row{justify-content:space-between}
+.bar{height:52px}
+.brand{font-size:19px;font-weight:650;letter-spacing:-.3px;gap:8px}
+.bar small,.label,figcaption,th{font:600 11px/1.4 "Segoe UI",Arial,sans-serif;text-transform:uppercase;letter-spacing:1.25px}
+.bar small{color:#cae9d8}
+h1,h2,p,figure{margin:0}
+h1{font:normal clamp(29px,3.1vw,46px)/1.18 Georgia,serif;letter-spacing:-1.3px}
+h2{font-size:19px;letter-spacing:-.3px;font-weight:620}
+p{color:var(--mute)}
+a{color:var(--green);text-underline-offset:3px}
+.intro{padding:24px 0 19px}
+.intro p{margin-top:6px}
+button,input,select{font:inherit;color:inherit;background:white;border:1px solid #c9d5cf;border-radius:6px;min-height:36px}
+input,select{padding:6px 9px;font-size:14px;min-width:0}
+button{padding:6px 12px;cursor:pointer;font-size:14px;font-weight:600}
+button:hover:not(:disabled){background:#e2f1e7}
+button:disabled{opacity:.38;cursor:default}
+:focus-visible{outline:3px solid #006cba;outline-offset:2px}
+.panel{background:var(--paper);border:1px solid var(--rule);border-radius:12px}
+.segment{display:inline-flex;border:1px solid #c9d5cf;border-radius:7px;background:white;padding:3px}
+.segment button{border:none;padding:5px 13px;min-height:32px;background:transparent;border-radius:4px}
+button[aria-pressed=true],button[aria-pressed=true]:hover:not(:disabled){color:white;background:var(--green)}
+.label{color:var(--mute)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:20px;padding:15px 0}
+.stat{padding:0 22px}
+.stat+.stat{border-left:1px solid var(--rule)}
+.value{font-weight:600;font-size:clamp(25px,2.35vw,36px);line-height:1.15;letter-spacing:-1px;margin:4px 0;color:var(--green)}
+.range,td span{display:block;color:var(--mute);font-size:13px}
+.desk{display:grid;grid-template-columns:258px minmax(0,1fr);gap:16px}
+.tools{padding:15px 14px 10px;display:grid;gap:8px}
+.tools .row{gap:6px}
+.tools select{flex:1;padding:6px 3px;font-size:13px}
+.tools input{width:100%}
+#list{overflow:auto;scrollbar-width:thin;scrollbar-color:#abbeb4 transparent;border-top:1px solid var(--rule);height:0;flex:1 1 0px;min-height:222px;max-height:300px;padding:4px}
+.desk aside{display:flex;flex-direction:column;min-height:0;overflow:hidden}
+.item{display:flex;align-items:center;gap:10px;width:100%;border:none;border-radius:6px;background:transparent;text-align:left;padding:6px 8px;font-size:14px}
+.item img{width:44px;display:block;border-radius:4px}
+.item[aria-current=true],.item[aria-current=true]:hover{background:#dbeee3;box-shadow:inset 3px 0 var(--green)}
+.item small{display:block;font-size:12px;color:var(--mute);font-weight:400}
+.item b{margin-left:auto;color:var(--green)}
+#empty{padding:14px}
+.inspector{padding:17px 19px 14px;min-width:0}
+#identity{font-size:19px;font-weight:650}
+#position,.hint{color:var(--mute);font-size:13px}
+.modes{gap:8px}
+.nav{padding:4px 11px;font-size:18px}
+.frames{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:16px 0 12px}
+figcaption{margin:0 0 7px;color:var(--mute)}
+canvas{display:block;background:#172d2a;width:100%;aspect-ratio:1;border-radius:6px;image-rendering:pixelated}
+.open{display:block;padding:0;border:none;width:100%;cursor:zoom-in}
+.legend{gap:9px 18px;font-size:14px;background:#162f2d;color:white;padding:10px 13px;border-radius:6px}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend i{width:11px;height:11px;border-radius:2px;display:inline-block;background:var(--correct)}
+.legend b{font-weight:600}
+.legend .miss{background:var(--miss)}
+.legend .extra{background:var(--extra)}
+.legend strong{margin-left:auto;font-size:15px}
+.hint{margin-top:11px}
+.results{padding:20px;margin-top:18px}
+.tablewrap{overflow:auto}
+table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:right;margin-top:12px}
+th,td{padding:9px 12px;border-bottom:1px solid var(--rule)}
+th{color:var(--mute)}
+th:first-child,td:first-child{text-align:left}
+tr:last-child td{border-bottom:none}
+td{font-size:17px;font-weight:600}
+td span{font-weight:400}
+tr.active{background:var(--pale)}
+@media(min-width:1031px) and (max-width:1230px){.frames{gap:7px}.inspector{padding:14px}.legend{font-size:13px;gap:6px 10px}.legend strong{font-size:13px}.desk{grid-template-columns:239px minmax(0,1fr)}.item{gap:6px}.item img{width:37px}}
+.notes{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding:24px 0}
+.notes p{font-size:14px;margin-top:6px;max-width:72ch}
+footer{border-top:1px solid var(--rule);padding:16px 0 32px;font-size:13px;color:var(--mute)}
+dialog{background:var(--paper);color:inherit;border-radius:12px;padding:16px;border:0;width:min(95vw,76vh,850px)}
+dialog::backdrop{background:#092423d9}
+dialog canvas{margin-top:10px}
+dialog .segment{margin-top:10px;display:flex;flex-wrap:wrap}
+dialog .segment button{flex:1}
+[hidden]{display:none!important}
+@media(min-width:1031px){.desk aside{contain:size;min-height:437px}} @media(max-width:1030px){
+.desk{display:flex;flex-direction:column}
+.desk aside{order:1}
+.tools{grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}
+#list{display:grid;grid-template-columns:repeat(3,1fr);min-height:190px;max-height:190px;align-content:start}
+.stat{padding:0 13px}
+}
+@media(max-width:760px){
+.stats{grid-template-columns:1fr 1fr;padding:0}
+.stat{padding:12px}
+.stat:nth-child(3){border-left:0}
+.stat:nth-child(n+3){border-top:1px solid var(--rule)}
+.range{font-size:12px}
+.tools{grid-template-columns:1fr 1fr}
+.tools .row:last-child,#overlap{grid-column:1/-1}.secondary span{font-size:12px}
+#list{grid-template-columns:repeat(2,1fr)}
+.inspector,.results{padding:12px}
+.frames{gap:9px;grid-template-columns:1fr 1fr}
+.legend strong{margin-left:0}
+.notes{grid-template-columns:1fr}
+.bar small{font-size:10px;letter-spacing:.8px}
+}
+@media(max-width:570px){
+.frames{grid-template-columns:1fr 1fr}
+
+#list{grid-template-columns:1fr}
+.bar small{font-size:9px}
+.intro{padding:16px 0}
+.intro p{font-size:14px}
+th,td{padding:8px 6px}
+.item{padding:5px 9px}
+.segment button{padding:5px 10px}
+.stats,.desk,.results{margin-bottom:12px}
+.label{letter-spacing:1px;font-size:10px}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><svg width="27" height="27" viewBox="0 0 28 28" fill="none" aria-hidden="true"><path d="M6 22C1 11 12 5 25 3c-1 14-7 23-19 19Z" fill="#a1dab7"/><path d="M3 26 19 10M9 20l1-7m3 3h6" stroke="#123f36" stroke-width="1.8" stroke-linecap="round"/></svg>Leafy AI</div>
+<small>Phase 01 &nbsp; / &nbsp; Validation review</small></div></header>
+<main class="wrap">
+<section class="row intro">
+<div><h1>Shanghai bok choy</h1>
+<p>Whole-plant segmentation &nbsp;·&nbsp; MobileNetV3-Large + Pyramid &nbsp;·&nbsp; Fixed split of 460 training and 115 validation photos</p></div>
+<div class="modes"><span class="label">Training seed</span><div class="segment" role="group" aria-label="Training seed" id="seeds"></div></div>
+</section>
+<aside class="caution" aria-label="Split overlap check">
+<strong id="splitTitle"></strong>
+Photos linked by similar plant shapes may show repeated views. Plant identity remains unconfirmed. The sensitivity check removes every validation photo in a foreground-similarity group that includes a training photo. Both scores use the same model. <a href="#comparison">Compare all seeds</a>
+</aside>
+<section class="stats panel" id="stats" aria-label="Pooled validation scores"></section>
+<div class="desk">
+<aside class="panel" aria-label="Photo selection">
+<div class="tools">
+<div class="row"><h2>Photographs</h2><span class="label" id="total"></span></div>
+<input type="search" id="search" aria-label="Search by photograph ID" placeholder="Find a photo by ID">
+<select id="overlap" aria-label="Filter by split overlap"><option value="all">All validation photos</option><option value="flagged">Flagged for overlap</option><option value="kept">Retained in sensitivity check</option></select>
+<div class="row"><select id="filter" aria-label="Filter by number of plants" title="Filter by number of plants"><option value="all">Any count</option><option value="one">One plant</option><option value="many">Multiple</option></select>
+<select id="sort" aria-label="Sort photographs" title="Sort by photo IoU or ID"><option value="worst">Lowest IoU</option><option value="best">Highest IoU</option><option value="id">Photo ID</option></select></div>
+</div>
+<div id="list"></div>
+</aside>
+<section class="panel inspector" aria-label="Photo inspection">
+<div class="row">
+<div class="modes"><button id="prev" class="nav" aria-label="Previous photo">←</button><button id="next" class="nav" aria-label="Next photo">→</button><span id="identity" aria-live="polite"></span><span id="position"></span><span id="flag" class="tag" hidden>Flagged for overlap</span></div>
+<div class="segment" role="group" aria-label="Display style" id="modes"><button value="overlay">Overlay</button><button value="mask">Masks</button></div>
+</div>
+<div id="display">
+<div class="frames" id="frames"></div>
+<div class="legend" id="legend"><span><i></i>Matched <b id="match"></b></span><span><i class="miss"></i>Missed <b id="miss"></b></span><span><i class="extra"></i>Extra <b id="extra"></b></span><strong id="photoScore"></strong></div>
+<p class="hint">Counts are pixels in the 256 × 256 image. The error map compares the prediction with the reference. Select any panel to enlarge it. Use ← and → to browse photos.</p>
+</div>
+<p id="empty" hidden>No photos match. Clear the search or adjust the filters.</p>
+</section>
+</div>
+<section class="panel results" id="comparison">
+<div class="row"><h2>Validation by training seed</h2><span class="label">Pooled score &nbsp; / &nbsp; 95% bootstrap interval</span></div>
+<div class="tablewrap"><table aria-label="All validation metrics by training seed"><thead><tr><th>Seed</th><th style="text-align:left">Assessment</th><th>IoU</th><th>Dice</th><th>Precision</th><th>Recall</th></tr></thead><tbody id="table"></tbody></table></div>
+<p class="hint">Each score pools pixels across the indicated photos. Each 95% interval uses 10,000 bootstrap draws within one training seed. The original assessment resamples individual photos. The sensitivity check resamples whole retained similarity components, accounting for possible repeated views. Filtering changes only the gallery. Photo IoU measures overlap on one frame.</p>
+</section>
+<div class="notes">
+<section><h2>What the masks measure</h2><p>Each reference combines all annotated plant polygons in the frame. Predictions use a fixed 0.85 probability threshold after 24 epochs. IoU divides the matched area by the union of both masks. Dice divides twice the matched area by the sum of their areas.</p></section>
+<section><h2>Scope of the result</h2><p>Precision measures how much predicted plant tissue matches the reference. Recall measures how much annotated tissue the model finds. Conveyor images assess whole plants under sorting conditions. Individual leaf selection, field performance and nutrient estimation remain untested.</p></section>
+</div>
+<footer>Source photographs and annotations by Yang, He, Li &amp; Meng (2026) · <a href="https://doi.org/10.17632/84z7hs67fm.1" target="_blank" rel="noopener noreferrer">Postharvest Shanghai Bok Choy Dataset for Pre-Cutting Sorting, v1</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Images resized, annotations rasterized and model overlays added for review.</footer>
+</main>
+<dialog id="zoom" aria-labelledby="zoomTitle"><div class="row"><h2 id="zoomTitle"></h2><button id="close">Close</button></div><canvas id="detail" width="256" height="256"></canvas><div class="segment" id="detailChoices" aria-label="Enlarged panel" role="group"></div></dialog>
+<noscript>JavaScript is required to display this offline report.</noscript>
+<script>
+"use strict";
+const report = __REPORT_JSON__;
+const byId = id => document.getElementById(id);
+const pct = x => (100 * x).toFixed(2) + "%";
+const interval = values => pct(values[1]) + " – " + pct(values[2]);
+const metrics = [["iou", "IoU"], ["dice", "Dice"], ["precision", "Precision"], ["recall", "Recall"]];
+const panels = ["Photograph", "Reference", "Prediction", "Error map"];
+const plants = n => n === 1 ? "1 plant" : n + " plants";
+const flagged = report.photos.filter(p => p.mixed).length;
+const total = report.photos.length;
+const kept = total - flagged;
+byId("splitTitle").textContent = "Possible split overlap in " + flagged + " of " + total + " validation photos · " + kept + " retained for the sensitivity check";
+byId("overlap").options[1].textContent = "Flagged for overlap (" + flagged + ")";
+byId("overlap").options[2].textContent = "Retained in check (" + kept + ")";
+const zoom = byId("zoom");
+let seed = report.summary[0].seed, selected = null, photos = [], mode = "overlay", big = 0, revision = 0;
+let cached, cachedKey;
+const thumbs = new Map();
+
+function press(group, value) {
+  for (const b of byId(group).children) b.setAttribute("aria-pressed", b.value === String(value));
+}
+
+function button(group, title, value, callback) {
+  const b = document.createElement("button");
+  b.textContent = title;
+  b.value = value;
+  b.onclick = callback;
+  byId(group).append(b);
+  return b;
+}
+
+for (const row of report.summary) {
+  button("seeds", row.seed, row.seed, () => {
+    seed = row.seed;
+    updateScores();
+    refresh(true);
+  });
+  const check = report.sensitivity.find(r => r.seed === row.seed);
+  for (const [prefix, title, scores] of [
+    ["run", "Original · " + total, row],
+    ["check", "Sensitivity · " + kept, check]
+  ]) {
+    const tr = document.createElement("tr");
+    tr.id = prefix + row.seed;
+    tr.classList.toggle("compare", prefix === "check");
+    tr.innerHTML = "<td>" + Number(row.seed) + "</td><td class='left'>" + title + "</td>" + metrics.map(([key]) =>
+      "<td>" + pct(scores[key][0]) + "<span>" + interval(scores[key]) + "</span></td>").join("");
+    byId("table").append(tr);
+  }
+}
+
+function updateScores() {
+  const row = report.summary.find(s => s.seed === seed);
+  const check = report.sensitivity.find(s => s.seed === seed);
+  press("seeds", seed);
+  for (const s of report.summary) {
+    byId("run" + s.seed).classList.toggle("active", s.seed === seed);
+    byId("check" + s.seed).classList.toggle("active", s.seed === seed);
+  }
+  byId("stats").innerHTML = metrics.map(([key, name]) =>
+    '<div class="stat"><span class="label">Original ' + name + '</span><div class="value">' +
+    pct(row[key][0]) + '</div><span class="range">95% CI &nbsp;' + interval(row[key]) + '</span>' +
+    '<div class="secondary"><span>Sensitivity · ' + kept + ' photos</span><strong>' + pct(check[key][0]) +
+    '</strong><span class="range">95% CI &nbsp;' + interval(check[key]) + '</span></div></div>'
+  ).join("");
+}
+
+for (const photo of report.photos) {
+  const item = document.createElement("button");
+  item.className = "item";
+  item.innerHTML = '<img alt=""><span><span></span><small></small></span><b></b>';
+  item.firstChild.src = photo.image;
+  item.querySelector("span span").textContent = photo.id;
+  const description = item.querySelector("small");
+  description.textContent = plants(photo.plants) + (photo.mixed ? " · flagged" : "");
+  description.classList.toggle("flag", photo.mixed);
+  item.onclick = () => select(photo);
+  thumbs.set(photo, item);
+}
+
+function refresh(keep) {
+  const query = byId("search").value.trim().toLowerCase();
+  const filter = byId("filter").value;
+  const sort = byId("sort").value;
+  const overlap = byId("overlap").value;
+  photos = report.photos.filter(p =>
+    p.id.toLowerCase().includes(query) &&
+    (overlap === "all" || p.mixed === (overlap === "flagged")) &&
+    (filter === "all" || (filter === "many" ? p.plants > 1 : p.plants === 1)));
+  photos.sort((a, b) => {
+    const delta = sort === "id" ? 0 : (a.iou[seed] - b.iou[seed]) * (sort === "best" ? -1 : 1);
+    return delta || a.id.localeCompare(b.id);
+  });
+  byId("total").textContent = photos.length + " / " + report.photos.length;
+  byId("list").replaceChildren(...photos.map(p => {
+    const item = thumbs.get(p);
+    item.lastChild.textContent = pct(p.iou[seed]);
+    return item;
+  }));
+  select(keep && photos.includes(selected) ? selected : photos[0]);
+}
+
+function select(photo) {
+  if (selected) thumbs.get(selected).removeAttribute("aria-current");
+  selected = photo;
+  byId("empty").textContent = "No photos match. Clear the search or adjust the filters.";
+  const idx = photos.indexOf(selected);
+  byId("prev").disabled = idx <= 0;
+  byId("next").disabled = idx < 0 || idx >= photos.length - 1;
+  byId("empty").hidden = Boolean(selected);
+  byId("display").hidden = byId("modes").hidden = !selected;
+  byId("flag").hidden = !selected || !selected.mixed;
+  byId("identity").textContent = selected ? selected.id : "";
+  byId("position").textContent = selected ? plants(selected.plants) + " · " + (idx + 1) + " of " + photos.length : "";
+  if (selected) {
+    const item = thumbs.get(selected);
+    item.setAttribute("aria-current", "true");
+    const list = byId("list");
+    const rect = item.getBoundingClientRect(), frame = list.getBoundingClientRect();
+    if (rect.top < frame.top || rect.bottom > frame.bottom)
+      list.scrollTop += rect.top - frame.top - (frame.height - rect.height) / 2;
+  }
+  render();
+}
+
+const canvases = panels.map((name, i) => {
+  const f = document.createElement("figure");
+  f.innerHTML = '<figcaption></figcaption><button class="open"><canvas width="256" height="256"></canvas></button>';
+  f.querySelector("figcaption").textContent = name;
+  const open = f.querySelector("button");
+  open.setAttribute("aria-label", "Enlarge " + name.toLowerCase());
+  open.onclick = () => {
+    detail(i);
+    zoom.showModal();
+  };
+  button("detailChoices", name, i, () => detail(i));
+  byId("frames").append(f);
+  return f.querySelector("canvas");
+});
+
+function detail(i) {
+  big = i;
+  press("detailChoices", i);
+  byId("zoomTitle").textContent = selected.id + " · Seed " + seed + " · " + panels[i] + (selected.mixed ? " · Flagged" : "");
+  byId("detail").getContext("2d").drawImage(canvases[i], 0, 0);
+}
+
+async function pixels(url) {
+  const image = new Image();
+  image.src = url;
+  await image.decode();
+  if (image.naturalWidth !== 256 || image.naturalHeight !== 256) throw Error("Invalid panel size");
+  const c = document.createElement("canvas");
+  c.width = c.height = 256;
+  const ctx = c.getContext("2d");
+  ctx.drawImage(image, 0, 0);
+  return ctx.getImageData(0, 0, 256, 256);
+}
+
+// Map two foreground flags to background, missed, extra or matched.
+const palette = [[22, 47, 45], [255, 189, 69], [237, 128, 194], [69, 213, 190]];
+function paint(source, truth, pred) {
+  const output = canvases.map(c => c.getContext("2d"));
+  const frames = [source, ...output.slice(1).map(ctx => ctx.createImageData(256, 256))];
+  const counts = [0, 0, 0, 0];
+  const maskOnly = mode === "mask";
+  for (let pos = 0; pos < source.data.length; pos += 4) {
+    const t = truth.data[pos] > 127, p = pred.data[pos] > 127;
+    const code = Number(t) + 2 * Number(p);
+    ++counts[code];
+    for (let k = 0; k < 3; ++k) {
+      const v = source.data[pos + k];
+      const fg = maskOnly ? 255 : 0.53 * v + 0.47 * palette[3][k];
+      const bg = maskOnly ? 0 : v * 0.42;
+      frames[1].data[pos + k] = t ? fg : bg;
+      frames[2].data[pos + k] = p ? fg : bg;
+      frames[3].data[pos + k] = maskOnly ? palette[code][k] :
+        code === 3 ? fg : code === 0 ? bg : palette[code][k];
+    }
+    frames[1].data[pos + 3] = frames[2].data[pos + 3] = frames[3].data[pos + 3] = 255;
+  }
+  frames.forEach((frame, i) => output[i].putImageData(frame, 0, 0));
+  ["miss", "extra", "match"].forEach((key, i) => {
+    byId(key).textContent = counts[i + 1].toLocaleString("en-US");
+  });
+  byId("photoScore").textContent = "Photo IoU " + pct(selected.iou[seed]);
+  if (zoom.open) detail(big);
+}
+
+async function render() {
+  const current = ++revision;
+  if (!selected) return;
+  const key = selected.id + "/" + seed;
+  byId("empty").hidden = true;
+  byId("display").hidden = false;
+  try {
+    if (key !== cachedKey) {
+      byId("display").style.visibility = "hidden";
+      const results = await Promise.all([selected.image, selected.truth, selected.pred[seed]].map(pixels));
+      if (current !== revision) return;
+      cachedKey = key;
+      cached = results;
+    }
+    paint(...cached);
+    byId("display").style.visibility = "visible";
+  } catch (err) {
+    if (current !== revision) return;
+    byId("display").hidden = true;
+    byId("empty").hidden = false;
+    byId("empty").textContent = "Cannot load " + key + ". " + err.message;
+  }
+}
+
+byId("close").onclick = () => zoom.close();
+byId("search").oninput = () => refresh(false);
+byId("overlap").onchange = byId("sort").onchange = byId("filter").onchange = () => refresh(false);
+byId("prev").onclick = () => select(photos[photos.indexOf(selected) - 1]);
+byId("next").onclick = () => select(photos[photos.indexOf(selected) + 1]);
+for (const b of byId("modes").children) b.onclick = () => {
+  mode = b.value;
+  press("modes", mode);
+  render();
+};
+document.addEventListener("keydown", event => {
+  if (event.ctrlKey || event.metaKey || event.altKey || event.target.matches("input,select,textarea")) return;
+  if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+  event.preventDefault();
+  const step = event.key === "ArrowLeft" ? -1 : 1;
+  if (zoom.open) detail((big + step + panels.length) % panels.length);
+  else if (selected) {
+    const photo = photos[photos.indexOf(selected) + step];
+    if (photo) select(photo);
+  }
+});
+
+press("modes", mode);
+updateScores();
+refresh(false);
+</script>
+</body>
+</html>

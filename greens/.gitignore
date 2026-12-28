@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+weights/
+runs/
+reports/*.html
+reports/*.log
+audit/.deps/

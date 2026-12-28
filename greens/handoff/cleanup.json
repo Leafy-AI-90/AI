@@ -1,0 +1,14 @@
+{
+  "files": 258,
+  "bytes": 97810010,
+  "categories": {
+    "phase2 annotation scratch": 78,
+    "phase3 annotation scratch": 64,
+    "Phase 3 alignment cache and guide overlays": 88,
+    "Phase 2 contact sheets": 23,
+    "Search console logs": 3,
+    "Training console logs": 2
+  },
+  "empty_work_dirs": 9,
+  "preserved": "Raw downloads, review galleries and their dependencies, original and corrected annotations, checksums, model runs and final reports. No rice changes."
+}

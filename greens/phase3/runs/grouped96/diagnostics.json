@@ -1,0 +1,7 @@
+{
+  "boundary_f1_mean": 0.1652977462722474,
+  "offset_iou_mean": 0.4286938920980212,
+  "offset_hits": 48,
+  "offset_count": 48,
+  "replay_pixel_differences": 0
+}
