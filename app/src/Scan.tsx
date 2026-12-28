@@ -43,7 +43,7 @@ export function Home({ pick, open, model, installed }: Actions) {
             }}
           />
           <T size={14} color={installed ? mint : "#e2e7e4"}>
-            {installed ? "Model ready" : "No model"}
+            {installed ? "Models ready" : "Models"}
           </T>
           <Icon name="right" size={14} color={muted} />
         </Pressable>

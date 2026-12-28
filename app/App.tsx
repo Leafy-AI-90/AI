@@ -18,7 +18,7 @@ import { Home, CameraScreen, type Photo } from "./src/Scan";
 import { History, Result } from "./src/Library";
 import { DevicePage, ModelPage, useSensor } from "./src/Device";
 import {
-  type Model,
+  type Models,
   type Progress,
   type Job,
   loadModel,
@@ -50,22 +50,26 @@ export default function App() {
   const [tab, setTab] = useState<Tab>("Scan");
   const [camera, setCamera] = useState(false),
     [modelPage, setModelPage] = useState(false);
-  const [model, setModel] = useState<Model | null>(null),
+  const [model, setModel] = useState<Models>({ leaf: null, lesion: null }),
     [loaded, setLoaded] = useState(false);
   const [scan, setScan] = useState<Scan | null>(null);
   const [progress, setProgress] = useState<Progress | null>(null);
   const job = useRef<Job | null>(null);
   const ble = useSensor();
   useEffect(() => {
-    loadModel()
-      .then(setModel)
-      .catch(() =>
-        Alert.alert(
-          "Model unavailable",
-          "Import the model again to enable analysis. Your scans are still saved.",
-        ),
-      )
-      .finally(() => setLoaded(true));
+    Promise.all(
+      (["leaf", "lesion"] as const).map(async (role) => {
+        try {
+          const loaded = await loadModel(role);
+          setModel((old) => ({ ...old, [role]: loaded }));
+        } catch {
+          Alert.alert(
+            "Model unavailable",
+            "Reinstall the " + role + " model. Saved scans are safe.",
+          );
+        }
+      }),
+    ).finally(() => setLoaded(true));
   }, []);
   function home() {
     setTab("Scan");
@@ -87,7 +91,10 @@ export default function App() {
     });
     return () => sub.remove();
   }, [tab, scan, camera, modelPage, progress]);
-  async function processPhoto(input: Photo | Scan) {
+  async function processPhoto(
+    input: Photo | Scan,
+    selection?: import("./src/segmentation").Selection,
+  ) {
     if (job.current) return;
     const task: Job = { cancelled: false, progress: setProgress };
     job.current = task;
@@ -100,7 +107,10 @@ export default function App() {
           ? input
           : await savePhoto(input.uri, input.width, input.height, task);
       setScan(saved);
-      if (model && !task.cancelled) setScan(await analyse(saved, model, task));
+      if (selection && model.leaf && model.lesion && !task.cancelled)
+        setScan(
+          await analyse(saved, model.lesion, model.leaf, selection, task),
+        );
     } catch (e) {
       if (!(e instanceof Cancelled))
         Alert.alert(
@@ -232,8 +242,7 @@ export default function App() {
                 model={model}
                 back={() => setModelPage(false)}
                 update={(m) => {
-                  setModel(m);
-                  setModelPage(false);
+                  setModel((old) => ({ ...old, [m.meta.role]: m }));
                 }}
               />
             ) : camera ? (
@@ -249,7 +258,7 @@ export default function App() {
                 back={() => setScan(null)}
                 del={() => confirmDelete(scan)}
                 install={openModel}
-                run={() => processPhoto(scan)}
+                run={(selection) => processPhoto(scan, selection)}
                 home={home}
               />
             ) : tab === "History" ? (
@@ -259,7 +268,7 @@ export default function App() {
             ) : (
               <Home
                 open={startCamera}
-                installed={!!model}
+                installed={!!model.leaf && !!model.lesion}
                 pick={pick}
                 model={openModel}
               />

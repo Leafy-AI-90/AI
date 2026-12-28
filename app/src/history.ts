@@ -5,6 +5,8 @@ import * as Sharing from "expo-sharing";
 import { type Scan, csv } from "./csv";
 import { type Model, type Job, infer, Cancelled } from "./model";
 
+import { measure } from "./tiles";
+import { intersect, percent, type Selection } from "./segmentation";
 const dir = new Directory(Paths.document, "scans");
 export const photoFile = (name: string) => new File(dir, name);
 const db = (async () => {
@@ -14,6 +16,21 @@ const db = (async () => {
  id TEXT PRIMARY KEY NOT NULL,time TEXT NOT NULL,photo TEXT NOT NULL,thumb TEXT NOT NULL,
  width INTEGER NOT NULL,height INTEGER NOT NULL,mask TEXT,count INTEGER,area INTEGER,
  version TEXT,trained TEXT,threshold REAL)`);
+  const columns = await conn.getAllAsync<{ name: string }>(
+    "PRAGMA table_info(scans)",
+  );
+  for (const [name, type] of Object.entries({
+    leafPixels: "INTEGER",
+    leafVersion: "TEXT",
+    leafTrained: "TEXT",
+    leafThreshold: "REAL",
+    affected: "REAL",
+    tapX: "INTEGER",
+    tapY: "INTEGER",
+  })) {
+    if (!columns.some((c) => c.name === name))
+      await conn.execAsync(`ALTER TABLE scans ADD COLUMN ${name} ${type}`);
+  }
   return conn;
 })();
 export async function history() {
@@ -82,13 +99,34 @@ export async function savePhoto(
 export async function analyse(
   scan: Scan,
   model: Model,
+  leaf: Model,
+  selection: Selection,
   job: Job,
 ): Promise<Scan> {
-  const { png, count, area } = await infer(
+  const raw = await infer(
     photoFile(scan.photo).uri,
     model,
     job,
+    scan.width,
+    scan.height,
   );
+  const { png, count, area } = await measure(
+    intersect(raw, selection.mask),
+    scan.width,
+    scan.height,
+    () => {
+      if (job.cancelled) throw new Cancelled();
+    },
+  );
+  const extra = {
+    leafPixels: selection.pixels,
+    affected: percent(area, selection.pixels),
+    leafVersion: leaf.meta.version,
+    leafTrained: leaf.meta.trained,
+    leafThreshold: leaf.meta.threshold,
+    tapX: selection.tap.x,
+    tapY: selection.tap.y,
+  };
   if (job.cancelled) throw new Cancelled();
   const mask = scan.id + "-" + Date.now() + "-mask.png";
   const { version, trained, threshold } = model.meta;
@@ -97,13 +135,14 @@ export async function analyse(
     await (
       await db
     ).runAsync(
-      "UPDATE scans SET mask=?,count=?,area=?,version=?,trained=?,threshold=? WHERE id=?",
+      "UPDATE scans SET mask=?,count=?,area=?,version=?,trained=?,threshold=?,leafPixels=?,affected=?,leafVersion=?,leafTrained=?,leafThreshold=?,tapX=?,tapY=? WHERE id=?",
       mask,
       count,
       area,
       version,
       trained,
       threshold,
+      ...Object.values(extra),
       scan.id,
     );
   } catch (e) {
@@ -111,7 +150,7 @@ export async function analyse(
     throw e;
   }
   erase(scan.mask);
-  return { ...scan, mask, count, area, version, trained, threshold };
+  return { ...scan, ...extra, mask, count, area, version, trained, threshold };
 }
 export async function exportHistory() {
   const out = new File(Paths.cache, "Leafy-history.csv");

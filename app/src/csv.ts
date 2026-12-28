@@ -1,4 +1,11 @@
 export interface Scan {
+  leafPixels?: number | null;
+  leafVersion?: string | null;
+  leafTrained?: string | null;
+  leafThreshold?: number | null;
+  affected?: number | null;
+  tapX?: number | null;
+  tapY?: number | null;
   id: string;
   time: string;
   photo: string;
@@ -29,6 +36,13 @@ export function csv(rows: Scan[]) {
     "model_version",
     "trained_date",
     "threshold",
+    "visible_leaf_px",
+    "affected_percent",
+    "leaf_version",
+    "leaf_trained",
+    "leaf_threshold",
+    "tap_x",
+    "tap_y",
   ];
   return (
     fields.join(",") +
@@ -45,6 +59,13 @@ export function csv(rows: Scan[]) {
           r.version,
           r.trained,
           r.threshold,
+          r.leafPixels ?? null,
+          r.affected ?? null,
+          r.leafVersion ?? null,
+          r.leafTrained ?? null,
+          r.leafThreshold ?? null,
+          r.tapX ?? null,
+          r.tapY ?? null,
         ]
           .map(escape)
           .join(","),

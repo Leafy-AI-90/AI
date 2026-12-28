@@ -1,8 +1,10 @@
 # Leafy AI
 
-**[Download Leafy AI for Android](https://leafy-ai-android.workspace-249734.chatgpt.site/)** · 52 MB · 64-bit Android 7 or newer
+**[Download the leaf selection preview](https://leafy-ai-selection.workspace-249734.chatgpt.site/)** · Android 1.1.0 (4) · 64-bit Android 7 or newer
 
-Tap **Download APK** and open `Leafy-AI.apk` from Downloads. No sign-in is needed. This preview saves photos offline. Lesion analysis requires a separately trained model.
+[Previous Android build](https://leafy-ai-android.workspace-249734.chatgpt.site/) · 1.0.0 (3)
+
+Both APKs share an application ID and signing certificate. The preview updates the previous app in place. Back up original photos and export history first. Android may require uninstalling to downgrade, which removes local data. Neither APK includes trained models. This preview needs field validation with your own models.
 
 ## Development
 
@@ -11,10 +13,10 @@ This is a standalone Expo SDK 54 and React Native app for Android and iOS. **Exp
 ## Field workflow
 
 1. Tap the green scanner or **Camera**, or choose an image from **Library**. Use one rice leaf, even light and a steady frame. The Android system picker grants access only to the selected photo. iOS requests photo access when you choose the library.
-2. Leafy saves a private copy of the photo and a thumbnail. Without a model, the result has empty measurements. Use **Device → Lesion model** or the badge on Scan to import a model. Return to the saved result and tap **Analyse photo**. Subsequent photos are analysed automatically. Cancelling inference keeps the original in History.
-3. On an analysed result, toggle the cyan overlay or change its opacity. Count is the number of eight-connected foreground regions after stitching. Area is the total positive pixel count at source resolution. Touching lesions can merge. There is no minimum area filter or biological size estimate. Affected leaf area stays blank because no leaf segmentation is available.
+2. Photos and thumbnails are saved locally. Use the **Models** badge or **Device → Analysis models** to install a leaf ZIP and a lesion ZIP independently. v1 lesion installations survive the upgrade. Reopen an unanalysed photo from History.
+3. Tap inside the desired leaf. Inspect the green outline and tap again to change selection. If it includes another leaf, do not confirm. Use **Confirm and analyse** only when the visible mask is correct. The cyan overlay, opacity control, 8-connected count and area in original image pixels refer only to lesions inside that mask. Affected area is 100 × intersecting lesion pixels / visible selected leaf pixels. No extrapolation is made for hidden tissue. Cancelling keeps the photo. Previous whole-image results are preserved without an inferred percentage.
 4. **History** is newest first. Tap a row to review it or delete it using the trash button. **Export CSV** opens the system share sheet for the entire table, with timestamps in UTC. Missing measurements are empty cells. Photos, masks and location data are excluded from the CSV. Choose a local destination to keep it offline. Removing the app removes its local history.
-5. **Device → Connect** requests Bluetooth access and searches for an advertising ESP32 for up to 12 seconds. Android 11 and earlier require location permission and may need system location enabled for discovery. The app does not collect location. Confirm the provisional service and characteristic in `src/ble.ts` with the firmware team. Connection verifies both UUIDs. There is no readings protocol or simulated data.
+5. **Device → Connect** requests Bluetooth access and searches for an advertising ESP32 for up to 12 seconds. Android 11 and earlier require location permission and may need system location enabled for discovery. The app does not collect location. Confirm the provisional service and characteristic in `src/ble.ts` with the firmware team. Connection verifies both UUIDs. The AS7265x transport remains isolated in `src/ble.ts`. There is no readings protocol or simulated data.
 
 This research tool measures model output and cannot confirm a disease diagnosis. The app uses no analytics or remote API. The release manifest removes Android INTERNET permission and disables Android app backup. System file pickers, OS backups and share destinations are controlled by the device owner. Scans are ordinary files and SQLite records in the app sandbox. Use a secured device.
 
@@ -47,7 +49,26 @@ NODE_ENV=production ./gradlew :app:assembleRelease -PreactNativeArchitectures=ar
 
 The build output is under `android/app/build/outputs/apk/release/`. The app uses the SDK 54 legacy bridge for the ONNX JSI helper and the matching slider. The Expo config registers the package and pins the Android runtime. Regenerate the native projects when changing native dependencies or permissions.
 
-## Convert and install a checkpoint
+## Model package contract
+
+Use any encoder and decoder that export a self-contained ONNX graph compatible with the bundled mobile CPU runtime. Package each separately with `python tools/package_model.py graph.onnx metadata.json output.zip`. The ZIP must use stored entries named `model.onnx` and `metadata.json`, under 32 MiB combined with metadata under 4096 bytes. Use trusted graphs only. Import checks names and loads the graph before switching the slot. Actual shape and probability checks run on the first photo. Keep previous ZIPs to restore a model if those checks fail.
+
+For `leafy-rgb-v2`, provide the following JSON fields.
+
+| Field | Meaning |
+| --- | --- |
+| format, role | `leafy-rgb-v2` and either `leaf` or `lesion` |
+| version, trained, threshold | Version string, actual YYYY-MM-DD training date and validated probability cutoff strictly between 0 and 1 |
+| size, mode | Square side 16–2048, default 256. Default `tiles` preserves native pixels with black right and bottom padding. `frame` stretches the entire photo to a square and restores the output to original resolution by nearest sampling. |
+| input, output | Default `rgb` float32 [1,3,size,size] and `probability` float32 [1,1,size,size]. Include sigmoid or other calibration in the graph. |
+| order, scale, mean, std | RGB or BGR, scalar default 1/255 (supply a JSON number), three means and three positive deviations in channel order. Default mean zero and std one. Formula is (byte × scale − mean) / std. |
+| overlap, blend | Shared tile pixels per axis from zero (default) through 7/8 of size. Normalize sums with `uniform` (default) or separable `hann` weights floored at 0.001 per axis before inclusive thresholding. Frame requires zero overlap. |
+| instances | Optional boolean for frame leaf graphs. Output [1,K,size,size] contains individual leaf probabilities. Select the highest scoring channel under the tap and retain all its visible regions. |
+| click | Optional second input name for frame leaf graphs. Float32 [1,2] normalized x,y pixel centres from top left. A click-conditioned graph must return the selected leaf. |
+
+Unprompted single-channel leaf models select the tapped 8-connected region. Touching leaves can merge, and disconnected portions can be missed. For those cases use individual masks or a trained click-conditioned graph. No lesion graph runs before confirmation. CSV appends visible pixel count, affected percent, leaf metadata and zero-based native tap coordinates. The preview outline is temporary. The saved result includes the clipped lesion mask.
+
+## Legacy v1 lesion checkpoint exporter
 
 Use a trusted checkpoint from native-resolution training. The exporter mirrors the feature taps, ImageNet normalization, PixelUnshuffle and Pyramid head in the research branch at `b017ee0`. It accepts a raw Pyramid state dict or a dict with `decoder` and `encoder` keys. For a decoder alone it uses TorchVision MobileNetV3-Large IMAGENET1K_V2 features through index 15. This can download encoder weights **on the export computer**. For offline export, supply `--encoder /path/to/features.pt` containing the matching features[:16] state dict, or use the combined checkpoint.
 
@@ -69,4 +90,4 @@ Before research use, compare actual camera and library images against the traini
 
 ## Repository boundaries
 
-Keep app work on `app-v1` in `app/`. Do not commit captures, datasets, checkpoints, model ZIPs, native build outputs or signing keys. No research build step is required to compile the app.
+Keep this development work on `app-leaf-selection` in `app/`. Do not commit captures, datasets, checkpoints, model ZIPs, native build outputs or signing keys. No research build step is required to compile the app.

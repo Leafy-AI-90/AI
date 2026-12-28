@@ -13,7 +13,9 @@ import {
 import { Image } from "expo-image";
 import Slider from "@react-native-community/slider";
 import { type Scan } from "./csv";
-import { type Model } from "./model";
+import { point, selectLeaf, type Selection } from "./segmentation";
+import { File, Paths } from "expo-file-system";
+import { type Models, type Job, infer, Cancelled } from "./model";
 import { photoFile, history, exportHistory } from "./history";
 import {
   Button,
@@ -186,16 +188,94 @@ export function Result({
   home,
 }: {
   scan: Scan;
-  model: Model | null;
+  model: Models;
   back: () => void;
   del: () => void;
   install: () => void;
-  run: () => void;
+  run: (selection: Selection) => void;
   home: () => void;
 }) {
   const [mask, setMask] = useState(true),
     [opacity, setOpacity] = useState(0.65);
   const { width, height } = useWindowDimensions();
+  const [selected, setSelected] = useState<
+    (Selection & { uri: string }) | null
+  >(null);
+  const [status, setStatus] = useState("");
+  const task = React.useRef<Job | null>(null);
+  const view = React.useRef({ width: 0, height: 0 });
+  const ready = !!model.leaf && !!model.lesion;
+  const selectable = !!model.leaf && !r.mask;
+  useEffect(
+    () => () => {
+      if (task.current) task.current.cancelled = true;
+    },
+    [],
+  );
+  useEffect(
+    () => () => {
+      if (selected) {
+        const file = new File(selected.uri);
+        if (file.exists) file.delete();
+      }
+    },
+    [selected],
+  );
+  async function choose(x: number, y: number) {
+    if (!model.leaf || task.current) return;
+    const tap = point(
+      x,
+      y,
+      view.current.width,
+      view.current.height,
+      r.width,
+      r.height,
+    );
+    if (!tap) return;
+    const job: Job = {
+      cancelled: false,
+      progress: (p) =>
+        setStatus("Finding leaf · " + (p.done + 1) + " / " + p.total),
+    };
+    task.current = job;
+    setSelected(null);
+    setStatus("Finding leaf…");
+    try {
+      const data = await infer(
+        photoFile(r.photo).uri,
+        model.leaf,
+        job,
+        r.width,
+        r.height,
+        tap,
+      );
+      const leaf = await selectLeaf(
+        data,
+        r.width,
+        r.height,
+        tap,
+        model.leaf.meta.instances || !!model.leaf.meta.click,
+        () => {
+          if (job.cancelled) throw new Cancelled();
+        },
+      );
+      if (job.cancelled) return;
+      const out = new File(Paths.cache, "outline-" + Date.now() + ".png");
+      out.write(leaf.png);
+      setSelected({ ...leaf, uri: out.uri });
+    } catch (e) {
+      if (!job.cancelled)
+        Alert.alert(
+          "Could not select leaf",
+          e instanceof Error && e.message.startsWith("Tap inside")
+            ? e.message
+            : "Check the leaf model and photo, then try again.",
+        );
+    } finally {
+      task.current = null;
+      setStatus("");
+    }
+  }
   return (
     <ScrollView contentContainerStyle={[s.page, { gap: 14 }]}>
       <Header
@@ -203,7 +283,15 @@ export function Result({
         back={back}
         end={<Round label="Delete scan" icon="trash" press={del} />}
       />
-      <View
+      <Pressable
+        disabled={!selectable || !!status}
+        accessibilityLabel="Tap a leaf in the photo"
+        onLayout={(e) => {
+          view.current = e.nativeEvent.layout;
+        }}
+        onPress={(e) =>
+          choose(e.nativeEvent.locationX, e.nativeEvent.locationY)
+        }
         style={{
           height: Math.min(
             410,
@@ -229,7 +317,15 @@ export function Result({
             cachePolicy="none"
           />
         )}
-      </View>
+        {selected && (
+          <Image
+            source={selected.uri}
+            style={StyleSheet.absoluteFill}
+            contentFit="contain"
+            cachePolicy="none"
+          />
+        )}
+      </Pressable>
       <View style={s.spread}>
         <T color={muted} size={13}>
           {date(r.time)}
@@ -278,13 +374,42 @@ export function Result({
       ) : (
         <View style={{ gap: 5 }}>
           <T size={20} bold>
-            {model ? "Ready for analysis" : "No model installed"}
+            {status ||
+              (selected
+                ? "Check the outlined leaf"
+                : selectable
+                  ? "Tap one leaf"
+                  : "Leaf model required")}
           </T>
           <T color={muted} size={15}>
-            {model
-              ? "Your photo is saved. Run the installed model to measure lesions."
-              : "Photo saved to History. Import the trained model to measure lesions."}
+            {!selectable
+              ? "Photo saved. Install both models to measure a leaf."
+              : selected
+                ? "Confirm only if the outline covers one visible leaf. Tap again to change it."
+                : "Tap inside the leaf you want to inspect."}
           </T>
+          {status ? (
+            <Button
+              secondary
+              title="Cancel"
+              press={() => {
+                if (task.current) task.current.cancelled = true;
+              }}
+            />
+          ) : !ready ? (
+            <Button
+              secondary
+              icon="upload"
+              title="Manage models"
+              press={install}
+            />
+          ) : selected ? (
+            <Button
+              title="Confirm and analyse"
+              icon="Scan"
+              press={() => run(selected)}
+            />
+          ) : null}
         </View>
       )}
       <View style={s.card}>
@@ -299,18 +424,25 @@ export function Result({
         <View style={s.spread}>
           <T>Affected leaf area</T>
           <T color={muted} bold>
-            —
+            {r.affected == null ? "—" : r.affected.toFixed(2) + "%"}
           </T>
         </View>
         <T color={muted} size={14}>
-          Affected leaf area requires leaf segmentation, which is not yet
-          available.
+          {r.leafPixels
+            ? r.leafPixels.toLocaleString() +
+              " visible leaf pixels · Leaf model " +
+              r.leafVersion +
+              " · " +
+              r.leafTrained
+            : r.mask
+              ? "Legacy scan without a selected leaf."
+              : "Requires both models and a confirmed leaf."}
         </T>
       </View>
       <View style={{ gap: 6 }}>
         <View style={s.spread}>
           <T size={15} color={muted}>
-            Model version
+            Lesion model
           </T>
           <T size={15} style={{ flexShrink: 1 }}>
             {r.version ?? "—"}
@@ -324,20 +456,7 @@ export function Result({
         </View>
       </View>
       <View style={{ flexGrow: 1 }} />
-      {!r.mask && (
-        <Button
-          title={model ? "Analyse photo" : "Import model"}
-          secondary={!model}
-          icon={model ? "Scan" : "upload"}
-          press={model ? run : install}
-        />
-      )}
-      <Button
-        title="New scan"
-        icon="camera"
-        press={home}
-        secondary={!!model && !r.mask}
-      />
+      <Button title="New scan" icon="camera" press={home} secondary={!r.mask} />
     </ScrollView>
   );
 }

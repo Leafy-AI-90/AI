@@ -10,7 +10,7 @@ import {
 } from "react-native";
 import { Button, Orb, Header, T, Icon, s, muted, mint } from "./ui";
 import { sensor } from "./ble";
-import type { Model } from "./model";
+import type { Model, Models } from "./model";
 import { getDocumentAsync } from "expo-document-picker";
 import { File } from "expo-file-system";
 import { installModel } from "./model";
@@ -59,7 +59,7 @@ export function DevicePage({
   open,
 }: {
   ble: ReturnType<typeof useSensor>;
-  model: Model | null;
+  model: Models;
   open: () => void;
 }) {
   const { device, note, searching, connect } = ble;
@@ -102,9 +102,13 @@ export function DevicePage({
       >
         <Icon name="layers" color={mint} size={25} />
         <View style={s.flex}>
-          <T bold>Lesion model</T>
+          <T bold>Analysis models</T>
           <T color={muted} size={14}>
-            {model?.meta.version ?? "Not installed"}
+            {model.leaf && model.lesion
+              ? "Both installed"
+              : model.leaf || model.lesion
+                ? "One installed"
+                : "Not installed"}
           </T>
         </View>
         <Icon name="right" color={muted} />
@@ -125,12 +129,12 @@ export function ModelPage({
   update,
 }: {
   back: () => void;
-  model: Model | null;
+  model: Models;
   update: (m: Model) => void;
 }) {
   const { height } = useWindowDimensions();
   const [busy, setBusy] = useState(false);
-  async function choose() {
+  async function choose(role: "leaf" | "lesion") {
     setBusy(true);
     try {
       const result = await getDocumentAsync({
@@ -140,9 +144,9 @@ export function ModelPage({
       if (result.canceled) return;
       const file = new File(result.assets[0].uri);
       try {
-        const installed = await installModel(file);
+        const installed = await installModel(file, role);
         update(installed);
-        if (model) void model.session.release().catch(() => {});
+        if (model[role]) void model[role].session.release().catch(() => {});
       } finally {
         if (file.exists) file.delete();
       }
@@ -157,43 +161,36 @@ export function ModelPage({
   }
   return (
     <ScrollView contentContainerStyle={s.page}>
-      <Header title="Lesion model" back={back} />
-      <Orb size={Math.min(234, Math.max(140, height - 614))}>
-        <Icon name="layers" size={40} color={mint} />
+      <Header title="Analysis models" back={busy ? undefined : back} />
+      <Orb size={Math.min(170, Math.max(112, height - 680))}>
+        <Icon name="layers" color={mint} size={36} />
       </Orb>
-      <View style={s.card}>
-        <T size={21} bold>
-          {model ? "Model installed" : "No model installed"}
-        </T>
-        <T color={muted}>
-          {model
-            ? "New scans will run on this device. Open an unanalysed photo in History to run it manually."
-            : "You can save rice leaf photos now and analyse them from History after you install the model."}
-        </T>
-        <View style={s.rule} />
-        <View style={s.spread}>
-          <T color={muted}>Version</T>
-          <T style={{ flexShrink: 1 }}>{model?.meta.version ?? "—"}</T>
-        </View>
-        <View style={s.spread}>
-          <T color={muted}>Trained on</T>
-          <T>{model?.meta.trained ?? "—"}</T>
-        </View>
-      </View>
-      <T bold size={20}>
-        Import from files
+      {(["leaf", "lesion"] as const).map((role) => {
+        const m = model[role]?.meta;
+        return (
+          <View key={role} style={s.card}>
+            <T size={20} bold>
+              {role === "leaf" ? "Leaf segmentation" : "Lesion segmentation"}
+            </T>
+            <T color={muted}>
+              {m
+                ? m.version + " · " + m.trained + " · " + m.size + " px"
+                : "Not installed"}
+            </T>
+            <Button
+              secondary={!!m}
+              icon="upload"
+              disabled={busy}
+              title={(m ? "Replace " : "Install ") + role + " model"}
+              press={() => choose(role)}
+            />
+          </View>
+        );
+      })}
+      <T color={muted} size={14}>
+        Choose a trusted model ZIP for each step. Both are required to measure a
+        leaf. Older v1 packages belong in the lesion slot.
       </T>
-      <T color={muted}>
-        Choose a trusted leafy-model.zip containing the ONNX model and training
-        details.
-      </T>
-      <View style={s.flex} />
-      <Button
-        icon="upload"
-        title={busy ? "Loading…" : model ? "Replace model" : "Choose model ZIP"}
-        press={choose}
-        disabled={busy}
-      />
     </ScrollView>
   );
 }

@@ -7,16 +7,20 @@ import {
 import { decode } from "fast-png";
 import { unzipSync, strFromU8 } from "fflate";
 import type { InferenceSession } from "onnxruntime-react-native";
-import { SIDE, measure, pack, stitch, tiles, pause, type Tile } from "./tiles";
-
-export interface Metadata {
-  version: string;
-  trained: string;
-  threshold: number;
-  format: "leafy-rgb-v1";
-}
+import { pause, type Tile } from "./tiles";
+import {
+  accumulator,
+  frame,
+  prepare,
+  starts,
+  parseConfig,
+  type Config,
+  type Role,
+  type Point,
+} from "./segmentation";
+export type Models = Record<Role, Model | null>;
 export interface Model {
-  meta: Metadata;
+  meta: Config;
   session: InferenceSession;
 }
 export interface Progress {
@@ -27,30 +31,17 @@ export interface Progress {
 export class Cancelled extends Error {}
 export type Job = { cancelled: boolean; progress: (p: Progress) => void };
 
-const current = new Directory(Paths.document, "model");
-const previous = new Directory(Paths.document, "previous");
-const staging = new Directory(Paths.document, "install");
-
-function validate(raw: string): Metadata {
-  const m = JSON.parse(raw);
-  if (
-    m?.format !== "leafy-rgb-v1" ||
-    typeof m.version !== "string" ||
-    !m.version.trim() ||
-    m.version.length > 64 ||
-    typeof m.trained !== "string" ||
-    !/^\d{4}-\d{2}-\d{2}$/.test(m.trained) ||
-    !Number.isFinite(Date.parse(m.trained)) ||
-    new Date(m.trained).toISOString().slice(0, 10) !== m.trained ||
-    typeof m.threshold !== "number" ||
-    !(m.threshold > 0 && m.threshold < 1)
-  )
-    throw Error("Invalid Leafy metadata.");
-  return m;
+function paths(role: Role) {
+  const folder = (name: string) =>
+    new Directory(Paths.document, role === "leaf" ? "leaf-" + name : name);
+  return {
+    current: folder("model"),
+    previous: folder("previous"),
+    staging: folder("install"),
+  };
 }
-
-async function open(dir: Directory): Promise<Model> {
-  const meta = validate(await new File(dir, "metadata.json").text());
+async function open(dir: Directory, role: Role): Promise<Model> {
+  const meta = parseConfig(await new File(dir, "metadata.json").text(), role);
   const { InferenceSession } =
     require("onnxruntime-react-native") as typeof import("onnxruntime-react-native");
   const session = await InferenceSession.create(
@@ -58,8 +49,10 @@ async function open(dir: Directory): Promise<Model> {
     { executionProviders: ["cpu"], intraOpNumThreads: 2 },
   );
   if (
-    session.inputNames.join() !== "rgb" ||
-    session.outputNames.join() !== "probability"
+    session.inputNames.length !== (meta.click ? 2 : 1) ||
+    !session.inputNames.includes(meta.input) ||
+    (meta.click && !session.inputNames.includes(meta.click)) ||
+    !session.outputNames.includes(meta.output)
   ) {
     await session.release();
     throw Error("Incompatible model inputs or outputs.");
@@ -67,14 +60,16 @@ async function open(dir: Directory): Promise<Model> {
   return { meta, session };
 }
 
-export async function loadModel() {
+export async function loadModel(role: Role) {
+  const { current, previous } = paths(role);
   if (!current.exists && previous.exists)
     new Directory(previous.uri).move(current);
-  return current.exists ? open(current) : null;
+  return current.exists ? open(current, role) : null;
 }
 
 // Only import the two expected files. No arbitrary path extraction from archives.
-export async function installModel(file: File) {
+export async function installModel(file: File, role: Role) {
+  const { current, previous, staging } = paths(role);
   const limit = 32 * 1024 * 1024;
   if (!file.size || file.size > limit)
     throw Error("Select a Leafy model ZIP under 32 MB.");
@@ -87,13 +82,13 @@ export async function installModel(file: File) {
   });
   if (!files["model.onnx"] || !files["metadata.json"])
     throw Error("Select leafy-model.zip from the exporter.");
-  validate(strFromU8(files["metadata.json"]));
+  parseConfig(strFromU8(files["metadata.json"]), role);
   if (staging.exists) staging.delete();
   staging.create();
   try {
     for (const name of ["model.onnx", "metadata.json"])
       new File(staging, name).write(files[name]);
-    const loaded = await open(staging);
+    const loaded = await open(staging, role);
     try {
       if (previous.exists) previous.delete();
       if (current.exists) new Directory(current.uri).move(previous);
@@ -110,7 +105,7 @@ export async function installModel(file: File) {
   }
 }
 
-async function readTile(ref: ImageRef, t: Tile) {
+async function readTile(ref: ImageRef, t: Tile, c: Config) {
   const crop = ImageManipulator.manipulate(ref).crop(t);
   let region: ImageRef | undefined, file: File | undefined;
   try {
@@ -124,7 +119,7 @@ async function readTile(ref: ImageRef, t: Tile) {
       ![3, 4].includes(pixels.channels)
     )
       throw Error("Cannot read this image as RGB.");
-    return pack(pixels.data, pixels.channels, t);
+    return prepare(pixels.data, pixels.channels, t.width, t.height, c);
   } finally {
     if (file?.exists) file.delete();
     region?.release();
@@ -132,45 +127,83 @@ async function readTile(ref: ImageRef, t: Tile) {
   }
 }
 
-export async function infer(uri: string, model: Model, job: Job) {
+export async function infer(
+  uri: string,
+  model: Model,
+  job: Job,
+  w: number,
+  h: number,
+  tap?: Point,
+) {
   const { Tensor } =
     require("onnxruntime-react-native") as typeof import("onnxruntime-react-native");
+  const c = model.meta,
+    n = c.size,
+    full = c.mode === "frame";
   const context = ImageManipulator.manipulate(uri);
   const check = () => {
     if (job.cancelled) throw new Cancelled();
   };
   let ref: ImageRef | undefined;
   try {
+    if (full) context.resize({ width: n, height: n });
     ref = await context.renderAsync();
-    const { width: w, height: h } = ref;
-    const total = Math.ceil(w / SIDE) * Math.ceil(h / SIDE);
-    const mask = new Uint8Array(w * h);
+    if (ref.width !== (full ? n : w) || ref.height !== (full ? n : h))
+      throw Error("Unexpected photo dimensions");
+    const xs = starts(ref.width, c),
+      ys = starts(ref.height, c),
+      total = xs.length * ys.length;
+    const sum = full ? null : accumulator(w, h, c);
     let done = 0;
-    for (const tile of tiles(w, h)) {
-      job.progress({ done, total, step: "Analysing tiles" });
-      await pause();
-      check();
-      const rgb = new Tensor("float32", await readTile(ref, tile), [
-        1,
-        3,
-        SIDE,
-        SIDE,
-      ]);
-      check();
-      // ORT runs on the native module queue. Yield between tiles for UI and cancellation.
-      const { probability } = await model.session.run({ rgb });
-      check();
-      if (
-        probability?.dims.join() !== "1,1,256,256" ||
-        probability.type !== "float32" ||
-        !(probability.data instanceof Float32Array)
-      )
-        throw Error("Wrong output shape or type.");
-      stitch(mask, w, tile, probability.data, model.meta.threshold);
-      done++;
-    }
-    job.progress({ done, total, step: "Counting lesions" });
-    return await measure(mask, w, h, check);
+    for (const y of ys)
+      for (const x of xs) {
+        job.progress({
+          done,
+          total,
+          step: c.role === "leaf" ? "Finding leaf" : "Analysing lesions",
+        });
+        await pause();
+        check();
+        const data = await readTile(
+          ref,
+          {
+            originX: x,
+            originY: y,
+            width: Math.min(n, ref.width - x),
+            height: Math.min(n, ref.height - y),
+          },
+          c,
+        );
+        const feeds: Record<string, import("onnxruntime-react-native").Tensor> =
+          { [c.input]: new Tensor("float32", data, [1, 3, n, n]) };
+        if (c.click) {
+          if (!tap) throw Error("A point is required");
+          feeds[c.click] = new Tensor(
+            "float32",
+            Float32Array.of((tap.x + 0.5) / w, (tap.y + 0.5) / h),
+            [1, 2],
+          );
+        }
+        check();
+        const result = (await model.session.run(feeds, [c.output]))[c.output];
+        check();
+        if (
+          result.type !== "float32" ||
+          !(result.data instanceof Float32Array) ||
+          result.dims.length !== 4 ||
+          result.dims[0] !== 1 ||
+          result.dims[2] !== n ||
+          result.dims[3] !== n ||
+          result.dims[1] < 1 ||
+          (!c.instances && result.dims[1] !== 1)
+        )
+          throw Error("Incompatible probability output");
+        if (!sum) return frame(result.data, w, h, c, tap);
+        sum.add(x, y, result.data);
+        done++;
+      }
+    check();
+    return sum!.finish();
   } finally {
     ref?.release();
     context.release();
