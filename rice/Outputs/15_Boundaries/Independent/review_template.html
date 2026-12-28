@@ -1,0 +1,50 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Leaf boundaries • Review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f4ee;color:#152c27;font:16px/1.48 system-ui}main{max-width:1590px;margin:auto;padding:24px 3% 40px}h1{font:600 35px/1.1 Georgia;margin:4px 0 12px}h2{font-size:20px;margin:0 0 6px}p{margin:8px 0}small{font-weight:650;letter-spacing:.12em;text-transform:uppercase;color:#526960}nav{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:16px 0}button,select{font:inherit;border:1px solid #b8c8bf;border-radius:6px;background:white;padding:7px;color:inherit}button{cursor:pointer}button:hover{background:#d6e6dc}section{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}article{background:#102922;padding:13px;color:#fff;border-radius:9px}canvas{display:block;width:100%;cursor:crosshair;background:#243832;aspect-ratio:1}#status{padding:12px;background:#e6ebde;border-left:4px solid #2f6955;margin-top:13px}output{display:block;font-size:14px;margin-top:8px}#legend{background:#102922;padding:10px 12px;color:white;margin-bottom:12px;border-radius:6px}a{color:inherit}#examples button{margin:4px} @media(max-width:800px){section{grid-template-columns:1fr}main{padding:14px}}
+</style>
+<main>
+<small>Independent review · 48 mask pairs and 2 healthy alerts</small>
+<h1>Where the candidate helped and failed</h1>
+<p>Buttons focus on a changed region. The first panel gives the reference or, for healthy photos, the unmarked image. Click a panel to center a 4× view on that point. Click again to reset.</p>
+<div id="examples">
+<button onclick="choose('PS79','combined',512,'12')">Small target gained</button>
+<button onclick="choose('RB13','combined',128,'3')">Tiny target gained</button>
+<button onclick="choose('RB13','combined',512,'7')">Merge · RB13</button>
+<button onclick="choose('Blast/BLAST2_031.JPG','combined',512,'3')">Merge · BLAST2_031</button>
+<button onclick="choose('Healthy0058','combined',128,'alert')">Healthy 0058</button>
+<button onclick="choose('Healthy0238','combined',128,'alert')">Healthy 0238</button></div>
+<nav><select id="photo" aria-label="Photo"></select><select id="method" aria-label="Rule"></select><select id="grid" aria-label="Output grid"><option>512</option><option>128</option></select><button id="reset">Full image</button><button id="diff">Show pixel changes</button></nav>
+<p id="legend"></p>
+<section><article><h2 id="reference">Reference</h2><canvas></canvas><output></output></article><article><h2>A_filtered</h2><canvas></canvas><output></output></article><article><h2 id="caption"></h2><canvas></canvas><output></output></article></section>
+<p id="status"></p>
+<p>Matched targets use one-to-one assignment and at least 0.50 region IoU. A split touches multiple predictions. A merge touches multiple reference regions. Brown-spot references mark a competing condition, so their overlap is undesirable.</p>
+<a href="../README.md">Study report</a></main>
+<script>
+const data=__PAYLOAD__,modes=__MODES__,get=id=>document.getElementById(id),pics=get('photo'),rule=get('method'),grid=get('grid'),panels=[...document.querySelectorAll('canvas')],out=[...document.querySelectorAll('output')];
+for(let k of Object.keys(data))pics.add(new Option(k,k));for(let k of modes)rule.add(new Option(k,k));
+let focusPoint=null,difference=false,serial=0;
+function unpack(str,n){let raw=atob(str);return Uint8Array.from({length:n*n},(_,i)=>(raw.charCodeAt(i>>3)>>(i%8))&1)}
+function edge(a,i,n){if(!a[i])return false;let x=i%n,y=Math.floor(i/n);if(x===0||y===0||x===n-1||y===n-1)return true;for(let dx=-1;dx<=1;dx++)for(let dy=-1;dy<=1;dy++)if(!a[i+dy*n+dx])return true;return false}
+function choose(id,k,n,loc){pics.value=id;rule.value=k;grid.value=n;focusPoint=loc?data[id][n].centers[loc]:null;difference=false;draw()}
+async function draw(){
+ let seq=++serial,n=+grid.value,k=rule.value,row=data[pics.value],w=row[n],a=unpack(w.A_filtered.mask,n),p=unpack(w[k].mask,n),gt=unpack(w.gt,n),im=new Image();
+ im.src=row.photo;await im.decode();if(seq!==serial)return;
+ get('caption').textContent=k;get('reference').textContent=row.label==='Healthy'?'Photo only':'Reference';get('diff').textContent=difference?'Show contours':'Show pixel changes';
+ get('legend').innerHTML=difference?'Right panel · <b style="color:#7eff8a">Added</b> · <b style="color:#ff69bb">Removed</b> · <b style="color:#5ee8ff">Reference</b>':'<b style="color:#5ee8ff">Reference</b> · <b style="color:#ffc54d">Prediction</b> · White shows coincident edges';
+ let L=focusPoint?128:512,X=focusPoint?Math.max(0,Math.min(384,512*focusPoint[0]-64)):0,Y=focusPoint?Math.max(0,Math.min(384,512*focusPoint[1]-64)):0;
+ for(let [j,c] of panels.entries()){
+  c.width=c.height=640;let g=c.getContext('2d');g.drawImage(im,X,Y,L,L,0,0,640,640);g.fillStyle='rgba(0,0,0,.24)';g.fillRect(0,0,640,640);
+  let z=document.createElement('canvas');z.height=z.width=n;let s=z.getContext('2d'),d=s.createImageData(n,n),m=j===1?a:p;
+  for(let i=0;i<n*n;i++){
+   let r=edge(gt,i,n),e=j>0&&edge(m,i,n),v=r?(e?[255,255,255,255]:[94,232,255,255]):e?[255,197,77,255]:null;
+   if(difference&&j===2)v=p[i]!==a[i]?(p[i]?[126,255,138,255]:[255,105,187,255]):r?[94,232,255,255]:null;
+   if(v)d.data.set(v,i*4)
+  }s.putImageData(d,0,0);g.imageSmoothingEnabled=false;g.drawImage(z,X*n/512,Y*n/512,L*n/512,L*n/512,0,0,640,640);
+  out[j].textContent=row.label==='Healthy'?(j===0?'Healthy label · no annotated mask':w[j===1?'A_filtered':k].summary):j===0?row.label+' · '+row.role+' · '+n+' grid':row.label==='Blast'?['matched','unmatched','splits','merges','holes'].map((key,t)=>w[j===1?'A_filtered':k].stats[t]+' '+key).join(' · '):'Brown-spot challenge';
+ }
+ let s=w[k].stats;get('status').textContent=row.label==='Healthy'?'Healthy screen photo with no region annotations. Alert decisions use the 128 grid.':(w[k].changes||'No changed region matches')+' · '+s[5]+' marked pixels lost · '+s[6]+' marked pixels added';
+}
+for(let c of panels)c.onclick=e=>{let r=c.getBoundingClientRect();focusPoint=focusPoint?null:[(e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height];draw()};
+for(let s of [pics,rule,grid])s.onchange=()=>{focusPoint=null;draw()};
+get('reset').onclick=()=>{focusPoint=null;draw()};get('diff').onclick=()=>{difference=!difference;draw()};choose('PS79','combined',512,'12');
+</script></html>

@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'">
+<title>Leafy AI · Alert review</title>
+<style>
+:root{color-scheme:light;--ink:#14382d;--faded:#516960;--line:#d5e0d8;--green:#14604a;--tint:#e8f2eb;--pink:#db1459;--margin:clamp(12px,3vw,42px);--gap:clamp(10px,1.65vh,20px)}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:#f6f8f4;color:var(--ink);font:15px/1.4 "Segoe UI",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,p,figure{margin:0}
+a{color:var(--green);text-underline-offset:3px}
+button,select,input,textarea,summary{font:inherit;color:inherit;min-width:0}
+button,select,input,textarea{background:white;border:1px solid var(--line);border-radius:9px;padding:8px 12px}
+button,summary{cursor:pointer;font-weight:600;line-height:1.3}
+button,summary,select{font-size:14px;touch-action:manipulation}
+button:hover:not(:disabled),summary:hover{background:#eaf2ed}
+button:disabled{opacity:.43;cursor:default}
+button.accent{background:var(--green);border-color:var(--green);color:white}
+button.accent:hover{color:white;background:#0a4c39}
+input,select,textarea{border-color:#b8c9bf}
+input,textarea{font-weight:400}
+input[type=range]{cursor:pointer;accent-color:var(--green);padding:0;margin:0;width:clamp(72px,12vw,155px)}
+:focus-visible{outline:3px solid #2c79c2;outline-offset:3px}
+svg.ico{width:18px;height:18px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.row,header nav,.brand,.inline,.tools,.choice,.searchRow{display:flex;align-items:center;gap:10px}
+.row,.tools,.searchRow{justify-content:space-between}
+.row,.tools,.searchRow{flex-wrap:wrap}
+.wrap{width:min(1110px,100% - var(--margin)*2);margin:0 auto}
+header{border-bottom:1px solid var(--line);background:#fff}
+header nav{justify-content:space-between;min-height:64px;position:relative}
+.brand{font-size:18px;letter-spacing:-.45px;font-weight:650}
+.brand svg{width:30px;height:32px}
+#meter{width:clamp(86px,15vw,168px);height:7px;appearance:none;border:0;border-radius:6px;background:#e6eee8;color:var(--green)}
+#meter::-webkit-progress-bar{background:#e6eee8;border-radius:6px}#meter::-webkit-progress-value{background:var(--green);border-radius:6px}
+#meter::-moz-progress-bar{background:var(--green);border-radius:6px}
+#progress,small,.muted{font-size:13px;color:var(--faded)}
+#progress,#zoomLabel,#where{font-variant-numeric:tabular-nums}
+summary{list-style:none;border-radius:8px;padding:8px 10px;display:flex;align-items:center;gap:6px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";display:inline-block;width:6px;height:6px;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg);margin:-3px 2px 0 4px}
+details[open]>summary:after{transform:rotate(225deg);margin-top:3px}
+details[open]>summary{background:var(--tint)}
+#options .panel{position:absolute;z-index:10;top:calc(100% - 3px);right:0;width:min(530px,100%);max-height:calc(100dvh - 100px);overflow:auto;box-shadow:0 10px 35px #0b362823}
+.panel{padding:18px;background:white;border:1px solid var(--line);border-radius:14px;display:grid;gap:12px}
+.panel h3{font-size:16px}.panel h2{font-size:19px}
+.selects,.extra,.opinions{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.selects select{width:100%}
+#list{border:1px solid var(--line);border-radius:10px;overflow:auto;max-height:clamp(100px,30vh,330px)}
+#list button{border:0;border-bottom:1px solid #e6ede9;border-radius:0;padding:9px 10px;width:100%;text-align:left;display:block;font-size:13px}
+#list button.sel{background:var(--tint)}
+#list b{float:right}#list small{display:block;font-weight:400;margin-top:4px}
+#list .label_check,.warn{color:#86391f!important}
+#notice{background:#fff2dc;color:#773419;border-radius:9px;padding:10px;margin-top:8px}
+#case{padding:clamp(12px,2.2vh,26px) 0 14px}
+.task{text-align:center;margin:0 auto var(--gap)}
+h1{font-size:clamp(24px,3.9vh,36px);font-weight:630;letter-spacing:-.95px;line-height:1.18}
+.task p{margin-top:6px;color:#3f584d;font-size:clamp(14px,1.95vh,16px)}
+.views{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);gap:12px}
+figure{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;min-width:0}
+figcaption{display:flex;justify-content:space-between;align-items:center;height:43px;padding:0 14px;gap:8px;font-size:14px;font-weight:600}
+figcaption .inline{gap:6px}
+figcaption a{font-size:13px;text-decoration:none}
+#outline,#center{font-size:13px;padding:5px 9px;border-color:#ccdbd3}
+#outline:before{content:"";display:inline-block;width:8px;height:8px;border:2px solid var(--pink);border-radius:4px;margin-right:6px;vertical-align:-1px}
+#outline[aria-pressed="false"]:before{border-style:dashed}
+#zoomLabel{min-width:37px}
+.view{height:clamp(220px,calc(100dvh - 396px),610px);background:#e7ece7;position:relative;overflow:hidden;isolation:isolate;user-select:none}
+.view img,.view svg{position:absolute;max-width:none;max-height:none;pointer-events:none;user-select:none;image-orientation:from-image}
+.view svg{overflow:visible}
+.view path{stroke-linejoin:round;stroke-linecap:round;vector-effect:non-scaling-stroke}
+#detail{touch-action:none;cursor:grab}#detail.drag{cursor:grabbing}
+#original .locator{position:absolute;pointer-events:none;border-radius:4px;outline:2px solid #db1459;box-shadow:0 0 0 3px #fff9}
+.answers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:var(--gap)}
+.choice{background:white;min-height:76px;text-align:left;gap:12px;padding:15px;border:1px solid #c9d8cf;border-radius:13px;box-shadow:0 2px 3px #10281c08;color:var(--ink)}
+.choice .symbol{font-size:22px;background:#e2f2ea;color:#17543e;width:40px;height:40px;display:grid;place-items:center;border-radius:50%;flex-shrink:0}
+.choice svg.ico{width:22px;height:22px}
+.choice strong{font-size:17px;letter-spacing:-.3px;font-weight:650;display:block}
+.choice small{font-size:13px;display:block;margin-top:3px;font-weight:400;line-height:1.3}
+#reject .symbol{background:#fff0d8;color:#97521a}
+#hold .symbol{background:#edf0f3;color:#4d5d69}
+.choice:hover:not(:disabled),.choice.active{border-color:#247c61;box-shadow:inset 0 0 0 1px #247c61;background:#f0f8f2}
+.choice.active{background:#e0f0e7}
+.tools{margin-top:var(--gap);font-size:13px}
+#nav{gap:6px}
+#where{font-size:13px;font-weight:600;min-width:80px;text-align:center}
+#undo{border-color:transparent;background:none}
+#undo:hover:enabled{background:var(--tint)}
+#details{position:relative}
+#details>.panel{position:absolute;z-index:8;right:0;bottom:calc(100% + 6px);box-shadow:0 10px 35px #0b36282b;width:min(600px,100vw - 2*var(--margin));max-height:calc(100dvh - 126px);overflow:auto;font-size:14px}
+#details label{display:block;font-weight:600}#notes{resize:vertical;min-height:64px;width:100%;margin-top:4px}
+#cat{max-width:100%;margin-left:8px}
+#siblings{display:flex;gap:4px;flex-wrap:wrap}#siblings button{padding:5px 10px}
+#siblings button.active{background:var(--green);color:#fff}
+.opinions{padding:12px 0;border-block:1px solid var(--line);gap:15px}
+.opinions h3{font-size:14px;margin-bottom:4px}
+.opinions p{font-size:14px}
+#summary,#empty{margin:8vh auto;padding:clamp(18px,4vw,42px);max-width:640px;background:#fff;border:1px solid var(--line);border-radius:16px}
+#summary h2,#empty h2{margin-bottom:9px;font-size:26px}
+#summary .totals{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;border-block:1px solid var(--line);padding:18px 0;margin:20px 0}
+.totals strong{display:block;font-size:25px}
+#scope{background:#e4efe6;padding:7px 12px;margin:0 0 10px;border-radius:8px;font-size:13px}
+#scope button{padding:4px 8px;font-size:13px}
+#decision{font-size:13px;font-weight:600}
+a:focus-visible{outline-offset:1px}
+@media(max-width:950px){
+ .choice{gap:8px;padding:12px}.choice .symbol{width:32px;height:32px}.choice strong{font-size:16px}.choice small{font-size:12px}
+ .answers,.views{gap:8px}.views{grid-template-columns:minmax(0,1fr) minmax(0,1.78fr)}
+ #meter{display:none}.tools .inline{gap:5px}.tools{gap:5px}
+ .brand{font-size:16px;gap:6px}#save{font-size:12px}
+}
+@media(max-width:760px){
+ header nav{min-height:54px;gap:6px}.brand span{display:none}.brand svg{width:24px}
+ header button,header summary{font-size:13px;padding:7px 8px}
+ figcaption{height:38px;font-size:13px;padding:0 8px}figcaption a{display:none}
+ #center{display:none}#zoomLabel{display:none}
+ .choice .symbol{display:none}.choice{padding:10px}.choice strong{font-size:15px}
+ .view{height:clamp(190px,calc(100dvh - 415px),450px)}
+ .tools #save:not(.warn){display:none}.tools .inline{gap:3px}
+ #details>.panel{position:fixed;left:var(--margin);bottom:66px}
+}
+@media(max-width:575px){
+ body{font-size:14px}header .inline{gap:3px}header .ico{display:none}
+ .task{text-align:left}.task h1{font-size:clamp(20px,5.7vw,26px);letter-spacing:-.55px}.task p{margin-top:4px;font-size:14px}
+ .views{grid-template-columns:27% minmax(0,1fr);gap:6px}
+ .view{height:clamp(155px,calc(100svh - 454px),390px)}
+ .answers{grid-template-columns:1fr;gap:6px}
+ .choice{min-height:51px;gap:9px;padding:7px 10px;display:flex}
+ .choice .symbol{display:grid;width:31px;height:31px}
+ .choice small{margin-top:1px;font-size:12px}.choice strong{font-size:15px}
+ .choice svg.ico{width:18px;height:18px}
+ #zoom{width:clamp(55px,18vw,110px)}#outline{font-size:12px;padding:6px}#outline:before{display:none}
+ figcaption{height:36px;font-size:12px;padding:0 6px}
+ #originalLabel{font-size:12px;justify-content:center}
+ .tools{justify-content:center;gap:6px}.tools button,.tools summary{font-size:13px;padding:7px 8px}#nav{width:100%;justify-content:space-between}
+ #undo svg{display:none}.opinions{grid-template-columns:1fr}.panel{padding:12px}
+ #progress{font-size:12px}#summary .totals{font-size:12px}
+}
+@media(max-width:410px){.brand{display:none}header button,header summary{font-size:12px;padding:7px}#progress{font-size:11px}.zoomCaption{display:none}.tools #decision{font-size:12px}.tools #where{min-width:57px;font-size:12px}}
+@media(max-height:695px) and (min-width:576px){
+ :root{--gap:8px}header nav{min-height:46px}#case{padding:9px 0}.task h1{font-size:23px}.task p{font-size:14px;margin-top:3px}
+ .view{height:clamp(130px,calc(100dvh - 298px),390px)}figcaption{height:36px}.choice{min-height:54px;padding:9px}
+ .choice small{font-size:12px}.tools button,.tools summary{padding:6px 9px}
+}
+@media(max-height:675px) and (max-width:575px){:root{--gap:6px}header nav{min-height:44px}.task h1{font-size:19px}.task p{font-size:13px}#case{padding:6px 0}.choice{min-height:44px;padding:5px 9px}.view{height:clamp(112px,calc(100svh - 398px),315px)}.tools{gap:4px}}
+</style></head>
+<body>
+<header><nav class="wrap" aria-label="Review controls">
+<div class="brand"><svg viewBox="0 0 32 34" aria-hidden="true"><path fill="#136149" d="M4 26C-1 4 20 6 29 1c1 17-8 30-22 27l-2 5-3-1 2-6Z"/><path fill="none" stroke="#f6f8f4" stroke-width="1.8" d="M5 29Q11 16 24 9M11 20l.4-7m0 7 9-2"/></svg><span>Leaf review</span></div>
+<div class="inline"><span id="progress" aria-live="polite"></span><progress id="meter" aria-label="Review progress" max="194" value="0"></progress></div>
+<div class="inline">
+<details id="options">
+<summary>Find &amp; settings</summary>
+<div class="panel">
+<div class="searchRow"><h2>Find a region</h2><button id="closeOptions">Close</button></div>
+<input id="search" type="search" placeholder="Photo or region ID" aria-label="Find photo or region ID">
+<div class="selects">
+<select id="flag" aria-label="Review priority"><option value="">All review flags</option><option value="label_check">Check source label</option><option value="uncertain">Uncertain</option><option value="disagreement">Disagreement</option><option value="routine">Routine</option></select>
+<select id="filterCat" aria-label="Category"><option value="">All categories</option></select>
+<select id="filterStatus" aria-label="Review status"><option value="">All decisions</option></select>
+<select id="confidence" aria-label="AI confidence"><option value="">Any visual confidence</option><option value="low">Low confidence</option><option value="medium">Medium confidence</option><option value="high">High confidence</option></select>
+
+</div>
+<div class="searchRow"><small id="count"></small><button id="clear">Reset filters</button></div>
+<div id="list" aria-label="Matching regions"></div>
+<div class="searchRow"><button id="pending">Next pending</button><button id="flagged">Next flagged</button><button id="import">Import JSON</button><input type="file" id="picker" accept=".json,application/json" hidden></div>
+<details><summary>How to review</summary>
+<p>Look at the pink outline on the leaf. Hide the outline for a clean view. Drag the close-up to move it or change the zoom. The full photo shows where the model looked.</p>
+<p>Choose what you see in this one region. No diagnosis, outline rating or category is required. Each choice moves to the next pending region. Back and Next let you browse without deciding. Undo returns to your last answer.</p>
+<p>Older reviews use the same records. Approve FP means No lesion, Reject FP means Possible lesion and Hold means Unsure. Import restores all answers from your JSON file. Export keeps a separate copy.</p>
+<p>These are review decisions only. They do not authorize training.</p>
+</details>
+</div>
+</details>
+<button class="accent inline" id="export"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Export JSON</button>
+</div></nav></header>
+<main class="wrap">
+<div id="notice" role="alert" hidden></div>
+<section id="empty" hidden><h2>No matching regions</h2><button id="showAll">Show all regions</button></section>
+<section id="summary" hidden aria-live="polite"><h2 id="completion" tabindex="-1">Review complete</h2><p id="summaryText"></p>
+<div class="totals"><div><strong id="yesTotal"></strong>No lesion</div><div><strong id="noTotal"></strong>Possible lesion</div><div><strong id="holdTotal"></strong>Unsure</div></div>
+<div class="row"><button id="resume">Review answers</button><button id="summaryUndo">Undo</button><button id="remaining">Continue review</button><button class="accent" id="download">Export JSON</button></div>
+</section>
+<div id="case">
+<div id="scope" class="row" hidden><span id="scopeLabel"></span><button id="unfilter">Show all</button></div>
+<div class="task">
+<h1>What do you see inside the outline?</h1>
+<p>The model flagged the outlined area as a possible lesion. Check only that area. <a href="../23_Training_Examples/Guide.html" target="_blank" rel="noopener">See training examples</a></p>
+</div>
+<div class="views">
+<figure><figcaption id="originalLabel">Full photo<a target="_blank" rel="noopener" id="source">Open original</a></figcaption><div class="view" id="original"></div></figure>
+<figure><figcaption><span class="zoomCaption">Close-up</span>
+<div class="inline"><input id="zoom" aria-label="Zoom close-up" type="range" min="1" max="24" step="0.25"><output id="zoomLabel" for="zoom"></output><button id="center" title="Reset zoom and position">Reset</button><button id="outline" aria-pressed="true">Hide outline</button></div></figcaption><div class="view" id="detail" title="Drag to pan. Double-click to reset."></div></figure>
+</div>
+<div class="answers" role="group" aria-label="Your answer for the outlined area">
+<button class="choice" id="approve"><span class="symbol"><svg aria-hidden="true" viewBox="0 0 24 24" class="ico"><path d="m5 12 4 4L19 6"/></svg></span><span><strong>No lesion</strong><small>False alarm · edge, shadow or normal leaf</small></span></button>
+<button class="choice" id="reject"><span class="symbol"><svg aria-hidden="true" viewBox="0 0 24 24" class="ico"><circle cx="11" cy="11" r="7"/><circle cx="11" cy="11" r="1.5"/><path d="m16 16 5 5"/></svg></span><span><strong>Possible lesion</strong><small>I see a suspicious mark</small></span></button>
+<button class="choice" id="hold"><span class="symbol"><svg aria-hidden="true" viewBox="0 0 24 24" class="ico"><path d="M8 8c0-5.5 8-5.5 8 0 0 3-4 3-4 6M12 19v.3"/></svg></span><span><strong>Unsure</strong><small>I can’t tell</small></span></button>
+</div>
+<div class="tools">
+<div class="inline" id="nav"><button id="prev">Back</button><span id="where" aria-live="polite"></span><button id="next">Next</button><button id="undo" class="inline" disabled><svg aria-hidden="true" viewBox="0 0 24 24" class="ico"><path d="M4 10h10c8 0 8 10 0 10h-4M9 5l-5 5 5 5"/></svg>Undo</button></div>
+<div class="inline"><span id="decision"></span><small id="save" role="status"></small></div>
+<details id="details"><summary>Region details</summary><div class="panel">
+<div class="row"><h2 id="title"></h2><button id="closeDetails">Close</button></div>
+<div class="row"><span id="priority"></span><button id="clearDecision">Clear decision</button></div>
+<label for="notes">Your notes<textarea id="notes" rows="2" placeholder="Optional"></textarea></label>
+<div class="row"><label for="cat">Category <select id="cat"></select></label><small>Optional</small></div>
+<div class="opinions"><div><small>First AI opinion</small><h3 id="proposed"></h3><p id="observation"></p><small id="strength"></small></div>
+<div id="secondWrap"><small>Second AI opinion</small><h3 id="second"></h3><p id="secondText"></p></div></div>
+<div class="row"><small>Regions in this photo</small><div id="siblings"></div></div>
+<small id="stats"></small>
+<div class="row"><a id="detailSource" target="_blank" rel="noopener">Original photo</a><a id="mask" target="_blank" rel="noopener">Mask</a><a href="Core/README.md" target="_blank" rel="noopener">Trigger method</a><a href="https://data.mendeley.com/datasets/vwv3nry3wr/1" target="_blank" rel="noopener">Rifat et al. · CC BY 4.0</a></div>
+<small>The outline follows the 128 × 128 alert grid before refinement. It shows the model trigger, not a confirmed lesion. Each source photo carries a healthy label.</small>
+</div></details>
+</div></div>
+</main>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id),data=JSON.parse($('data').textContent),rows=data.rows;
+const idx=new Map(rows.map(r=>[r.region_id,r])),key='Leafy_FP_'+data.hash;
+const states={pending:'Pending',approve_fp:'No lesion',reject_fp:'Possible lesion',hold:'Unsure'},flags={routine:'Routine',label_check:'Check source label',uncertain:'Uncertain'};
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1),rID=r=>r.region_id, byPhoto=id=>rows.filter(r=>r.image_id===id),num=r=>Number(r.region_id.split('-R')[1]);
+const docTitle=document.title,fields=['search','flag','filterCat','filterStatus','confidence'];
+const fresh=r=>({category:r.category,decision:'pending',notes:''});
+const undoStack=[];let outlined=true,finished=false;
+let entries=Object.fromEntries(rows.map(r=>[rID(r),fresh(r)])),current=null,filtered=[],focusX=0,focusY=0,safe=true;
+const state=r=>entries[rID(r)];
+function warn(msg){$('notice').textContent=msg;$('notice').hidden=!msg}
+function validate(file){
+ if(!file||file.schema!=='leafy-region-review/v1'||file.dataset!==data.hash||!Array.isArray(file.regions)||file.regions.length!==rows.length)throw Error('Different review set or incomplete export.');
+ const checked=Object.create(null);
+ for(const q of file.regions){
+  const r=idx.get(q.region_id);
+  if(!r||checked[q.region_id]||q.image_id!==r.image_id||q.image_sha256!==r.image_sha256||q.mask_sha256!==r.mask_sha256||!data.cats.includes(q.category)||typeof q.decision!=='string'||!Object.hasOwn(states,q.decision)||typeof q.notes!=='string')throw Error('Invalid or duplicate region record.');
+  checked[q.region_id]={category:q.category,decision:q.decision,notes:q.notes}
+ }
+ return checked;
+}
+function snapshot(){return {schema:'leafy-region-review/v1',dataset:data.hash,exported_at:new Date().toISOString(),training_authorized:false,regions:rows.map(r=>({image_id:r.image_id,region_id:rID(r),image_sha256:r.image_sha256,mask_sha256:r.mask_sha256,proposed_category:r.category,second_category:r.second_category,priority:r.priority,...state(r)}))}}
+function persist(){
+ try{if(!safe)throw Error();localStorage.setItem(key,JSON.stringify(snapshot()));$('save').textContent='Saved locally';$('save').className=''}
+ catch{$('save').textContent='Autosave unavailable · Export JSON';$('save').className='warn'}
+}
+try{const cache=localStorage.getItem(key);if(cache)entries=validate(JSON.parse(cache));$('save').textContent=cache?'Restored local edits':'No edits yet'}
+catch{safe=false;warn('Local data cannot be read. Your edits are in memory only. Export JSON to keep them.');$('save').textContent='Autosave unavailable';$('save').className='warn'}
+$('export').onclick=()=>{const blob=new Blob([JSON.stringify(snapshot(),null,2)],{type:'application/json'}),a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Leafy_FP_'+data.hash.slice(0,10)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)};
+$('import').onclick=()=>$('picker').click();
+$('picker').onchange=async function(){
+ const file=this.files[0];this.value='';if(!file)return;
+ try{const next=validate(JSON.parse(await file.text()));if(!confirm('Replace all local decisions, categories and notes with the selected review export?'))return;
+ entries=next;safe=true;undoStack.length=0;warn('');persist();reset();select(rows.find(q=>state(q).decision==='pending')||current||rows[0]);if(rows.every(q=>state(q).decision!=='pending'))finish()}
+ catch(e){warn('Import cancelled. '+e.message)}
+};
+for(const k of data.cats){$('cat').add(new Option(cap(k),k));$('filterCat').add(new Option(cap(k),k))}
+for(const [k,v] of Object.entries(states))$('filterStatus').add(new Option(v,k));
+function button(text,click,cls=''){const el=document.createElement('button');el.textContent=text;el.onclick=click;el.className=cls;return el}
+function matches(r){
+ const text=$('search').value.toLowerCase().trim(),f=$('flag').value,c=$('filterCat').value,d=$('filterStatus').value,p=$('confidence').value;
+ return rID(r).toLowerCase().includes(text)&&(!f||(f==='disagreement'?r.disagreement:r.priority===f))&&(!c||state(r).category===c)&&(!d||state(r).decision===d)&&(!p||r.confidence===p||r.second_confidence===p)
+}
+
+function reset(){fields.forEach(k=>$(k).value='')}
+function filtersOn(){return fields.some(k=>$(k).value)}
+function pending(r){return state(r).decision==='pending'}
+function closePanels(){$('details').open=false;$('options').open=false}
+function queue(){
+ filtered=rows.filter(matches);
+ const count=rows.filter(r=>!pending(r)).length;
+ $('progress').textContent=count+' / '+rows.length+' reviewed';$('meter').value=count;
+ $('count').textContent=filtered.length+' regions';
+ $('scope').hidden=!filtersOn();$('scopeLabel').textContent=filtered.length+' regions in this filter';
+ const ul=$('list');ul.replaceChildren();
+ for(const r of filtered){
+  const a=button(rID(r),()=>select(r),r===current?'sel':'');
+  const badge=document.createElement('b');badge.textContent=pending(r)?'':states[state(r).decision];a.append(badge);
+  const tag=document.createElement('small');tag.className=r.priority;tag.textContent=cap(state(r).category)+' · '+flags[r.priority]+(r.disagreement?' · Disagreement':'');a.append(tag);ul.append(a)
+ }
+ const pos=rows.indexOf(current);
+ $('prev').disabled=!filtered.some(r=>rows.indexOf(r)<pos);$('next').disabled=!filtered.some(r=>rows.indexOf(r)>pos);
+ $('pending').disabled=!filtered.some(r=>pending(r)&&r!==current);
+ $('flagged').disabled=!rows.some(r=>r.priority!=='routine'&&r!==current);
+ $('undo').disabled=$('summaryUndo').disabled=!undoStack.length;
+ $('undo').title=undoStack.length?'Undo choice on '+rID(undoStack[undoStack.length-1].region):'No choice to undo yet';
+}
+function mark(){
+ const d=state(current).decision;$('decision').textContent=states[d];$('clearDecision').disabled=d==='pending';
+ for(const [id,k] of [['approve','approve_fp'],['reject','reject_fp'],['hold','hold']]){$(id).classList.toggle('active',d===k);$(id).setAttribute('aria-pressed',String(d===k))}
+}
+function select(r,keepOpen=false){
+ if(r&&!matches(r))reset();
+ if(!keepOpen)closePanels();
+ current=r||null;finished=false;$('case').hidden=!current;$('empty').hidden=!!current;$('summary').hidden=true;queue();if(!current)return;
+ document.title=rID(r)+' · '+docTitle;
+ if(location.hash.slice(1)!==rID(r)){try{history.replaceState(null,'','#'+rID(r))}catch{}}
+ $('where').textContent='Region '+(rows.indexOf(r)+1);
+ $('title').textContent=rID(r);$('priority').textContent=flags[r.priority]+(r.disagreement?' · Disagreement':'');
+ $('source').href=$('detailSource').href=r.image;$('mask').href='Core/Regions/'+rID(r)+'.png';
+ $('stats').textContent='Photo '+r.ordinal+' / 108 · '+r.width+' × '+r.height+' · '+r.area+' grid pixels · A peak '+r.peak.toFixed(4);
+ $('siblings').replaceChildren(...byPhoto(r.image_id).map(q=>button(num(q),()=>select(q),r===q?'active':'')));
+ $('strength').textContent=cap(r.confidence)+' visual confidence';
+ $('proposed').textContent=cap(r.category)+' · '+flags[r.flag];$('observation').textContent=r.observation;
+ $('secondWrap').hidden=!r.second_category;
+ $('second').textContent=r.second_category?cap(r.second_category)+' · '+r.second_confidence+' confidence · '+flags[r.second_flag]:'';
+ $('secondText').textContent=r.second_observation;
+ $('cat').value=state(r).category;$('notes').value=state(r).notes;
+ mark();resetZoom()
+}
+function nextRegion(step,available,eligible=()=>true,cycle=false){
+ const i=rows.indexOf(current);
+ for(let n=1;n<=rows.length;n++){
+  const j=i+n*step;if(!cycle&&(j<0||j>=rows.length))break;
+  const r=rows[(j+rows.length)%rows.length];
+  if(available.includes(r)&&eligible(r)&&r!==current)return r
+ }
+ return null
+}
+function move(...args){const next=nextRegion(...args);if(next)select(next)}
+function finish(){
+ finished=true;closePanels();queue();
+ $('case').hidden=true;$('empty').hidden=true;$('summary').hidden=false;
+ const n=rows.filter(pending).length;
+ $('completion').textContent=n?'No pending regions in this filter':'Review complete';
+ $('summaryText').textContent=(rows.length-n)+' of '+rows.length+' regions reviewed across all photos. Export JSON to keep a copy.';
+ $('remaining').hidden=!n;
+ for(const [id,k] of [['yesTotal','approve_fp'],['noTotal','reject_fp'],['holdTotal','hold']])$(id).textContent=String(rows.filter(r=>state(r).decision===k).length);
+ if($('completion').focus)$('completion').focus()
+}
+function choose(d){
+ if(!current||finished)return;
+ if(d!=='pending'&&$('approve').disabled)return;
+ const previous=state(current).decision;
+ if(previous!==d){undoStack.push({region:current,previous});state(current).decision=d;persist()}
+ queue();mark();
+ if(d==='pending')return;
+ const target=nextRegion(1,filtered,pending,true);
+ if(target)select(target);else finish()
+}
+for(const [id,d] of [['approve','approve_fp'],['reject','reject_fp'],['hold','hold']])$(id).onclick=e=>{
+ if(e&&e.detail>1)return;
+ choose(d)
+};
+$('clearDecision').onclick=()=>choose('pending');
+$('undo').onclick=$('summaryUndo').onclick=()=>{
+ const x=undoStack.pop();if(!x)return;
+ state(x.region).decision=x.previous;persist();select(x.region);
+};
+$('resume').onclick=()=>{reset();select(current||rows[0])};
+$('remaining').onclick=()=>{reset();select(rows.find(pending)||rows[0])};
+$('download').onclick=()=>$('export').click();
+$('cat').onchange=e=>{if(current){state(current).category=e.target.value;persist();queue()}};
+$('notes').oninput=e=>{if(current){state(current).notes=e.target.value;persist()}};
+$('prev').onclick=()=>move(-1,filtered);$('next').onclick=()=>move(1,filtered);
+$('pending').onclick=()=>move(1,filtered,pending,true);
+$('flagged').onclick=()=>move(1,rows,r=>r.priority!=='routine',true);
+$('clear').onclick=()=>{reset();select(current||rows[0],true)};
+$('unfilter').onclick=$('showAll').onclick=()=>{reset();select(current||rows[0])};
+for(const k of fields)$(k).oninput=()=>select(current&&matches(current)?current:rows.find(matches),true);
+$('closeOptions').onclick=()=>{$('options').open=false};$('closeDetails').onclick=()=>{$('details').open=false};
+$('options').ontoggle=()=>{if($('options').open)$('details').open=false};
+$('details').ontoggle=()=>{if($('details').open)$('options').open=false};
+window.addEventListener('hashchange',()=>{const r=idx.get(location.hash.slice(1));if(r)select(r)});
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'){closePanels();return}
+ if(e.altKey||e.ctrlKey||e.metaKey||finished||!current||e.target.matches('select,input,textarea'))return;
+ if(e.key==='ArrowRight')$('next').click();if(e.key==='ArrowLeft')$('prev').click();
+ if(e.repeat&&e.target.matches('button')&&(e.key==='Enter'||e.key===' '))e.preventDefault();
+});
+const ns='http://www.w3.org/2000/svg';
+function paths(svg,r,full){
+ const color=r===current?'#f32666':'#11afab';
+ function shape(d,fill,stroke,width,opacity){
+  const el=document.createElementNS(ns,'path');
+  for(const [k,v] of Object.entries({d,fill,stroke,'stroke-width':width,'fill-opacity':opacity}))el.setAttribute(k,v);
+  svg.append(el);return el;
+ }
+ shape(r.edge,'none','#172522',full?3.4:3,0);
+ shape(r.edge,'none',color,full?2.1:1.9,0);
+ const target=shape(r.hit,color,'none',0,full?.14:0);
+ if(full){target.style.pointerEvents='all';target.style.cursor='pointer';target.onclick=()=>select(r)}
+}
+function render(id){
+ const pane=$(id),r=current;if(!r)return;
+ const full=id==='original',W=pane.clientWidth,H=pane.clientHeight;
+ if(!W||!H)return;
+ const scale=Math.min(W/r.width,H/r.height)*(full?1:+$('zoom').value),w=r.width*scale,h=r.height*scale;
+ const clamp=(x,min,max)=>Math.max(min,Math.min(max,x));
+ const left=full||w<=W?(W-w)/2:clamp(W/2-focusX*scale,W-w,0);
+ const top=full||h<=H?(H-h)/2:clamp(H/2-focusY*scale,H-h,0);
+ let pic=pane.querySelector('img');
+ if(!pic){pic=document.createElement('img');pic.draggable=false;pic.onerror=()=>warn('Missing source image. Keep the Outputs folders in their original relative locations.');pane.append(pic)}
+ if(pic.getAttribute('src')!==r.image){
+  // Never allow a stale photo to be reviewed while the next JPEG decodes.
+  const unavailableMessage='Image unavailable. Keep the original image folders alongside this review.';
+  const changed=ready=>{
+   if(pic.getAttribute('src')!==r.image)return;
+   pic.style.visibility=ready?'visible':'hidden';
+   if(!full && ready && $('notice').textContent===unavailableMessage)warn('');
+   if(!full)for(const key of ['approve','reject','hold'])$(key).disabled=!ready;
+  };
+  pic.onload=()=>changed(true);
+  pic.onerror=()=>{
+   if(pic.getAttribute('src')!==r.image)return;
+   changed(false);
+   if(!$('notice').textContent || $('notice').hidden)warn(unavailableMessage);
+  };
+  pic.src=r.image;
+  if(typeof pic.complete==='boolean')changed(pic.complete&&pic.naturalWidth>0);
+ }
+ pic.alt=rID(r)+' '+id;
+ const pos={left:left+'px',top:top+'px',width:w+'px',height:h+'px'};Object.assign(pic.style,pos);
+ pane.dataset.scale=scale;
+ pane.querySelectorAll('.locator').forEach(el=>el.remove());
+ pane.querySelectorAll('svg,button').forEach(el=>el.remove());
+ const svg=document.createElementNS(ns,'svg');svg.setAttribute('viewBox','0 0 128 128');svg.setAttribute('preserveAspectRatio','none');Object.assign(svg.style,pos);pane.append(svg);
+
+ if(full||outlined)paths(svg,r,false);
+ if(full){
+  const loc=document.createElement('div');loc.className='locator';
+  const pad=5;
+  Object.assign(loc.style,{left:(left+scale*r.x0-pad)+'px',top:(top+scale*r.y0-pad)+'px',width:(scale*(r.x1-r.x0)+2*pad)+'px',height:(scale*(r.y1-r.y0)+2*pad)+'px'});pane.append(loc)
+ }
+}
+$('outline').onclick=()=>{
+ outlined=!outlined;$('outline').textContent=outlined?'Hide outline':'Show outline';$('outline').setAttribute('aria-pressed',String(outlined));render('detail')
+};
+function detail(){render('detail');$('zoomLabel').textContent=+$('zoom').value+'×'}
+function resetZoom(){
+ const r=current;if(!r)return;
+ focusX=(r.x0+r.x1)/2;focusY=(r.y0+r.y1)/2;
+ const W=$('detail').clientWidth,H=$('detail').clientHeight,fit=Math.min(W/r.width,H/r.height);
+ $('zoom').value=Math.min(12,Math.max(1.25,Math.round(4*Math.min(W/(r.x1-r.x0),H/(r.y1-r.y0))/(fit*2.5))/4));
+ render('original');detail()
+}
+$('zoom').oninput=detail;$('center').onclick=resetZoom;
+for(const id of ['detail']){
+ let drag=null;const el=$(id);
+ el.onpointerdown=e=>{el.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,focusX,focusY];el.classList.add('drag')};
+ el.onpointermove=e=>{if(!drag)return;const s=+el.dataset.scale;
+ focusX=Math.max(0,Math.min(current.width,drag[2]-(e.clientX-drag[0])/s));
+ focusY=Math.max(0,Math.min(current.height,drag[3]-(e.clientY-drag[1])/s));detail()};
+ el.onlostpointercapture=()=>{drag=null;el.classList.remove('drag')};
+ el.ondblclick=resetZoom;
+}
+window.addEventListener('resize',()=>{if(current&&!finished){render('original');detail()}});
+const linked=idx.get(location.hash.slice(1));
+select(linked||rows.find(pending)||rows[0]);
+if(!linked&&!rows.some(pending))finish();
+</script></body></html>

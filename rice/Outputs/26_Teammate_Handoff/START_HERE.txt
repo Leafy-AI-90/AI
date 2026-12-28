@@ -1,0 +1,27 @@
+Leafy | Rice leaf outline review
+
+1. Extract the ZIP. Open Review.html in Chrome, Edge or Firefox on a computer.
+   All 85 photos are included. You can work offline.
+
+2. Check both tabs (92 regions and 15 blast photos). Inspect the full photo
+   and zoom into the marks. Toggle Draft outline (cyan) and Old alert (orange)
+   separately. Judge the visible boundaries. You do not need to diagnose disease.
+
+3. One decision covers every mark in the case. Use Accept outline(s) if the
+   edges fit. Describe corrections in Notes before choosing Needs changes.
+   Use Needs tracing for a missing outline, No lesion for an unrelated feature
+   or Unsure for ambiguity. Auto-advance moves to the next pending case.
+   You can leave cases pending. Old alert ratings on the blast tab are optional.
+
+4. Click Export backup before closing. Check that Leafy_review_*.json downloaded.
+   Both tabs and all notes are in that file. Review.html stays unchanged.
+   Browser storage may be unavailable. Use Import backup with the latest JSON
+   to resume. Import replaces both tabs.
+
+5. Send only the latest exported JSON file back to the person who sent the ZIP.
+   Nothing is submitted automatically.
+
+Original photos by Shakhawath Hossain Rifat, Tanvir Almas Layes, Afif Hasan
+and Mayen Uddin Mojumdar. Unchanged photos with separate Leafy overlays.
+https://data.mendeley.com/datasets/vwv3nry3wr/1
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

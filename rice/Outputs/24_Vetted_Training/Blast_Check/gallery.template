@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rifat · Blast alert review</title>
+<style>
+*{box-sizing:border-box}
+body{color:#15332d;background:#f2f5f1;font:16px/1.5 system-ui,sans-serif;max-width:1280px;margin:auto;padding:12px 3% 80px}
+header,article{padding:20px;background:white;border:1px solid #d5e0db;border-radius:14px;margin:16px 0}
+h1,h2,h3,p{margin:0 0 10px}h1{font-size:clamp(23px,3vw,31px)}h2{font-size:21px}h3{font-size:17px}
+small{display:inline-block;margin-left:8px;font-size:14px;color:#125a48}
+a{color:#075949;text-underline-offset:3px}nav{display:flex;flex-wrap:wrap;gap:5px}
+nav a{background:#e6f2ed;padding:5px 9px;border-radius:5px;font-size:15px}
+aside{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;position:sticky;top:0;z-index:2;background:#133d34;color:#fff;padding:10px 15px;border-radius:10px}
+aside a{color:white}
+button,select{font:inherit;padding:6px 12px;border-radius:6px;border:1px solid #7e968d;background:white;color:#15332d;cursor:pointer}
+button{font-weight:600}
+article,section{scroll-margin-top:110px}
+section,.photo{display:grid;grid-template-columns:1fr 1fr minmax(210px,.65fr);gap:14px;align-items:center;padding:14px 0}
+section{border-top:1px solid #d5e0db}
+figure{margin:0;text-align:center}
+img{display:block;width:100%;aspect-ratio:1;object-fit:contain;background:#edf1ee;margin-bottom:5px;border-radius:7px}
+label{display:block;font-weight:600;margin:15px 0}select{margin-top:6px;display:block;width:100%}
+select.done{background:#e6f2ed}*:focus-visible{outline:3px solid #bf3871;outline-offset:2px}
+@media(max-width:780px){section,.photo{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}section div,.photo div{grid-column:1/-1}header,article{padding:12px}body{font-size:15px}}
+</style>
+</head>
+<body id="top">
+<header>
+<h1>Rifat · Blast alert review</h1>
+<p><b>{{n}} photos · {{r}} old triggers · {{shared}} photos dropped by multiple methods</b></p>
+<p>Blast is the dataset label for the whole photo. Yellow boxes locate the old Joint_veto triggers. Magenta outlines show their boundaries. Neither establishes a lesion or a diagnosis.</p>
+<p>Check the original photo first. Mark whether any lesion is visible, then check each trigger against its clean close-up. A lesion elsewhere can give a photo-level yes and a region-level no. Open images for detail.</p>
+<details><summary>Selection and files</summary>
+<p>These photos had a Joint_veto alert that at least one candidate removed. The candidates were {{models}}. Training and its Conservative fallback count together for ranking. Ties are sorted by photo ID.</p>
+<p>Masks contain the original connected components of at least 8 cells on the 128 × 128 screening grid. These are alert triggers before later mask refinements. CSV coordinates use original image pixels with exclusive right and bottom bounds.</p>
+<p><a href="photos.csv">Photo list</a> · <a href="regions.csv">Trigger list</a></p></details>
+<p>Download decisions before leaving this page. Selections are held in this tab only. Blank cells mean unreviewed.</p>
+<nav aria-label="Review order">{{links}}</nav>
+</header>
+<aside aria-label="Review progress"><a href="#top">Index</a><span id="progress" aria-live="polite"></span><button id="next" type="button" hidden>First blank</button><button id="save" type="button" hidden>Download decisions</button></aside>
+<noscript>Use the linked CSV files to record decisions. Browser export needs JavaScript.</noscript>
+<main>{{cards}}</main>
+<script>
+const fields = Array.from(document.querySelectorAll("select"));
+const save = document.getElementById("save"), next = document.getElementById("next");
+function update() {
+  const done = fields.filter(f=>f.value).length;
+  document.getElementById("progress").textContent = done + " / " + fields.length + " reviewed";
+  next.disabled = done === fields.length;
+  fields.forEach(f=>f.classList.toggle("done",!!f.value));
+}
+next.onclick = () => {
+  const missing = fields.find(f=>!f.value);
+  if (missing) {missing.scrollIntoView({block:"center"}); missing.focus({preventScroll:true});}
+};
+save.onclick = () => {
+  const rows = ["image_id,region_id,visible_lesion_in_photo,trigger_overlaps_lesion"];
+  for (const section of document.querySelectorAll("section")) {
+    const id = section.closest("article").id;
+    rows.push([id,section.id,document.getElementById("v-"+id).value,section.querySelector("select").value].join(","));
+  }
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([rows.join("\r\n")+"\r\n"],{type:"text/csv;charset=utf-8"}));
+  a.download = "Blast_decisions.csv"; document.body.append(a); a.click(); a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+};
+save.hidden = next.hidden = false;
+document.addEventListener("change",update);
+update();
+</script>
+</body></html>

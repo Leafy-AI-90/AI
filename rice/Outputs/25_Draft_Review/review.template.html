@@ -1,0 +1,383 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' file:; base-uri 'none'; form-action 'none'">
+<title>Leafy · Outline review</title>
+<style>
+:root{--ink:#18382e;--green:#116047;--muted:#52675f;--line:#d6dfd9;--paper:#fff;--stage:#172420;--cyan:#20eafa;--gold:#ffaf36}
+*{box-sizing:border-box}
+body{margin:0;background:#eff3ef;color:var(--ink);font:15px/1.45 "Segoe UI",sans-serif}
+header{background:white;border-bottom:1px solid var(--line)}
+main,.bar{width:min(1610px,96%);margin:auto}
+.bar,nav,.controls,.row,.actions,.save,.brand,.tabs{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.bar{padding:12px 0}
+.brand{font-size:20px;font-weight:650;letter-spacing:-.4px;margin-right:auto}
+svg{width:31px;height:31px}
+.save{font-size:13px;color:var(--muted)}
+button,select,textarea{border:1px solid #bdcec5;border-radius:7px;background:white;color:var(--ink);font:inherit}
+button,select{min-height:36px;padding:6px 12px;cursor:pointer;font-weight:600;font-size:14px}
+select{max-width:100%;padding-right:5px}
+button:hover:enabled,select:hover:enabled{background:#eaf4ef;border-color:#5f9883}
+button:disabled,select:disabled{opacity:.47;cursor:default}
+:focus-visible{outline:3px solid #2786cc;outline-offset:2px}
+button.primary,button[aria-pressed=true]{background:var(--green);color:white;border-color:var(--green)}
+button.primary:hover:enabled,button[aria-pressed=true]:hover{background:#07442f}
+nav{margin:14px 0}
+.spacer{margin-left:auto}
+#jump{max-width:min(310px,100%);font-variant-numeric:tabular-nums}
+#progress{font-size:14px;color:var(--muted)}
+#notice{font-size:14px;background:#fff0bf;padding:9px 12px;border-radius:8px;margin-bottom:8px}
+#notice:empty{display:none}
+.view{background:var(--stage);border-radius:12px;overflow:hidden;color:white}
+.controls{padding:9px 14px;gap:12px;background:#22352f}
+.controls button,.controls select{background:var(--stage);border-color:#537068;color:white;font-size:14px;min-height:32px;padding:3px 10px}
+.controls button:hover:enabled,.controls select:hover{background:#3a5349}
+.controls label{display:flex;align-items:center;gap:6px;font-size:14px;cursor:pointer}
+input[type=checkbox]{accent-color:var(--cyan);width:16px;height:16px;margin:0}
+#alert{accent-color:var(--gold)}
+.line{height:2px;width:19px;background:var(--cyan)}
+.gold{background:var(--gold)}
+.pair{display:grid;grid-template-columns:36% 64%}
+figure{margin:0;min-width:0;padding:0 10px 10px;position:relative}
+figure+figure{border-left:1px solid #486157}
+figcaption{display:flex;align-items:center;gap:8px;font-size:13px;padding:6px 3px;color:#cdded6}
+figcaption b{color:#fff;font-weight:600}
+canvas{display:block;width:100%;height:clamp(265px,calc(100dvh - 424px),740px);touch-action:none}
+#detail{cursor:grab}
+#detail:active{cursor:grabbing}
+#full{cursor:crosshair}
+#zoom{min-width:48px;text-align:center;font:14px "Segoe UI",sans-serif}
+#load{color:#ffe4a0;text-align:center}
+#load:not(:empty){padding:8px}
+#rating{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;margin:12px 0;padding:16px 20px;background:white;border:1px solid var(--line);border-radius:12px}
+h1{margin:0;font-weight:650;letter-spacing:-.4px;font-size:21px;line-height:1.25}
+h2{font-size:16px;margin:0}
+p{margin:5px 0}
+.muted,small{color:var(--muted);font-size:14px}
+#status{font-size:13px;background:#edf2ef;padding:3px 9px;font-weight:600;border-radius:5px}
+#status[data-set=yes]{background:#d9f2e5;color:#095038}
+.actions{margin-top:12px}
+.actions button{min-height:42px}
+#notes{display:block;width:100%;margin:6px 0;padding:7px 9px;resize:vertical;font-size:14px}
+#label{font-weight:600}
+#auto{accent-color:var(--green)}
+#last{font-size:13px;color:var(--muted)}
+aside{padding:4px 12px 16px}
+#triggers>div{border-top:1px solid var(--line);padding:9px 0;margin-top:8px}
+#triggers p{flex:1 1 320px}
+#triggers select{font-size:14px}
+footer{border-top:1px solid var(--line);padding:12px 0 25px;color:var(--muted);font-size:13px}
+[hidden]{display:none!important}
+@media(max-width:1080px){#rating{grid-template-columns:1fr;gap:12px}.controls{gap:8px}.controls label{font-size:13px}.bar{padding:8px 0}.save{margin-left:auto}.pair{grid-template-columns:38% 62%}}
+@media(max-width:670px){main,.bar{width:96%}.pair{display:block}#full{height:200px}#detail{height:320px}figure+figure{border-left:0;border-top:1px solid #486157}.save{margin-left:0}.bar,nav,.controls{gap:6px}.tabs{width:100%}#jump{max-width:53%}#rating{padding:14px}.controls .spacer{margin-left:0}.actions button{flex:1 1 43%}h1{font-size:19px}figcaption{font-size:12px}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+<div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#116047"/><path d="M7 23Q3 9 26 5Q24 26 10 24Q12 19 21 11Q13 16 7 23" fill="#cff1b5"/></svg>Leafy &nbsp;·&nbsp; Outline review</div>
+<div class="save"><span id="saved"></span><button id="import">Import backup</button><input hidden id="file" type="file" accept="application/json,.json"><button id="export">Export backup</button></div>
+</div></header>
+<main>
+<nav aria-label="Review queue">
+<div class="tabs"><button id="regions">92 regions</button><button id="blast">15 blast photos</button><span id="progress"></span></div>
+<button class="spacer" id="pending">Next pending</button>
+<button id="back">Back</button><select id="jump" aria-label="Jump to case"></select><button id="next">Next</button>
+</nav>
+<div role="alert" id="notice"></div>
+<section class="view" aria-label="Photo comparison">
+<div class="controls">
+<label><input type="checkbox" id="outline" checked><span class="line"></span> Draft outline</label>
+<label><input type="checkbox" id="alert"><span class="line gold"></span> Old alert</label>
+<select id="mark" aria-label="Focus detail on a mark or old alert"></select>
+<button id="step" title="Focus next outline">Next mark</button>
+<div class="row spacer"><button id="minus" aria-label="Zoom out">−</button><span id="zoom"></span><button id="plus" aria-label="Zoom in">+</button><button id="fit">Refit</button></div>
+</div>
+<div id="load" role="status"></div>
+<div class="pair">
+<figure><figcaption><b>Full photo</b><span class="spacer">Click to centre detail</span></figcaption><canvas id="full" aria-label="Full original photo with detail area indicated by a dashed frame"></canvas></figure>
+<figure><figcaption><b id="detailTitle">Detail</b><span class="spacer">Scroll to zoom · Drag to pan</span></figcaption><canvas id="detail" aria-label="Magnified detail with optional outlines"></canvas></figure>
+</div>
+</section>
+<section id="rating">
+<div>
+<div class="row"><h1 id="question"></h1><span id="status"></span></div>
+<p class="muted" id="scope"></p>
+<div class="actions"><button class="primary" id="accept">Accept outline</button><button id="changes">Needs changes</button><button id="none">No lesion</button><button id="unsure">Unsure</button></div>
+</div>
+<div><label id="label" for="notes">Notes <span class="muted">(optional)</span></label>
+<textarea id="notes" rows="2" placeholder="Describe any missing marks or edges to change."></textarea>
+<div class="row"><label class="muted"><input type="checkbox" id="auto" checked> Auto-advance</label><span id="last" role="status" class="spacer"></span><button id="undo" disabled>Undo</button></div>
+</div>
+</section>
+<aside>
+<h2 id="agent">Agent observation</h2><p id="observation"></p>
+<div id="blastInfo" hidden><h2>Old alerts <small>· Optional, separate from your outline decision</small></h2><div id="triggers"></div></div>
+</aside>
+<footer>Review only. Training stays paused. Export one JSON backup for both tabs before moving files or switching browsers.</footer>
+</main>
+<script>
+'use strict';
+const data=__DATA__;
+const $=id=>document.getElementById(id);
+const schema='leafy-outline-review/v1', storageKey=schema+'/'+data.dataset;
+const groups={regions:data.cases.filter(c=>c.group==='regions'),blast:data.cases.filter(c=>c.group==='blast')};
+const findCase=id=>data.cases.find(c=>c.id===id);
+const label={accept:'Accepted',changes:'Needs changes',no_lesion:'No lesion',unsure:'Unsure'};
+const judgments={overlap:'Overlap',partial:'Partial',miss:'Miss',unsure:'Unsure'};
+const fromCases=fn=>Object.fromEntries(data.cases.map(c=>[c.id,fn(c)]));
+const empty=c=>({decision:null,notes:'',alert_decisions:Object.fromEntries((c.draft.triggers||[]).map(t=>[t.region_id,null]))});
+let answers=fromCases(empty),current,photo,loaded=false,historyStack=[],cursor={},lastCase,blocked=false;
+function backup(){
+ return {schema,dataset:data.dataset,cases:data.cases.map(c=>({...c,...answers[c.id]}))};
+}
+function same(a,b){
+ if(a===b)return true;
+ if(!a||!b||typeof a!=='object'||typeof b!=='object'||Array.isArray(a)!==Array.isArray(b))return false;
+ return Object.keys(a).length===Object.keys(b).length && Object.keys(a).every(k=>Object.hasOwn(b,k)&&same(a[k],b[k]));
+}
+function check(ok){if(!ok)throw Error('Incompatible case data');}
+function validate(c,a){
+ const {decision,notes,alert_decisions:v}=a;
+ check(typeof notes==='string' && (decision===null||['accept','changes','no_lesion','unsure'].includes(decision)));
+ check(decision!=='accept'||(c.draft.status==='outlined'&&c.draft.polygons.length>0));
+ check(v&&typeof v==='object'&&!Array.isArray(v)&&same(Object.keys(v).sort(),Object.keys(empty(c).alert_decisions).sort()));
+ check(Object.values(v).every(x=>x===null||(typeof x==='string'&&Object.hasOwn(judgments,x))));
+ check(same(a,{decision,notes,alert_decisions:v}));
+ return a;
+}
+function restore(obj){
+ check(obj.schema===schema&&obj.dataset===data.dataset&&Array.isArray(obj.cases)&&obj.cases.length===data.cases.length);
+ const next={};
+ obj.cases.forEach((r,i)=>{
+  const c=data.cases[i],{decision,notes,alert_decisions,...raw}=r;
+  check(same(c,raw));next[c.id]=validate(c,{decision,notes,alert_decisions});
+ });
+ if(!same(answers,fromCases(empty))&&!confirm('Replace your local decisions and notes in both tabs with this backup?'))return;
+ answers=next;historyStack=[];blocked=false;$('last').textContent='';$('notice').textContent='Backup imported.';
+ show(data.cases.find(c=>!answers[c.id].decision)||current);
+}
+function save(){
+ try{
+  if(blocked)throw Error();
+  localStorage.setItem(storageKey,JSON.stringify({answers,cursor,lastCase}));
+  $('saved').textContent='Saved in this browser';
+ }catch{$('saved').textContent='Autosave unavailable · Export a backup';}
+}
+function load(){
+ try{
+  const raw=localStorage.getItem(storageKey);
+  if(!raw)return;
+  const obj=JSON.parse(raw);
+  check(same(Object.keys(obj.answers).sort(),data.cases.map(c=>c.id).sort()));
+  answers=fromCases(c=>validate(c,obj.answers[c.id]));
+  for(const g of Object.keys(groups))if(findCase(obj.cursor?.[g])?.group===g)cursor[g]=obj.cursor[g];
+  lastCase=obj.lastCase;
+ }catch{blocked=true;$('notice').textContent='Could not read local decisions. Import a valid backup or export new work before closing.';}
+}
+$('export').onclick=()=>{
+ const a=document.createElement('a'),url=URL.createObjectURL(new Blob([JSON.stringify(backup(),null,2)],{type:'application/json'}));
+ a.href=url;a.download='Leafy_review_'+data.dataset.slice(0,10)+'_'+new Date().toISOString().replace(/[:.]/g,'-')+'.json';
+ a.click();setTimeout(()=>URL.revokeObjectURL(url),30000);
+};
+$('import').onclick=()=>$('file').click();
+$('file').onchange=async()=>{
+ const file=$('file').files[0];if(!file)return;
+ try{restore(JSON.parse(await file.text()));}
+ catch{$('notice').textContent='Backup rejected. Check the file, draft version, photo IDs and decisions.';}
+ $('file').value='';
+};
+
+// All coordinates below use the EXIF-oriented original's pixel edges.
+const full=$('full'),detail=$('detail');
+let overview,view,drag;
+const clamp=(x,a,b)=>Math.max(a,Math.min(x,b));
+const code=i=>'P'+String(i+1).padStart(2,'0');
+const markName=i=>code(i)+(current.visual_status[i]?' · '+current.visual_status[i]:'');
+const focusIndex=()=>Number($('mark').value);
+function edges(a){
+ return a.edge.map(([x,y,u,v])=>[x*current.width/128,y*current.height/128,u*current.width/128,v*current.height/128]);
+}
+function fit(){
+ if(!loaded)return;
+ const i=focusIndex(),p=current.draft.polygons;
+ const points=i<0||!p.length?edges(current.alerts[Math.max(0,-i-1)]).flatMap(([x,y,u,v])=>[[x,y],[u,v]]):i?p[i-1]:p.flat();
+ const xs=points.map(q=>q[0]),ys=points.map(q=>q[1]);
+ const x=Math.min(...xs),y=Math.min(...ys),w=Math.max(...xs)-x,h=Math.max(...ys)-y;
+ view={x:x+w/2,y:y+h/2,s:Math.min(28,detail.clientWidth/Math.max(35,1.45*w),detail.clientHeight/Math.max(35,1.45*h))};
+ draw();
+}
+function limit(box,canvas){
+ for(const [key,size,dim] of [['x',current.width,canvas.clientWidth],['y',current.height,canvas.clientHeight]]){
+  const half=dim/(2*box.s);
+  box[key]=half>=size/2?size/2:clamp(box[key],half,size-half);
+ }
+}
+function paint(canvas,box){
+ const ctx=canvas.getContext('2d'),r=window.devicePixelRatio||1,w=canvas.clientWidth,h=canvas.clientHeight;
+ canvas.width=Math.round(w*r);canvas.height=Math.round(h*r);
+ if(!loaded||!w||!h)return;
+ ctx.setTransform(canvas.width/w,0,0,canvas.height/h,0,0);
+ ctx.translate(w/2,h/2);ctx.scale(box.s,box.s);ctx.translate(-box.x,-box.y);
+ ctx.imageSmoothingEnabled=true;ctx.imageSmoothingQuality='high';
+ ctx.drawImage(photo,0,0,current.width,current.height);
+ ctx.lineJoin='round';ctx.lineCap='round';
+ function stroke(color,weight){
+  ctx.strokeStyle='rgba(0,17,21,.76)';ctx.lineWidth=(weight+1.7)/box.s;ctx.stroke();
+  ctx.strokeStyle=color;ctx.lineWidth=weight/box.s;ctx.stroke();
+ }
+ if($('alert').checked)for(const a of current.alerts){
+  ctx.beginPath();
+  for(const [x,y,u,v] of edges(a)){ctx.moveTo(x,y);ctx.lineTo(u,v);}
+  stroke('#ffaf36',1.7);
+ }
+ if($('outline').checked)current.draft.polygons.forEach((poly,i)=>{
+  const selected=focusIndex()===i+1;
+  ctx.beginPath();poly.forEach(([x,y],j)=>j?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.closePath();
+  stroke('#20eafa',selected&&canvas===full?2.4:1.35);
+ });
+ if(canvas===full){
+  const dw=detail.clientWidth/view.s,dh=detail.clientHeight/view.s;
+  ctx.setLineDash([5/box.s,4/box.s]);ctx.beginPath();
+  ctx.rect(view.x-dw/2,view.y-dh/2,dw,dh);stroke('#fff',1.2);
+ }
+}
+function draw(){
+ if(loaded){
+  const w=current.width,h=current.height;
+  overview={x:w/2,y:h/2,s:Math.min(full.clientWidth/w,full.clientHeight/h)};
+  view.s=clamp(view.s,Math.min(detail.clientWidth/w,detail.clientHeight/h),96);
+  limit(view,detail);
+ }
+ paint(full,overview);paint(detail,view);
+ $('zoom').textContent=loaded?Math.round(view.s*100)+'%':'';
+}
+function zoom(factor,x=0,y=0){
+ if(!loaded)return;
+ const next=clamp(view.s*factor,Math.min(detail.clientWidth/current.width,detail.clientHeight/current.height),96);
+ view.x+=x*(1/view.s-1/next);view.y+=y*(1/view.s-1/next);view.s=next;draw();
+}
+$('plus').onclick=()=>zoom(1.4);$('minus').onclick=()=>zoom(1/1.4);
+$('fit').onclick=fit;
+$('outline').onchange=$('alert').onchange=draw;
+detail.addEventListener('wheel',e=>{
+ e.preventDefault();zoom(Math.exp(-Math.sign(e.deltaY)*.16),e.offsetX-detail.clientWidth/2,e.offsetY-detail.clientHeight/2);
+},{passive:false});
+detail.onpointerdown=e=>{
+ if(!loaded)return;
+ detail.setPointerCapture(e.pointerId);drag={x:e.clientX,y:e.clientY,cx:view.x,cy:view.y};
+};
+detail.onpointermove=e=>{
+ if(!drag)return;view.x=drag.cx-(e.clientX-drag.x)/view.s;view.y=drag.cy-(e.clientY-drag.y)/view.s;draw();
+};
+detail.onlostpointercapture=detail.onpointerup=detail.onpointercancel=()=>drag=null;
+full.onclick=e=>{
+ if(!loaded)return;
+ view.x=overview.x+(e.offsetX-full.clientWidth/2)/overview.s;
+ view.y=overview.y+(e.offsetY-full.clientHeight/2)/overview.s;draw();
+};
+window.addEventListener('resize',fit);
+function focusMark(i){
+ $('mark').value=String(i);
+ if(i<0)$('alert').checked=true;
+ $('detailTitle').textContent=i<0?'Old alert · '+current.alerts[-i-1].region_id:i>0?'Detail · '+markName(i):'Detail · All marks';
+ fit();
+}
+$('mark').onchange=()=>focusMark(focusIndex());
+$('step').onclick=()=>focusMark(Math.max(0,focusIndex())%current.draft.polygons.length+1);
+function showTriggers(){
+ $('blastInfo').hidden=current.group!=='blast';
+ $('triggers').replaceChildren();
+ (current.draft.triggers||[]).forEach((t,i)=>{
+  const row=document.createElement('div'),btn=document.createElement('button'),text=document.createElement('p'),sel=document.createElement('select');
+  row.className='row';btn.textContent='View '+t.region_id.split('-').pop();btn.onclick=()=>focusMark(-i-1);
+  text.textContent='Agent · '+judgments[t.assessment]+' — '+t.observation;
+  sel.setAttribute('aria-label','Your assessment for '+t.region_id);
+  sel.replaceChildren(new Option('Your assessment',''),...Object.entries(judgments).map(([k,v])=>new Option(v,k)));
+  sel.value=answers[current.id].alert_decisions[t.region_id]||'';
+  sel.onchange=()=>{answers[current.id].alert_decisions[t.region_id]=sel.value||null;save();};
+  row.append(btn,text,sel);$('triggers').append(row);
+ });
+}
+function queue(){return groups[current.group];}
+function refresh(){
+ const list=queue(),a=answers[current.id],done=list.filter(c=>answers[c.id].decision).length;
+ $('progress').textContent=done+' of '+list.length+' reviewed';
+ $('pending').disabled=done===list.length;
+ $('jump').replaceChildren(...list.map(c=>new Option(c.order+' · '+c.id+(answers[c.id].decision?' · '+label[answers[c.id].decision]:''),c.id)));
+ $('jump').value=current.id;
+ $('status').textContent=label[a.decision]||'Pending';$('status').dataset.set=a.decision?'yes':'no';
+ $('back').disabled=current.order===1;$('next').disabled=current.order===list.length;
+ $('undo').disabled=!historyStack.length;
+ for(const id of ['accept','changes','none','unsure'])$(id).disabled=!loaded||(id==='accept'&&!current.draft.polygons.length);
+ save();
+}
+function show(c){
+ current=c;cursor[c.group]=lastCase=c.id;drag=null;loaded=false;
+ const d=c.draft,n=d.polygons.length,multi=n>1;
+ history.replaceState(null,'','#'+c.id);
+ for(const g of Object.keys(groups))$(g).setAttribute('aria-pressed',String(g===c.group));
+ $('accept').hidden=!n;$('accept').textContent=multi?'Accept outlines':'Accept outline';
+ $('changes').textContent=n?'Needs changes':'Needs tracing';
+ $('none').textContent=d.status==='no_lesion'?'Agree, no lesion':'No lesion';
+ $('none').className=d.status==='no_lesion'?'primary':'';
+ $('question').textContent=multi?'Do all '+n+' outlines follow possible lesions?':n?'Does the outline follow a possible lesion?':d.status==='no_lesion'?'Do you agree there is no lesion here?':'Is there a possible lesion here?';
+ $('scope').textContent=(multi?'One decision covers all marks. ':!n?'No draft outline. Orange shows the old alert only. ':'')+'Use Unsure for ambiguous edges or stains.';
+ $('agent').textContent='Agent observation · '+({outlined:n+' outline'+(multi?'s':''),no_lesion:'No lesion',unsure:'Unsure'})[d.status];
+ $('observation').textContent=d.observation;
+ $('notes').value=answers[c.id].notes;
+ $('notes').placeholder=multi?'Name any mark to change, e.g. P02 extends too far.':'Describe any missing marks or edges to change.';
+ $('outline').disabled=!n;$('outline').checked=!!n;$('alert').checked=false;
+ $('mark').replaceChildren(...(multi?[new Option('All '+n+' marks','0')]:[]),...d.polygons.map((_,i)=>new Option(markName(i),String(i+1))),...c.alerts.map((a,i)=>new Option('Old alert '+a.region_id.split('-').pop(),String(-i-1))));
+ $('step').hidden=!multi;
+ showTriggers();refresh();draw();
+ const img=photo=new Image();
+ $('load').textContent='Loading original…';
+ img.onerror=()=>{
+  if(photo!==img)return;
+  $('load').textContent='Original unavailable or dimensions changed. Keep this page in its project folder.';
+ };
+ img.onload=()=>{
+  if(photo!==img)return;
+  if(img.naturalWidth!==c.width||img.naturalHeight!==c.height)return img.onerror();
+  $('load').textContent='';loaded=true;refresh();fit();
+ };
+ focusMark(n?1:-1);
+ img.src=c.original;
+}
+function pending(){
+ const list=queue(),c=list.slice(current.order).concat(list.slice(0,current.order)).find(x=>!answers[x.id].decision);
+ if(c)show(c);
+}
+$('pending').onclick=pending;
+$('jump').onchange=()=>show(findCase($('jump').value));
+$('next').onclick=()=>show(queue()[current.order]);
+$('back').onclick=()=>show(queue()[current.order-2]);
+for(const g of Object.keys(groups))$(g).onclick=()=>show(findCase(cursor[g])||groups[g][0]);
+$('notes').oninput=()=>{answers[current.id].notes=$('notes').value;save();};
+function decide(decision){
+ if(!loaded||(decision==='accept'&&!current.draft.polygons.length))return;
+ const a=answers[current.id];
+ historyStack.push({id:current.id,decision:a.decision});a.decision=decision;
+ $('last').textContent=current.id+' · '+label[decision];
+ refresh();
+ if($('auto').checked)pending();
+}
+let ignoreUntil=0;
+for(const [id,value] of Object.entries({accept:'accept',changes:'changes',none:'no_lesion',unsure:'unsure'})){
+ $(id).onclick=e=>{
+  if(e?.detail>1 || (e?.isTrusted&&Date.now()<ignoreUntil))return;
+  if(e?.isTrusted)ignoreUntil=Date.now()+450;
+  decide(value);
+ };
+}
+$('undo').onclick=()=>{
+ const prior=historyStack.pop();if(!prior)return;
+ answers[prior.id].decision=prior.decision;$('last').textContent='Decision undone';show(findCase(prior.id));
+};
+window.addEventListener('hashchange',()=>{const c=findCase(location.hash.slice(1));if(c)show(c);});
+load();show(findCase(location.hash.slice(1))||findCase(lastCase)||data.cases[0]);
+</script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+# Healthy rice blade close-ups
+
+14 candidate photos. Each shows one rice blade against a light paper background. These are close views of blade sections. The full plant and both ends of the leaf are generally outside the frame. The publisher's Healthy category is an image label. Human review is pending. No diagnosis, annotation, approval or training.
+
+## Attribution and source
+
+Huy Minh Do, [Rice Diseases Image Dataset, initial release](https://www.kaggle.com/datasets/minhhuy2810/rice-diseases-image-dataset/versions/1), 15 May 2019. The [public dataset metadata](https://www.kaggle.com/api/v1/datasets/view/minhhuy2810/rice-diseases-image-dataset) lists the dataset as [MIT](https://opensource.org/license/mit), with Do as owner and v1 creator. See the saved source record (local). Retain the credit and license information. No separate photographer or agronomist is identified by the record. The assignment of a software license to this image collection is the publisher's own designation. Rights to the underlying photos have not been independently confirmed.
+
+[Bari et al., PeerJ Computer Science (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8049121/) identify the Do collection and describe the healthy class. This study used the data. It supplies no independent validation of these individual labels. No figures or derived images from the article are included.
+
+## Archive checks
+
+- Retrieved the ZIP central directory of [Do v1](https://www.kaggle.com/api/v1/datasets/download/minhhuy2810/rice-diseases-image-dataset?datasetVersionNumber=1) and extracted selected members by byte range. Used only the first Labelled/Healthy directory. The release repeats that directory under another prefix. Each stored JPEG passed member path, uncompressed length, CRC-32 and decoding checks. No checksum is claimed for the full 15,978,787,994-byte archive.
+- 1,488 healthy filenames, sizes and CRC-32 values were identical across the v1 healthy folder, [Do v3](https://www.kaggle.com/datasets/minhhuy2810/rice-diseases-image-dataset/versions/3) full set and the union of the two [Riyaz Rice Leafs](https://www.kaggle.com/datasets/shayanriyaz/riceleafs) splits. These are overlapping sources. No Riyaz photos were used as additional observations. No CC0 assumption was taken from that copy.
+- The initial release did not define train/validation splits. Of the 1,488, 319 also appeared in the training folders of both releases with matching checksums and no membership by name in either validation folder. The selected photos were checked again for matching size + CRC across all paths in both releases, including renamed validation files.
+- Inspected whole-frame thumbnails from 63 distinct entries. Examined the final selection at a larger preview size against Training_style.jpg. Excluded canopies, other visible blades, obvious damage, suspicious spots, severe blur and distant narrow views. Leaf edges, venation and cast shadows are visible. N0003 has slightly soft focus. Default to the final cross-source audit for admissibility and duplicate screening.
+- The 14 release JPEGs have unique file and decoded RGB hashes. The file ledger (local) links review IDs to archive members, byte sizes, hashes, camera, timestamps and software. Files range from 1,446 to 3,120 pixels square. EXIF lists the Redmi Note 4 and darktable 2.4.2. These are the complete images as published. Upstream framing and processing cannot be reconstructed. No local crops, isolation masks, augmentations or re-encodings were applied. Three capture dates and similar presentation do not establish 14 independent leaves.
+
+The ZIP indexes v1 (local), v3 (local) and Riyaz (local) map each member to an array containing uncompressed length, CRC-32, local header offset and compressed length, in that order. Candidates (local) lists the unapproved review pool.

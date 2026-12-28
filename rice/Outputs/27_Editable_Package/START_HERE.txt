@@ -1,0 +1,35 @@
+Leafy | Rice leaf outline editor v2
+
+Extract the ZIP. Open Review.html in Chrome, Edge or Firefox on a computer.
+All 85 photos work offline. Nothing is uploaded.
+
+EDIT A CASE
+1. Open a case in Regions (92) or Blast photos (15). Click the full photo to
+   centre the detail view. Scroll to zoom. Orange marks show old alerts.
+2. Choose Edit outlines. To adjust a mark, select it from the list. In the
+   detail view, drag a point to move it or click an edge to add a point.
+   Select a point and choose Remove point to remove it. Delete outline
+   removes the selected shape. Undo edit reverses the last change.
+3. To trace a new mark, choose New outline. Click at least three points
+   around its boundary in the detail view, then choose Close outline.
+   Keep edges from crossing. Repeat for additional marks in this case.
+4. Choose Save edits. A changed outline resets the decision to Pending.
+   Add notes and choose a decision for all marks in the case. Accept only
+   if every outline fits. Use Unsure for ambiguous marks. You can leave
+   cases pending. Separate ratings for old blast alerts are optional.
+
+SAVE AND RETURN
+Choose Export backup before closing. Check for Leafy_review_v2_*.json in
+your downloads. It includes both tabs, saved outlines, decisions and notes.
+Return only the newest JSON file to the sender. The HTML and photos stay
+unchanged.
+
+Browser storage can be unavailable. To resume, open Review.html and choose
+Import backup. Import replaces both tabs. Export your current work first.
+This v2 editor also reads v1 decisions and notes for these cases. The old
+v1 review page cannot open v2 backups.
+
+Original photos by Shakhawath Hossain Rifat, Tanvir Almas Layes, Afif Hasan
+and Mayen Uddin Mojumdar. Unchanged photos with separate Leafy overlays.
+https://data.mendeley.com/datasets/vwv3nry3wr/1
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,10 @@
+# Locked evaluation protocol
+
+Primary test is HN_verify from the eight-epoch hard-negative continuation. Use the separately locked development checkpoint and operating rule supplied by training. A_filtered is the incumbent. The incumbent is retained if HN_verify fails any gate. Other results are secondary and cannot replace a failed primary by retrospective selection.
+
+Evaluate the same five policies on hard-negative training and the matched control. Raw is the thresholded 512 model. Filtered replaces the 512 network in the previous filter. Verify preserves that prior A_filtered prediction unless the candidate has no eight-pixel alert and local evidence is absent from both the candidate and the frozen 256 context. Context and two_cue remove one condition each. The threshold is 0.90. Local support uses the two-pixel vicinity of active prior pixels on the 128 grid, with context support at 0.85 and candidate support at 0.90. The separate component verifier uses A_filtered only and is frozen independently by the audit team.
+
+Preserve the entire set of 452 previously flagged blast-labelled photos among 474, all 27 previously matched small components at 128 and 23 at 512, including both tiny matches in each set. Require fewer than 115 of 420 healthy-labelled alerts, no unmatched 512 single pixels and no more than 136 unmatched 512 components. Extra hits do not compensate for any lost identity. Use the same eight connected pixels on the 128 grid for a photo flag. Match masks on the same 30 blast and 18 brown-spot photos using maximum summed IoU assignment and a 0.50 match threshold. Small areas are below 32 pixels at 128 and 512 pixels at 512. Tiny areas are at most four and 64 respectively.
+
+Score the existing 23 independently sourced healthy-labelled representatives after the primary decision is locked. This is a reused external comparison whose previous results are known. It cannot be a new blind validation set. Keep the 22 sealed photos excluded. No thresholds, training or candidate additions depend on this run's 48, 894 or 23 evaluation images.
+

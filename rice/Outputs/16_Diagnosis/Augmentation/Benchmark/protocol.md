@@ -1,0 +1,5 @@
+# Diagnostic protocol
+
+Re-score the same 48 mask pairs and 894 screen photos. The frozen model A receives three views, original, horizontal reflection and a 90° counterclockwise rotation. Undo each transform before projection. Use the mean of three sigmoid maps, equal weights and the original 0.90 cutoff. Score A_filtered on all individual views and the mean. Also compare the original independent combined output with the same combined logic using mean A as input. Keep the context, B and photo orientation fixed for all rules. Use the original one-to-one 0.50 overlap rule, contour tolerances, component definitions and eight-pixel screen alert. Measure identity gains, losses and consistency across views. The combination of per-target successes across views uses knowledge of the answers and cannot be deployed.
+
+Separately compare 2× tiled A probabilities on the 48 masked pairs with native A, both at 0.90 before filtering. Include A_filtered and combined as references. Do not infer a screen effect for tiling. No threshold search, no fitting and no model selection from these diagnostics.

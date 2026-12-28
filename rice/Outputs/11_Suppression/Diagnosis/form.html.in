@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leafy · Healthy label checks</title>
+<style>
+body{margin:0;font:16px/1.5 system-ui;background:#f4f7f6;color:#15303b}main,header,nav{padding:14px 4vw}header{background:#102333;color:white}h1{font-size:25px;margin:0}header p{margin:6px 0}nav{position:sticky;top:0;display:flex;flex-wrap:wrap;align-items:center;gap:9px;background:#d9eae6}button,select,input{font:inherit;padding:7px;border:1px solid #91a6a8;border-radius:5px;background:white}button{background:#006b61;color:white;cursor:pointer}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(565px,100%),1fr));gap:20px}article{background:white;border:2px solid #dce5e2;border-radius:10px;padding:14px}article img{width:100%;display:block;margin:8px 0}a{color:#066467}p{margin:5px 0}small{font-size:14px}.line{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}article input{flex:1;min-width:120px}.hidden{display:none}article.done{border-color:#138772}#counts{margin-left:auto}strong{color:#64efe3}
+</style>
+<header><h1>Leafy   /   123 healthy-labelled alerts</h1><p>Left is the photo with the inspected area in pink. The centre shows the unmarked crop. Right shows <strong>raw 512 predictions above the 0.90 cutoff</strong> on the 128 grid. Open a triptych for a larger view.</p><p>Check the entire source photo before recording a decision. The visual categories describe appearance only. No source label or training file changes here. Save the CSV before closing.</p></header>
+<nav><select id="group"><option value="">All visual groups</option></select><select id="filter"><option value="">All decisions</option></select><input type="search" id="idfilter" placeholder="Find ID" size="12"><span id="counts"></span><button id="save">Export checks CSV</button></nav>
+<main id="cards"></main>
+<script>
+const data=ROWS_HERE;
+const get=id=>document.getElementById(id),review={},key='leafy.labelreview.123.v1';let cache={};
+try{cache=JSON.parse(localStorage.getItem(key)||'{}')}catch{}
+let choices=['Unreviewed','Healthy label plausible','Visible mark needs expert review','Unclear image','Exclude from evaluation'];
+for(let v of choices)get('filter').add(new Option(v,v));
+for(let g of [...new Set(data.map(r=>r.visual_group))].sort())get('group').add(new Option(g,g));
+function sync(){
+let n=0,ok=0;
+for(let r of data){
+ let a=get(r.id),s=review[r.id].decision;
+ let match=(!get('group').value||r.visual_group===get('group').value)&&(!get('filter').value||s===get('filter').value)&&r.id.toLowerCase().includes(get('idfilter').value.toLowerCase());
+ if(match)n++;if(s!==choices[0])ok++;a.classList.toggle('hidden',!match);a.classList.toggle('done',s!==choices[0])
+}
+get('counts').textContent=ok+' reviewed · '+n+' shown';
+try{localStorage.setItem(key,JSON.stringify(review))}catch{}
+}
+for(let r of data){
+ let d=review[r.id]=(cache[r.id]?.hash===r.sha256?cache[r.id]:{hash:r.sha256,decision:choices[0],note:''});
+ let a=document.createElement('article');a.id=r.id;
+ a.innerHTML='<div class="line"><b>'+r.number+'   /   '+r.id+'   ·   '+r.visual_group+'</b><a target="_blank" href="'+encodeURI(r.source_file)+'">Source photo</a></div><a target="_blank" href="images/'+r.id+'.jpg"><img loading="lazy" alt="Full scene, crop and raw mask" src="images/'+r.id+'.jpg"></a><p>'+r.observed_cue+'</p><small>Gate '+r.gate+' · Area '+r.largest_px+' px · 512 peak '+Number(r.peak512).toFixed(4)+' · 256 peak '+Number(r.peak256).toFixed(4)+'</small><div class="line"><select></select><input placeholder="Notes for label review"></div>';
+ let s=a.querySelector('select'),n=a.querySelector('input');for(let v of choices)s.add(new Option(v,v));s.value=d.decision;n.value=d.note;
+ s.onchange=()=>{d.decision=s.value;sync()};n.oninput=()=>{d.note=n.value;sync()};get('cards').append(a)
+}
+for(let k of ['group','filter','idfilter'])get(k).oninput=sync;
+get('save').onclick=()=>{
+ let lines=[['id','original_label','appearance','decision','note','sha256'],...data.map(r=>[r.id,'Healthy',r.visual_group,review[r.id].decision,review[r.id].note,r.sha256])];
+ let text=lines.map(row=>row.map(v=>'"'+v.replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"').join(',')).join('\r\n');
+ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+text],{type:'text/csv;charset=utf-8'}));a.download='Leafy_healthy_label_checks.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
+};
+sync()
+</script></html>

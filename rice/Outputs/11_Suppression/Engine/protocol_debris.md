@@ -1,0 +1,3 @@
+# Component-level detached object test
+
+The audit agent saw one detached mark on a white background. A separate activation on the blade prevented removal by the frame rule. This is an exploratory post hoc test. Use the exact image-only support geometry of Diagnosis/detached.py unchanged. Test each 8-connected guard component against the same support. For both 128 and 512, nearest-project the 128 support, then reject a component only when zero pixels touch the supported region and at least 50% fall on visible non-paper matter. Preserve every other component, including small ones. Pair this test with guard alone and in union with bright_union and light_only. Do not change the area threshold for alerting.

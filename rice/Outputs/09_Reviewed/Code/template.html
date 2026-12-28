@@ -1,0 +1,47 @@
+<!DOCTYPE html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Leafy AI | Boundary review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f1f5f4;color:#132e33;font:16px/1.48 system-ui}main,header>div{max-width:1540px;margin:auto;padding:16px 22px}h1{font-size:28px;letter-spacing:-1px;margin:0}p{margin:6px 0}header{background:#102833;color:white}small{font-size:13px}nav{position:sticky;top:0;background:#dce9e6;z-index:2}nav>div{display:flex;align-items:center;flex-wrap:wrap;gap:9px;max-width:1320px;margin:auto;padding:10px 22px}input,button,select{padding:9px;background:white;border:1px solid #98b1b0;color:inherit;border-radius:6px;font:inherit;font-size:14px}button,select{cursor:pointer}button.primary{background:#00675c;color:white}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,578px),1fr));gap:18px}article{background:white;padding:16px;border-radius:10px;border:2px solid transparent}article[data-d=accept]{border-color:#22ac82}article[data-d=revise],article[data-d=hold]{border-color:#cf762b}article[data-d=reject]{border-color:#b24040}.row{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}.pair{display:flex;gap:2px;margin:9px 0}.pair img{width:calc(33.333% - 1.5px);align-self:flex-start;cursor:zoom-in}article input{flex:1;min-width:140px}a{color:#075c6a}dialog{max-width:min(97vw,1260px);border:0;border-radius:8px;padding:14px}dialog::backdrop{background:#091c24cc}dialog img{max-height:80vh;object-fit:contain}#meter{font-weight:600;margin-left:auto}strong{color:#8df3e2}#status{font-size:13px}.hidden{display:none}
+</style>
+<header><div><h1>Rice blast  /  Second review</h1>
+<p>Compare the crop, <strong style="color:#ffc577">first outline</strong> and <strong>revised outline</strong> from left to right. Click to enlarge.</p>
+<small>Review the additions and changes you requested. Confirmations retain the original mask. Unmarked pixels are unknown.</small>
+</div></header>
+<nav><div>
+<select id="src" aria-label="Collection"><option value="">All sources</option><option>Rifat</option><option>Boxes</option><option>Photos</option></select>
+<select id="state" aria-label="Decision"><option value="">All decisions</option><option>confirmed</option><option>pending</option><option>accept</option><option>revise</option><option>reject</option><option>hold</option></select>
+<input id="query" type="search" placeholder="Find ID" size="10">
+<label><input id="tiny" type="checkbox"> Added regions</label>
+<span id="meter"></span><button id="export" class="primary">Save decisions CSV</button>
+</div></nav>
+<main><p id="status">The three text approvals are premarked as confirmed. Save a new CSV when finished. No training starts from this page.</p>
+<div id="grid"></div></main>
+<dialog id="zoom"><div class="row"><b></b><button onclick="document.getElementById('zoom').close()">Close</button></div><div class="pair"><img alt="Original crop"><img alt="First outline"><img alt="Revised outline"></div></dialog>
+<script>
+const data=DATA_HERE;
+const $=s=>document.getElementById(s),key='leafy.review.v2', decisions={};
+let stored={}; try{stored=JSON.parse(localStorage.getItem(key)||'{}')}catch{}
+const escapeText=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+function update(){
+ let visible=0,n=0;for(let r of data){let d=decisions[r.id].decision;
+ if(!['pending','hold'].includes(d))n++;
+ let show=(!$('src').value||r.source===$('src').value)&&(!$('state').value||d===$('state').value)&&r.id.toLowerCase().includes($('query').value.toLowerCase())&&(!$('tiny').checked||(r.regions>1));
+ $(r.id).classList.toggle('hidden',!show);if(show)visible++;$(r.id).dataset.d=d}
+ $('meter').textContent=n+' reviewed · '+visible+' shown';
+ try{localStorage.setItem(key,JSON.stringify(decisions))}catch{$('status').textContent='Browser storage unavailable. Save the decisions CSV before closing.'}
+}
+for(let r of data){
+ const d=decisions[r.id]=(stored[r.id]?.hash===r.mask_sha256?stored[r.id]:{decision:r.decision,note:'',hash:r.mask_sha256});
+ const card=document.createElement('article');card.id=r.id;
+ card.innerHTML='<div class="row"><b>'+r.id+'</b><small>'+r.width+' × '+r.height+' · '+(r.source==='Rifat'?'original':'preview')+' · '+(r.status==='draft'?r.regions+' region(s)':'Confirmed earlier')+'</small></div><div class="pair"><img loading="lazy" alt="Original"><img loading="lazy" alt="First"><img loading="lazy" alt="Revised"></div><div class="row"><small><b>Your note</b> &nbsp;'+escapeText(r.request)+'<br><b>Review</b> &nbsp;'+escapeText(r.note)+'</small><small><a target="_blank" href="'+encodeURI(r.photo)+'">Source photo</a> '+(r.mask?' · <a target="_blank" href="'+encodeURI(r.mask)+'">Mask</a>':'')+'</small></div><p class="row"><select aria-label="Decision for '+r.id+'"></select><input aria-label="Notes" placeholder="Correction or note"></p>';
+ let pair=card.querySelectorAll('img');pair[0].src=r.original;pair[1].src=r.first;pair[2].src=r.outlined;
+ card.querySelector('.pair').onclick=()=>{let z=$('zoom');z.querySelector('b').textContent=r.id;z.querySelectorAll('img').forEach((v,i)=>v.src=pair[i].src);z.showModal()};
+ let s=card.querySelector('select'),note=card.querySelector('input');for(let text of (r.status==='confirmed'?['confirmed','revise','reject']:['pending','accept','revise','reject']))s.add(new Option(text,text));
+ s.value=d.decision;note.value=d.note;s.onchange=()=>{d.decision=s.value;update()};note.oninput=()=>{d.note=note.value;update()};$('grid').append(card)
+}
+for(let id of ['src','state','query','tiny'])$(id).oninput=update;
+$('export').onclick=()=>{const lines=[['id','decision','reviewer_note','mask_sha256'],...data.map(r=>[r.id,decisions[r.id].decision,decisions[r.id].note,r.mask_sha256])];
+let csv=lines.map(x=>x.map(v=>'"'+String(v).replace(/^[=+@-]/,"'$&").replaceAll('"','""')+'"').join(',')).join('\r\n');
+let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+csv],{type:'text/csv;charset=utf-8'}));a.download='Leafy_review_round2.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)};
+update()
+</script></html>

@@ -1,0 +1,2 @@
+# Locked fallback
+Before the first paired score, fix a secondary cutoff of 0.10 using the same frozen verifier and guards. Four of 26 training photos clear there. Only report this secondary arm if the primary 0.25 arm loses a prior blast alert, a marked reference hit, or a possible-lesion-only alert. Report all primary results regardless. No new fitting and no change to the primary model or deployment.

@@ -1,0 +1,14 @@
+# Independent Round 17 comparison plan
+
+Before any new weights or fusion outputs were scored, freeze the comparison rules below. Use the development split to choose the branch weights and calibrate the fusion rules. Do not select a mode or tune a cutoff on evaluations. Joint is the sole primary. All other new modes are diagnostics. Preserve the earlier decision files regardless of outcome.
+
+## Fixed inputs
+
+- Every deployment input uses full RGB decoding with EXIF orientation applied. No JPEG draft. Verify the new reader against the existing native predictor per photo. Recompute all 48 archived original probability triples for parity. Reuse cached screen evidence only after exact RGB equality. Verify all IDs and weight hashes.
+- Controls are A_filtered and the independent combined method. The historical reduced JPEG screen had 452 blast alerts and 115 or 113 healthy alerts. The deployment-equivalent screen has 451 blast alerts, the same set across methods, and 114 or 111 healthy alerts. Archive both comparisons by identity. Do not mix decoder results.
+- Evaluate the same 30 blast and 18 brown-spot mask pairs at 128 and 512. Reuse round 15 definitions for strict 8-connected assignment at IoU 0.50, contour F1, splits, merges and unmatched components. Small means under 32 or 512 pixels. Tiny means at most 4 or 64 respectively. Record alert stability per photo across 474 blast-labelled and 420 healthy-labelled images. A flag needs an 8-pixel connected component at 128. Record source and coverage of minimum-dimension 1024 eligibility. Use only alert logic where spatial changes are proved to preserve the decision. Cross-check full and reduced inference on all marked pairs and a fixed screen sample by source resolution.
+- Direct M_raw uses the new 512 probability map projected to the grid and cutoff 0.90. M_filtered uses the existing filtering rule with the same context. Evaluate separate, detail, learned, fusion, margin and joint with rules locked by the integration owner. No evaluation-set-dependent routing or retraining. Use the 23 previously reused external healthy-labelled photos only after writing the decision. No use of the sealed 22.
+
+## Decision
+
+The aggregate target requires fewer than 111 healthy alerts, all 451 prior native blast IDs retained and more than 34 and 26 small matches at 128 and 512. Report losses and gains against both controls, even at identical totals. The stronger identity rule protects the full union of 35 and 28 earlier small matches including all 3 and 2 tiny IDs. Engineering checks also require at most 127 unmatched native predictions, 16 native splits, 10 native merges, zero unmatched singletons, native IoU and native boundary F1 at least as high as combined. Record new merged pairs and all-size identity changes separately. The tests certify only these reused samples. A qualifying joint result is a research candidate and does not overwrite any historical files.

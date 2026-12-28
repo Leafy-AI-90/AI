@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lesion review</title><style>
+body{font:16px/1.45 system-ui;background:#f8f7f2;color:#112d2a;margin:0 auto;max-width:1600px;padding:2%}h1{font:600 36px Georgia;margin:10px 0}small{font-weight:bold;letter-spacing:.08em}button,select{background:white;padding:7px 10px;font:inherit;border:1px solid #bacbc7;border-radius:6px;cursor:pointer}button:hover{background:#d4ede4}nav{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}section{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:14px 0}article{background:#0e2926;color:white;padding:12px;border-radius:8px}h2{font-size:18px;margin:0 0 8px}canvas{width:100%;display:block;margin:4px 0 8px;aspect-ratio:1;background:#333}#summary{background:#e3efea;padding:10px;border-left:4px solid #285453}a{color:inherit}b{font-weight:650}@media(max-width:940px){section{grid-template-columns:1fr 1fr}}
+</style><main><small>RICE BLAST · 30 PHOTOS · 2 RESOLUTIONS</small><h1>Where the lesion prediction changed</h1>
+<p>Cyan outlines show all annotations. Amber shows the predictions. White edges coincide. The dashed box encloses the selected annotation. Switch between a crop and the full model input for context.</p>
+<nav><button onclick="example('PS80',2)">Large miss</button><button onclick="example('PS77',6)">Weak tiny response</button><button onclick="example('PS79',5)">Split recovered</button><button onclick="example('RB13',7)">Merged neighbors</button><button onclick="example('Blast/BLAST2_031.JPG',3)">Second merge</button><button onclick="example('PS77',22)">Zoom rescue</button><button onclick="example('PS78',32)">Zoom spans two targets</button></nav>
+<nav><select id="photo" aria-label="Photo"></select><select id="grid" aria-label="Grid"><option>512</option><option>128</option></select><select id="region" aria-label="Annotation"></select><button id="full">Full image</button></nav>
+<div id="summary"></div><section><article><h2>Reference</h2><canvas></canvas><output></output></article><article><h2>Raw A at 0.90</h2><canvas></canvas><output></output></article><article><h2>A_filtered</h2><canvas></canvas><output></output></article><article><h2>Combined</h2><canvas></canvas><output></output></article><article><h2>Combined + zoom</h2><canvas></canvas><output></output></article></section>
+<p>Combined + zoom is a retrospective diagnostic. The strict match requires a one-to-one intersection over union (IoU) of at least 0.50. The peak is A’s maximum score inside the annotation. A low peak can represent both a weak response and an annotation extending into other tissue. The image uses the model’s square geometry. Region numbers are local to the chosen grid.</p><a href="README.md">Diagnostic tables</a></main>
+<script>
+const data=__DATA__,el=id=>document.getElementById(id),photo=el('photo'),grid=el('grid'),region=el('region'),canvases=[...document.querySelectorAll('canvas')],labels=[...document.querySelectorAll('output')],keys=['gt','A_raw','A_filtered','combined','add_only'],why={miss:'Miss',hit:'Strict hit',weak:'A peak below 0.50',subthreshold:'A peak below 0.90',raw_removed:'Raw contact removed',assignment:'Assignment conflict',merge:'Touches multiple targets',split:'Split prediction',undercovered:'Undercoverage',excess:'Excess area',boundary:'Mixed boundary error'};
+let full=false,seq=0;
+for(let uid of Object.keys(data))photo.add(new Option(uid,uid));
+function choose(j=1){region.replaceChildren();let w=data[photo.value][grid.value];for(let t of w.regions)region.add(new Option('#'+t.region+' · '+why[t.A_filtered[0]],t.region));region.value=j;draw()}
+function example(id,j){photo.value=id;grid.value='512';full=false;choose(j)}
+function unpack(str,n){let raw=atob(str);return Uint8Array.from({length:n*n},(_,i)=>(raw.charCodeAt(i>>3)>>(i%8))&1)}
+function edge(a,i,n){if(!a[i])return false;let x=i%n,y=Math.floor(i/n);if(x===0||y===0||x===n-1||y===n-1)return true;for(let dx=-1;dx<=1;dx++)for(let dy=-1;dy<=1;dy++)if(!a[i+dy*n+dx])return true;return false}
+async function draw(){const q=++seq,n=+grid.value,row=data[photo.value],w=row[n],t=w.regions.find(x=>x.region===+region.value),gt=unpack(w.gt,n),im=new Image();
+im.src=row.photo;await im.decode();if(seq!==q)return;
+el('full').textContent=full?'Target crop':'Full image';el('summary').textContent=photo.value+' #'+t.region+' · '+t.size.replace('small_other','non-tiny small')+' · '+t.area+' pixels · A peak '+t.peak.toFixed(4)+' · '+t.raw+' pixels at or above 0.90';
+let [x,y,u,v]=t.box,L=full?n:Math.min(n,Math.max(n/9,(u+1-x)*1.8,(v+1-y)*1.8)),X=Math.min(n-L,Math.max(0,(u+x+1-L)/2)),Y=Math.min(n-L,Math.max(0,(v+y+1-L)/2)),scale=512/n;
+for(let [j,k] of keys.entries()){let canvas=canvases[j],ctx=canvas.getContext('2d'),m=j?unpack(w[k].mask,n):null;canvas.width=canvas.height=600;
+ctx.drawImage(im,X*scale,Y*scale,L*scale,L*scale,0,0,600,600);ctx.fillStyle='rgba(0,0,0,.20)';ctx.fillRect(0,0,600,600);
+let z=document.createElement('canvas');z.height=z.width=n;let s=z.getContext('2d'),d=s.createImageData(n,n);
+for(let i=0;i<n*n;i++){let a=edge(gt,i,n),b=j&&edge(m,i,n);if(a||b)d.data.set(a?(b?[255,255,255,255]:[79,238,255,255]):[255,185,45,255],i*4)}
+s.putImageData(d,0,0);ctx.imageSmoothingEnabled=false;ctx.drawImage(z,X,Y,L,L,0,0,600,600);ctx.setLineDash([9,7]);ctx.strokeStyle='white';ctx.lineWidth=2;ctx.strokeRect((x-X)*600/L-5,(y-Y)*600/L-5,(u+1-x)*600/L+10,(v+1-y)*600/L+10);
+if(!j){labels[j].textContent=row.role+' · '+n+' grid';continue}
+let [reason,covered,pieces,refs,iou]=t[k];labels[j].textContent=why[reason]+' · '+covered+'/'+t.area+' pixels covered · best IoU '+(+iou).toFixed(3)+' · '+pieces+' touching components · '+refs+' targets on best component'
+}}
+photo.onchange=grid.onchange=()=>choose();region.onchange=draw;el('full').onclick=()=>{full=!full;draw()};example('PS80',2);
+</script></html>

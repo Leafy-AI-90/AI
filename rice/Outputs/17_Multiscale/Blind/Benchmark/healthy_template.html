@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Three changed healthy alerts</title><style>body{max-width:1150px;margin:22px auto;padding:0 16px;font:16px/1.45 system-ui;color:#142a27;background:#faf9f4}h1{font:38px Georgia}section{display:grid;gap:10px;grid-template-columns:repeat(3,minmax(0,1fr))}canvas{display:block;width:100%;margin:8px 0;background:#19332f}a{color:inherit}</style>
+<h1>Three healthy-labelled alerts removed</h1>
+<p>The center panel highlights joint predictions in amber at the 128 decision grid. The right panel shows the extra veto output. These photos have source labels without verified lesion masks.</p>
+<a href="../README.md">Comparison</a><main></main>
+<script>
+const rows=__ROWS__;
+for(let row of rows){
+ const heading=document.createElement('h2');heading.textContent=row.id+' · '+(row.reason==='green'?'Green-dominant response':'Weak context and little warm color');
+ let panel=document.createElement('section');document.querySelector('main').append(heading,panel);
+ for(let [key,label] of [['rgb','Original input'],['before','Joint alert'],['after','After veto']]){
+  let box=document.createElement('div'),canvas=document.createElement('canvas');canvas.width=canvas.height=512;box.textContent=label;box.append(canvas);panel.append(box);
+  (async()=>{let g=canvas.getContext('2d'),im=new Image();im.src=row.rgb;await im.decode();g.drawImage(im,0,0);
+   if(key!=='rgb'){let p=new Image();p.src=row[key];await p.decode();let tmp=document.createElement('canvas');tmp.width=tmp.height=128;let t=tmp.getContext('2d');t.drawImage(p,0,0);let d=t.getImageData(0,0,128,128).data;g.fillStyle='rgba(255,165,30,.92)';for(let i=0;i<128*128;i++)if(d[i*4]>0)g.fillRect((i%128)*4,Math.floor(i/128)*4,4,4)}
+  })();
+ }
+}
+</script></html>

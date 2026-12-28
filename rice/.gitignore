@@ -1,0 +1,16 @@
+# Keep private inputs and regenerated outputs outside this archive.
+*.safetensors
+*.zip
+*.joblib
+*.png
+*.jpg
+*.npz
+*.npy
+*.bin
+*.blob
+*.csv
+*.json
+*.jsonl
+*.html
+!MANIFEST.csv
+!coverage.csv

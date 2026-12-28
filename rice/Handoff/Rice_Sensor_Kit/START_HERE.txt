@@ -1,0 +1,170 @@
+RICE LEAF SENSOR    |    PROTOTYPE KIT    |    23 DEC 2026
+All dimensions use mm. Files describe bench fixtures with removable tops.
+Use 2 bolts for repeatable assembly. These designs have no spring hinge.
+
+WHICH PARTS SHOULD I PRINT?
+
+Start with Plates/00_Check_fit.3mf. Check relevant bores and slot width.
+Choose by hardware. Each 3MF contains separate parts laid flat for slicing.
+
+01   Single LED above S1223       01_Fixed_start.3mf
+02   3 LEDs above S1223           02_Wheel_complete.3mf
+     Already printed 01?         02_Wheel_upgrade.3mf only
+03   AS7265x reflectance          03_Reflectance_start.3mf
+04   Existing TLL adapter         04_Adapter_set.3mf
+
+For direct comparison, try 01 before 02. Keep detector, mask, LED and
+sample position constant. Compare 03 and 04 separately using same board.
+
+Open Inspect_3D.html locally in your browser with WebGL enabled. Drag to
+rotate, separate layers with slider, select parts to hide or show, and
+turn wheel by 120°. Preview contains labelled PNGs. Colours identify
+parts. Print optical components in opaque matte black.
+
+STL contains individual parts in print orientation. STEP contains 4 example
+stacks for CAD editing. Avoid printing assembled STEP stacks as single
+solids. Model 04 STEP includes plug and backing only. You supply original
+Kenny adapter. All electronics, index pin and fasteners come separately.
+
+PRINT AND FIT
+
+Use 100% scale. Start with matte black PLA or PETG, 0.4 mm nozzle,
+0.12 to 0.16 mm layers and 100% infill for optical parts. Use 0.10 mm
+layers for 1.5 mm masks if available. Inspect slicer preview for open
+slits. Check first layer spread, flange recess, peg and slot dimensions.
+Plates contain geometry only. Choose printer and material in your slicer.
+Keep separate objects when prompted. Largest plate spans 164 × 127.42
+or 137 × 154 depending on layout. Rearrange if bed margins require it.
+
+Fit checks
+1. Read Bore_comb from notched end. Diameters run 5.2, 5.4, 8.45, 8.7
+   and 10.0. Test LED body, sleeve barrel, detector cap and detector
+   flange respectively. Compare flange diameter away from radial tab.
+   Keep glass clear. Never force sensor through gauge.
+2. Use Sleeve_52 for 5.2 bore or Sleeve_54 for 5.4 bore if needed.
+   Standard plates include 3 copies of Sleeve_52. Substitute 54 manually
+   if required. LED shoulder must rest on flange. Check for wobble.
+3. Bore_ring tests 24.5 pilot against plain end of Kenny's adapter.
+4. Pitch_check_only tests spacing from Lopin holder. Compare centres
+   against actual board. This gauge has 2.9 holes for visual checks.
+   Model 03 uses independent frame bolts and needs no PCB hole pattern.
+
+01 AND 02    |    SHARED TRANSMISSION STACK
+
+Hardware for each stack
+2 × M3 bolts, 2 × nuts, optional washers. Start with M3 × 25 for 5 mm
+setting or wheel. Use M3 × 30 for 8 mm head. Check thread engagement.
+S1223 in TO 5 package, 5 mm LEDs, thin opaque tape for light sealing.
+For 02 add 1 removable 3 mm pin with head, about 10 mm under head.
+
+Build from bottom upwards
+1. Feed both detector leads through 7.2 opening in Lead_keeper. Support
+   flange on keeper with window facing up. Place Detector_stage over it.
+   Turn tab towards relief in underside. Mask recess faces up. Detector
+   cap fits 8.7 bore. Flange fits 10.0 recess. Confirm glass clearance
+   before tightening. Keep leads clear of bench and support both ends.
+2. Seat 14 × 14 × 1.5 mask flush, clipped corners together. Side notches
+   identify 1, 1.5, 2 and 3 wide slots by counts 1, 2, 3 and 4. Slot
+   length stays 2 along sample direction. Blank has 0 notches.
+3. Centre sample over slot along groove, perpendicular to line through
+   both bolts. Inspect coverage before placing head. Nominal groove
+   measures 12 wide × 0.4 deep. Use paper edge guides outside window for
+   narrow strips. Secure ends gently outside housing if sample moves.
+   Use edge spacers for thicker samples. Avoid compressing tissue.
+4. Fit fixed head or wheel deck with groove down. Install bolts from
+   above and nuts below keeper. Tighten evenly by hand. Loosen both
+   bolts before lifting top to reposition sample.
+5. Seat LED in sleeve from wide end, lens pointing down. Push barrel into
+   head until flange lands flat. Retain loose parts with removable tape
+   around outer edge. Keep wiring clear and support leads independently.
+
+01   Fixed head
+Swap complete sleeves vertically. Use 01_Other_heights for 3 and 8 mm
+options. Head names assume 8.5 from LED shoulder to lens tip. Measure
+your LEDs separately. Lens distance to stage equals head thickness plus
+2 flange thickness minus measured shoulder to tip length. Subtract sample
+height for distance to sample surface. Head thicknesses are 9.5, 11.5
+and 14.5. S1223 nominal cap top sits 2.0 below stage when flange rests
+on keeper. Glass position and actual layer heights affect clearance.
+
+02   Indexed wheel
+Lower 6 mm rotor peg into central deck pivot. Rotor rests on deck.
+Fit 3 sleeves. Small 1, 2 or 3 dot marks identify positions. Use short
+front edge nearest optical port as reference. With rotor flat, insert
+pin through matching 3.45 hole to right of active port into deck. Only
+1 index hole matches deck at each setting. Remove pin before each turn.
+Rotate by 120°, reinsert pin and confirm full seating. Hold assembly
+upright. Gravity retains rotor. Leave slack and reverse direction to
+unwind cables. Use only selected LED. Deck plus rotor measures 11.5.
+Rotor needs 6 mm sleeve barrels or shorter to clear deck while turning.
+
+03   REFLECTANCE FRAME
+
+Use 2 × M3 × 16 bolts and nuts through outer round holes. Stack Black_back,
+selected gate groove down, then frame. Position board face down over
+22 × 24 clear field. Hold PCB edges with removable insulating tape. Mark
+position. Keep connectors, chips and components clear of frame. If board
+lacks bare supporting edges or rocks, adjust frame opening in source
+before use. Shield exposed sides with opaque material.
+
+Start with Gate_Open (22 × 24) and Frame_Start (3.4). Compare Gate_Wide
+(8 × 14), Gate_Medium (3 × 8) and Gate_Narrow (1.5 × 2). Gate_Dark,
+Frame_Low (2.4), Frame_High (5.4) and 1.0 shim sit in options plate.
+Check each emitter and sensor on white card before drawing conclusions.
+Narrow gates can block onboard LEDs or some of 3 separate apertures.
+Record usable channels separately. Avoid assuming all 18 see same spot.
+
+Distance from optical face to sample equals 1.6 gate thickness plus frame
+height plus shims minus chip projection below PCB minus sample height.
+Example only. For 2.4 projection and 0.2 sample, Start gives 2.4 mm.
+Measure first. Select frame and shims to approach 2, 3 or 5 mm.
+
+04   TLL ADAPTER
+
+Slide pilot into plain end opposite rails. Keep flange outside. Rim notch
+points across slot width. Rotate until 2 mm slot axis follows sample.
+Plug_10, 15 and 20 have widths 1, 1.5 and 2. Plug_Wide uses 8 × 14.
+Use Plug_Blank for leakage. Secure loose pilot with opaque tape outside.
+Position sample on Flat_back. Lower adapter gently and hold manually.
+Check contact pressure. Original adapter keeps its long optical path.
+Insert restricts view and can reduce signal. It provides no focusing.
+
+BENCH COMPARISON
+
+Use same opaque, white and uniform coloured cards, same light settings
+and same detector within each comparison. Check actual mask widths.
+Try 1 mm slot first on 1.8 to 2.49 wide strips, 1.5 on 2.5 to 2.99,
+2 on 3 or wider, and 3 on 4 or wider. Check both edges cover opening.
+These starting choices assume centred strips. Measure actual width.
+
+Record dark, blank, reference and 5 independent repositionings in
+bench_log.csv. Use same gain and exposure, avoid saturation, and check
+opacity separately at each wavelength. For transmission use empty path
+as reference. For reflectance use white card. Record raw readings.
+Use common dark offset for blocked and reference readings. Compare
+100 × abs(blank minus dark) / abs(reference minus dark) with 1% target.
+Use 100 × sample standard deviation / absolute mean of 5 corrected
+readings for variation. Aim below 5%. Skip ratios near zero signal.
+Compare 01 and 02 on repeatability and time per complete LED change.
+Compare 03 and 04 on leakage and usable channels at same gate size.
+Physical tests determine which design works best.
+
+MEASUREMENTS AND LIMITS
+
+Lopin_as7265x_bottom.stl, circles at Z 24. Centres X 10.52 and 30.48,
+Y 5.24 and 40.96. Pitch 19.96 × 35.72. 3 bores measure 2.8, 1 measures
+2.4. Earlier 19.9 × 35.4 estimate differs. Physical PCB remains unverified.
+KennyLau_CylinderAdapter.stl, circle at Z 0. Diameter 25.005, centre
+(0.148, 0.500). Pilot has about 0.5 total diametral clearance before print.
+Hamamatsu S1223, page 3, drawing 1. Nominal cap 8.1, flange 9.1, height
+4.1. Glass can protrude 0.2. Check actual tab, cap and glass before use.
+https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/99_SALES_LIBRARY/ssd/s1223_series_kpin1050e.pdf
+
+Checks cover CAD solids, mesh edges, print layout, STEP reimport and
+printed component intersections in example positions. Electronics, print
+shrinkage, optical response, light leakage and retention need bench tests.
+
+To regenerate, run Source/build.py with Python 3.12 and CadQuery 2.7.0 in
+fresh folder. Run Source/check.py there with lib3mf 2.5.0. Source includes
+optional reference measurement script. Viewer and PNGs depict supplied
+revision only. Regenerating CAD leaves those previews unchanged.

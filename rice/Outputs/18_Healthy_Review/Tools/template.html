@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>Healthy rice · Photo review</title><style>__STYLE__</style></head>
+<body>
+<header>
+ <div class="brand"><svg viewBox="0 0 36 36" width="40" height="40" aria-hidden="true"><rect width="36" height="36" rx="10" fill="#165644"/><g stroke="#f2f6e8" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="1.6"><path d="M13 28Q15 17 24 8M18 22C27 21 28 12 28 7Q12 9 12 21M12 23Q5 18 7 12Q12 13 14 16"/></g></svg><div><div class="eyebrow">LEAFY AI &nbsp; / &nbsp; RICE BLAST</div><h1>Healthy rice review</h1></div></div>
+ <div class="progress"><div id="progressText"></div><progress id="progress" value="0" max="1"></progress></div>
+ <div class="actions"><button id="guide">Guide</button><button id="importBtn">Import</button><button class="solid" id="exportBtn">Export decisions</button></div>
+</header>
+<div id="warning" role="alert" hidden></div>
+<div class="body">
+<aside>
+ <div class="listHead"><h2>Photos <span class="count" id="count"></span></h2><button id="clear" class="link">Reset filters</button></div>
+ <input type="search" id="search" placeholder="Search ID, source or notes" aria-label="Search photos">
+ <select id="source" aria-label="Dataset"><option value="">All sources</option></select>
+ <select id="state" aria-label="Decision filter"><option value="">All decisions</option><option>Pending</option><option>Approved</option><option>Rejected</option><option>Hold</option><option value="leaf">Leaf only</option><optgroup label="Audit notes"><option value="prior">Prior image similarity</option><option value="similar">Similar framing</option><option value="exposure">Check exposure</option><option value="attention">All audit flags</option></optgroup></select>
+ <div class="switch"><button id="single" aria-pressed="true">Review</button><button id="grid" aria-pressed="false">Contact sheet</button></div>
+ <div id="list" aria-label="Photo list"></div>
+ <div id="pageBtns"><button id="backPage" aria-label="Previous page">‹</button><span id="pg"></span><button id="nextPage" aria-label="Next page">›</button></div>
+</aside>
+<main>
+ <div id="empty" hidden><h2>No matching photos</h2><p>Change the filters to see more.</p><button id="clearEmpty">Show all photos</button></div>
+ <section id="contact" hidden><div class="bar"><h2>Contact sheet</h2><span id="range"></span><button id="return">Back to review</button></div><div id="tiles"></div></section>
+ <section id="one">
+  <div id="inspect">
+   <div class="bar"><strong id="name"></strong><span class="pill" id="badge"></span><span class="push"></span><a id="original" target="_blank" rel="noopener noreferrer">Open original ↗</a></div>
+   <div id="stage">
+    <img id="photo" draggable="false" alt="">
+    <div id="loadError" hidden>Preview unavailable. Check the original file.</div>
+    <div class="zoomer"><button id="minus" aria-label="Zoom out">−</button><button id="fit">Fit</button><button id="plus" aria-label="Zoom in">+</button><button id="expand" aria-label="Toggle large view">Expand</button></div>
+   </div>
+   <div class="bar bottom"><button id="prev">← Previous</button><span id="pos"></span><button id="next">Next →</button></div>
+  </div>
+  <div class="panel">
+   <div class="step">PHOTO DECISION</div>
+   <h2>Healthy rice candidate?</h2>
+   <p>Approve a clear, credible healthy rice photo. Hold uncertain cases. No leaf outlines are implied.</p>
+   <p id="attention" style="background:#fff1d2;color:#805014;padding:8px;border-radius:6px" hidden></p>
+   <div id="choices">
+    <button data-status="Approved" class="approve">Approve <kbd>A</kbd></button>
+    <button data-status="Rejected" class="reject">Reject <kbd>R</kbd></button>
+    <button data-status="Hold" class="hold">Hold <kbd>H</kbd></button>
+    <button data-status="leaf" class="hold" title="Hold for future leaf outlines only">Leaf only <kbd>L</kbd></button>
+   </div>
+   <div class="row"><small id="statusInfo"></small><button class="link" id="resetDecision">Undo decision</button></div>
+   <label for="notes">Your notes</label><textarea id="notes" rows="2" placeholder="Glare, spots, mixed leaves…"></textarea>
+   <label class="check"><input type="checkbox" id="advance"> Advance after deciding</label>
+   <hr><div class="step">PHOTO DETAILS</div>
+   <h3 id="dataset"></h3><div id="dimensions"></div>
+   <dl><dt>Source label</dt><dd id="label"></dd><dt>License</dt><dd id="license"></dd></dl>
+   <p id="sourceNotes"></p>
+   <a id="url" target="_blank" rel="noopener noreferrer">Dataset and credits ↗</a>
+   <details><summary>File and SHA-256</summary><code id="file"></code><code id="sha"></code></details>
+  </div>
+ </section>
+</main>
+</div>
+<footer><div id="counts"></div><span class="push"></span><span id="save" role="status"></span><button id="shortcuts" class="link">Keyboard help</button></footer>
+<dialog id="modal"><div class="row"><h2 id="dialogTitle"></h2><button id="close" aria-label="Close">Close</button></div>
+ <section id="how" hidden><h3>Review scope</h3>
+ <p>Use the original photograph to check for lesions, damage, confusing background objects and uncertain crop identity. Source labels are unverified. Approve only a healthy candidate. Reject an unsuitable image. Hold anything uncertain.</p>
+ <p><b>Leaf only</b> records a Hold for possible future outline annotation. It does not approve the image as healthy. No decision creates a pixel mask or starts training.</p>
+ <h3>Controls</h3><p>← and → move through the filtered list. A approves, R rejects, H holds, L marks leaf only and U restores pending. Use + or − to zoom, 0 to fit, and F to expand. Drag to pan or use the mouse wheel to zoom. Escape leaves expanded view.</p>
+ <p>Notes are kept if a decision changes. Local progress belongs to this browser. Export a JSON copy before moving the folder or switching browsers.</p></section>
+ <section id="send" hidden><p>Save all photos, including pending ones. JSON is the exact backup for import. CSV is a spreadsheet copy.</p>
+ <div class="actions"><button id="json" class="solid">Download JSON</button><button id="csv">Download CSV</button></div>
+ <details><summary>Manual backup if downloads are blocked</summary><textarea readonly id="backup" rows="5" aria-label="JSON backup"></textarea><button id="copy">Select JSON</button></details></section>
+ <section id="receive" hidden><p>Restore a JSON export from this exact batch. Import validates every photo and replaces this browser’s decisions only after confirmation.</p>
+ <input type="file" id="upload" accept=".json,application/json" aria-label="Choose JSON"><textarea id="paste" placeholder="Or paste backup JSON here" rows="4"></textarea><button id="checkData">Check pasted JSON</button><p id="importSummary" role="status"></p><button id="commit" disabled class="solid">Replace decisions</button></section>
+</dialog>
+<script>const batch=__PAYLOAD__;</script><script>__SCRIPT__</script>
+</body></html>

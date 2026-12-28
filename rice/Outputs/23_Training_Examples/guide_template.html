@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; base-uri 'none'">
+<title>Leafy AI · Rice leaf training examples</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.45 "Segoe UI",system-ui,sans-serif;background:#f6f8f4;color:#14382d}
+main,.intro,.keys{width:min(900px,100% - 32px);margin:auto}
+h1,h2,p,figure{margin:0}
+h1{font-size:clamp(27px,5vw,40px);line-height:1.2;margin:22px 0 10px;letter-spacing:-.025em}
+h2{font-size:clamp(19px,3vw,24px);line-height:1.24}
+header,nav,.keys{display:flex;gap:6px 18px;align-items:center;flex-wrap:wrap}
+header{justify-content:space-between}
+a{color:#14604a;text-underline-offset:3px}
+a:focus-visible{outline:3px solid #2c79c2;outline-offset:3px}
+nav,small,figcaption{font-size:15px;color:#516960}
+aside{position:sticky;top:0;background:#f6f8f4;border-bottom:1px solid #cbdad1;z-index:1;padding:14px 0}
+.keys strong{display:flex;align-items:center;gap:8px}
+.keys p{color:#416053;font-size:16px}
+.keys strong:before{content:"";display:inline-block;height:14px;width:14px;border:4px solid #ed1762;border-radius:50%}
+.keys strong+strong:before{border-color:#009ab8;border-radius:0;width:18px}
+article{margin:20px 0;padding:18px;background:white;border:1px solid #d5e0d8;border-radius:14px;break-inside:avoid;scroll-margin-top:95px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:10px 0}
+figcaption{margin-bottom:4px;font-weight:600}
+img{display:block;width:100%;height:auto;border-radius:6px}
+figure a{display:block;cursor:zoom-in}
+nav{margin-top:12px}
+footer{padding:2px 0 36px}
+footer p{margin:8px 0}
+@media(max-width:600px){body{font-size:16px}article{padding:12px;margin:12px 0}.pair{gap:6px}.keys p,small,figcaption,nav{font-size:14px}aside{padding:9px 0}.keys,nav{column-gap:12px}main,.intro,.keys{width:calc(100% - 20px)}}
+@media print{aside{position:static}nav{display:none}article{padding:8px}body{font-size:14px}}
+</style>
+</head>
+<body>
+<div class="intro">
+<h1>Lesion and clear tissue</h1>
+<p>Each pair shows the same rice leaf twice. The right side adds the labels used in training. Open either image to see it larger.</p>
+</div>
+<aside><div class="keys"><strong>Lesion</strong><strong>No lesion</strong><p>Unmarked areas have no label.</p></div></aside>
+<main>
+<!--PAIRS-->
+<footer>
+<h2>How to read these labels</h2>
+<p>Pink follows an approved lesion outline. Cyan marks only the patch used as clear tissue. The shape of the cyan patch comes from how that sample was selected. The rest of the photo did not count toward either label.</p>
+<p>These six examples come from the reviewed training set for model A. The labels describe visible marks and cannot confirm a disease. In the separate alert review, pink shows a model prediction. If the mark is hard to judge, choose <b>Unsure</b>.</p>
+<nav><a href="Training.png">Comparison sheet</a><a href="manifest.csv">Example records</a><a href="../09_Reviewed/approved.csv">Approvals</a><a href="../09_Reviewed/Training/res512/training.csv">Training list</a><a href="../09_Reviewed/Training/res512/exposures.csv">Training log</a></nav>
+</footer>
+</main>
+</body></html>

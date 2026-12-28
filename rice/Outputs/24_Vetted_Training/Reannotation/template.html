@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leafy | Boundary review</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1370px;padding:16px 3%;background:#f4f6f2;color:#152f2b;font:15px/1.45 system-ui,sans-serif}
+header,nav,.line{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+header{justify-content:space-between;padding:0 0 14px;border-bottom:1px solid #ccd9d2}
+h1,h2,h3,p{margin:0}h1{font-size:21px}h2{font-size:23px}h3{font-size:16px}
+button,a,select{cursor:pointer;font:inherit;font-weight:550;color:#145e52}
+button,select{padding:8px 12px;border-radius:7px;border:1px solid #bdcec5;background:white}button:hover{background:#e1ece7}
+button:disabled{opacity:.48;cursor:default}a{text-underline-offset:3px}button.main{background:#115c4c;color:white}button.main:hover{background:#17483f}
+:focus-visible{outline:3px solid #af561f;outline-offset:2px}
+main{display:grid;grid-template-columns:1.35fr 1fr;gap:24px;margin:16px auto 26px}
+#stage{background:#112f29;display:grid;align-content:center;justify-items:center;border-radius:12px;padding:10px;gap:10px;color:white}
+canvas{width:min(100%,66vh);aspect-ratio:1;height:auto;cursor:crosshair;touch-action:manipulation}
+aside{display:grid;gap:12px;align-content:start}
+label,small,#save{font-size:13px;color:#49605a}#status,.tag{font-weight:650;color:#90501b}
+.block{display:grid;gap:9px;background:white;border-radius:10px;padding:14px;border:1px solid #dae3de}
+#message{color:#903520;font-weight:600;margin:6px 0}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(176px,1fr));gap:12px;margin:14px 0}
+article{padding:9px;border:1px solid #d1ddd5;border-radius:10px;background:white}
+article button{padding:0;text-align:left;width:100%;border:0}article img{width:100%;aspect-ratio:1;display:block;object-fit:contain;border-radius:6px;margin-bottom:6px}
+article .line{font-size:13px}article.active{outline:2px solid #166e5b}
+[hidden]{display:none!important}#progress{font-variant-numeric:tabular-nums}
+@media(max-width:800px){main{grid-template-columns:1fr;gap:14px}#grid{grid-template-columns:repeat(auto-fill,minmax(146px,1fr))}}
+</style>
+<header>
+<div><h1>Leafy / Boundary review</h1><div id="progress"></div></div>
+<nav><a href="#gallery">All regions</a><button id="pending">Next pending</button><button class="main" id="download">Export JSON</button><button id="import">Import</button><input type="file" accept=".json" hidden id="picker"></nav>
+</header>
+<div id="message" role="alert"></div>
+<main>
+<section id="stage">
+<canvas id="canvas" width="1100" height="1100" aria-label="Clean crop. Click points around the visible lesion."></canvas>
+<div class="line"><button id="outline" aria-pressed="true">Hide alert</button><span>Pink locates the alert. Cyan marks your tracing.</span></div>
+</section>
+<aside>
+<nav><button id="prev">Back</button><span id="position"></span><button id="next">Next</button><span id="save" role="status"></span></nav>
+<div><h2 id="title"></h2><p id="previous"></p><div class="line" id="links"></div></div>
+<div class="block">
+<h3>Trace only the visible mark</h3>
+<p>Click around its boundary, then close the polygon. Repeat for separate marks in this alert. Hide the alert to check your work.</p>
+<div class="line"><button id="close">Close polygon</button><button id="undo">Undo</button><button id="clear">Clear region</button></div>
+<div class="line"><button class="main" id="finish">Save boundaries</button><button id="none">No lesion</button><button id="unsure">Unsure</button></div>
+<p id="status" role="status"></p>
+</div>
+<div><h3>Other queued regions in this photo</h3><div class="line" id="siblings"></div></div>
+<p>The alert only locates the review area. No boundaries are filled automatically. If the mark extends beyond the crop, choose Unsure. Each answer applies only to this region.</p>
+<small>Drafts and answers stay in this browser when local storage is available. Export JSON before leaving. Import restores your saved work.</small>
+</aside>
+</main>
+<section id="gallery">
+<div class="line"><h2>Reannotation list</h2><select id="filter" aria-label="Filter regions"><option value="all">All 92 regions</option><option value="hold">8 originally unsure</option><option value="reject_fp">84 possible lesions</option><option value="pending">Pending and drafts</option><option value="finished">Answered</option></select><span id="shown"></span></div>
+<p>70 photos. The eight unsure cases appear first. Select a crop to annotate it or revisit an answer.</p>
+<nav><a href="regions.csv">Region list</a><a href="photos.csv">Photo list</a><a href="../Decisions/Leafy_FP_c8640083b1.json">Original decisions</a><a href="../Decisions/regions.csv">All 194 decisions</a></nav>
+<div id="grid"></div>
+</section>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), data=JSON.parse($('data').textContent), rows=data.rows;
+const schema='leafy-boundaries/v1', key=schema+'_'+data.dataset+'_'+data.review;
+const coords='EXIF-oriented original image pixels, origin top left, x right, y down';
+const blank=()=>({status:'pending',polygons:[],draft:[]});
+const labels={pending:'Pending',traced:'Boundaries saved',no_lesion:'No lesion',unsure:'Unsure'};
+let states=rows.map(blank), historyByRow=rows.map(()=>[]), index=0, showAlert=true, loaded=null, safe=true;
+const canvas=$('canvas'),ctx=canvas.getContext('2d'), cards=[];
+const copy=value=>JSON.parse(JSON.stringify(value));
+function identity(r){return {image_id:r.image_id,region_id:r.region_id,image_sha256:r.image_sha256,mask_sha256:r.mask_sha256,width:r.width,height:r.height,decision:r.decision}}
+function snapshot(){
+ return {schema,dataset:data.dataset,review_sha256:data.review,coordinates:coords,exported_at:new Date().toISOString(),
+ regions:rows.map((r,i)=>({...identity(r),...states[i]}))};
+}
+function area(points){
+ let sum=0;
+ points.forEach(([x,y],i)=>{const [u,v]=points[(i+1)%points.length];sum+=x*v-y*u});
+ return Math.abs(sum)/2;
+}
+function validate(file){
+ const fail=()=>{throw Error('Invalid backup. Check dataset, region IDs, image hashes and polygon coordinates.')};
+ if(!file||file.schema!==schema||file.dataset!==data.dataset||file.review_sha256!==data.review||file.coordinates!==coords||!Array.isArray(file.regions)||file.regions.length!==rows.length)fail();
+ const map=new Map(file.regions.map(q=>[q.region_id,q]));
+ return rows.map(r=>{
+  const q=map.get(r.region_id);
+  if(!q||Object.entries(identity(r)).some(([k,v])=>q[k]!==v))fail();
+  const {status,polygons,draft}=q;
+  const points=p=>Array.isArray(p)&&p.every(t=>Array.isArray(t)&&t.length===2&&t.every(Number.isFinite)&&t[0]>=r.crop_x&&t[0]<=r.crop_x+r.crop_size&&t[1]>=r.crop_y&&t[1]<=r.crop_y+r.crop_size);
+  if(typeof status!=='string'||!Object.hasOwn(labels,status)||!Array.isArray(polygons)||!polygons.every(p=>points(p)&&p.length>=3&&area(p)>0)||!points(draft))fail();
+  if((status!=='pending'&&draft.length)||(status==='traced'&&!polygons.length)||(['no_lesion','unsure'].includes(status)&&polygons.length))fail();
+  return {status,polygons,draft};
+ });
+}
+function save(){
+ try{
+  if(!safe)throw Error();
+  localStorage.setItem(key,JSON.stringify(snapshot()));$('save').textContent='Saved locally';
+ }catch{$('save').textContent='Local save unavailable. Export JSON.'}
+}
+try{
+ const cached=localStorage.getItem(key);
+ if(cached){states=validate(JSON.parse(cached));$('save').textContent='Restored local work'}
+}catch{safe=false;$('message').textContent='Cannot read local work. Export JSON to preserve changes.'}
+function link(parent,label,href){
+ const a=document.createElement('a');a.href=href;a.textContent=label;a.target='_blank';a.rel='noopener';parent.append(a);
+}
+function links(parent,r){
+ link(parent,'Crop',r.clean_crop);link(parent,'Original',r.original);link(parent,'Trigger',r.trigger_sheet);
+}
+function describe(s){return s.status==='pending'&&(s.draft.length||s.polygons.length)?'Draft':labels[s.status]}
+function draw(){
+ const r=rows[index],s=states[index],size=canvas.width;
+ ctx.clearRect(0,0,size,size);
+ if(!loaded)return;
+ ctx.drawImage(loaded,0,0,size,size);
+ const x=v=>(v-r.crop_x)*size/r.crop_size,y=v=>(v-r.crop_y)*size/r.crop_size;
+ ctx.lineJoin='round';ctx.lineCap='round';
+ if(showAlert){
+  ctx.beginPath();
+  for(const [a,b,c,d] of r.edge){ctx.moveTo(x(a*r.width/128),y(b*r.height/128));ctx.lineTo(x(c*r.width/128),y(d*r.height/128))}
+  ctx.lineWidth=6;ctx.strokeStyle='#35102dbb';ctx.stroke();ctx.lineWidth=3;ctx.strokeStyle='#ff5594';ctx.stroke();
+ }
+ function path(points,closed){
+  if(!points.length)return;
+  ctx.beginPath();points.forEach(([a,b],i)=>i?ctx.lineTo(x(a),y(b)):ctx.moveTo(x(a),y(b)));
+  if(closed){ctx.closePath();ctx.fillStyle='#00f2ff25';ctx.fill()}
+  ctx.lineWidth=7;ctx.strokeStyle='#0a2939';ctx.stroke();ctx.lineWidth=4;ctx.strokeStyle='#4affff';ctx.stroke();
+  for(const [a,b] of points){ctx.beginPath();ctx.arc(x(a),y(b),6,0,Math.PI*2);ctx.fillStyle='#4affff';ctx.fill()}
+ }
+ s.polygons.forEach(p=>path(p,true));path(s.draft,false);
+}
+function update(){
+ const r=rows[index],s=states[index],pending=states.filter(q=>q.status==='pending').length;
+ $('progress').textContent=(rows.length-pending)+' / '+rows.length+' answered · '+pending+' pending';
+ $('pending').disabled=!pending;$('prev').disabled=!index;$('next').disabled=index===rows.length-1;
+ $('position').textContent=(index+1)+' / '+rows.length;
+ $('title').textContent=r.region_id;$('previous').textContent='Original answer · '+r.review;
+ $('close').disabled=s.draft.length<3||area(s.draft)===0;
+ $('finish').disabled=!s.polygons.length||!!s.draft.length||s.status==='traced';
+ $('clear').disabled=describe(s)==='Pending';$('undo').disabled=!historyByRow[index].length;
+ $('outline').textContent=showAlert?'Hide alert':'Show alert';$('outline').setAttribute('aria-pressed',String(showAlert));
+ $('status').textContent=describe(s)+' · '+s.polygons.length+' closed · '+s.draft.length+' open points';
+ const sib=$('siblings');sib.replaceChildren();
+ const filter=$('filter').value;let shown=0;
+ rows.forEach((q,i)=>{
+  const {card,badge}=cards[i],state=states[i];
+  badge.textContent=describe(state);card.classList.toggle('active',i===index);
+  card.hidden=!(filter==='all'||filter===q.decision||(filter==='pending'&&state.status==='pending')||(filter==='finished'&&state.status!=='pending'));
+  if(!card.hidden)shown++;
+  if(i!==index&&q.image_id===r.image_id){
+   const b=document.createElement('button');b.textContent=q.region_id.split('-')[1]+' · '+describe(state);b.onclick=()=>select(i);sib.append(b);
+  }
+ });
+ if(!sib.childElementCount)sib.textContent='None';
+ $('shown').textContent=shown+' shown';draw();
+}
+function select(i,scroll=true){
+ if(i<0||i>=rows.length)return;
+ index=i;loaded=null;$('message').textContent='';
+ const r=rows[i],im=new Image();
+ $('links').replaceChildren();links($('links'),r);link($('links'),'Mask',r.trigger_mask);
+ im.onload=()=>{if(index===i){loaded=im;draw()}};
+ im.onerror=()=>{if(index===i)$('message').textContent='Cannot load crop. Keep the Crops folder beside this page.'};
+ im.src=r.clean_crop;
+ update();
+ if(scroll){try{history.replaceState(null,'','#'+r.region_id)}catch{}window.scrollTo(0,0)}
+}
+function edit(next){
+ const stack=historyByRow[index];stack.push(copy(states[index]));if(stack.length>150)stack.shift();
+ states[index]=next;save();update();
+}
+canvas.onclick=e=>{
+ if(!loaded)return;
+ const box=canvas.getBoundingClientRect(),r=rows[index],s=copy(states[index]);
+ const coord=(v,d,offset)=>offset+Math.round(Math.max(0,Math.min(1,v/d))*r.crop_size*100)/100;
+ const pt=[coord(e.clientX-box.left,box.width,r.crop_x),coord(e.clientY-box.top,box.height,r.crop_y)];
+ if(s.draft.length&&s.draft.at(-1).every((n,j)=>n===pt[j]))return;
+ s.status='pending';s.draft.push(pt);edit(s);
+};
+$('close').onclick=()=>{
+ if($('close').disabled)return;
+ const s=copy(states[index]);s.polygons.push(s.draft);s.draft=[];edit(s);
+};
+$('finish').onclick=()=>{if(!$('finish').disabled)edit({...states[index],status:'traced'})};
+$('undo').onclick=()=>{const s=historyByRow[index].pop();if(s){states[index]=s;save();update()}};
+for(const [id,status] of [['clear','pending'],['none','no_lesion'],['unsure','unsure']]){
+ $(id).onclick=()=>{
+  const s=states[index];
+  if((s.draft.length||s.polygons.length)&&!confirm('Remove all tracing for this region?'))return;
+  edit({...blank(),status});
+ };
+}
+$('outline').onclick=()=>{showAlert=!showAlert;update()};
+$('prev').onclick=()=>select(index-1);$('next').onclick=()=>select(index+1);
+$('pending').onclick=()=>{for(let j=1;j<=rows.length;j++){const i=(index+j)%rows.length;if(states[i].status==='pending'){select(i);break}}};
+$('filter').onchange=update;
+$('download').onclick=()=>{
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(snapshot(),null,2)],{type:'application/json'}));
+ a.download='Leafy_Boundaries_'+data.review.slice(0,10)+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000);
+};
+$('import').onclick=()=>$('picker').click();
+$('picker').onchange=async function(){
+ const file=this.files[0];this.value='';if(!file)return;
+ try{
+  const parsed=validate(JSON.parse(await file.text()));
+  if(!confirm('Replace the current 92 entries with this backup?'))return;
+  states=parsed;historyByRow=rows.map(()=>[]);safe=true;save();select(Math.max(0,states.findIndex(s=>s.status==='pending')));
+ }catch{$('message').textContent='Invalid backup. Your existing work is unchanged.'}
+};
+rows.forEach((r,i)=>{
+ const card=document.createElement('article'),b=document.createElement('button'),img=document.createElement('img'),line=document.createElement('div'),prev=document.createElement('div'),badge=document.createElement('div');
+ img.loading='lazy';img.src=r.clean_crop;img.alt='Clean crop '+r.region_id;b.append(img,r.region_id);b.onclick=()=>select(i);
+ prev.textContent=r.review;badge.className='tag';line.className='line';links(line,r);
+ card.append(b,prev,badge,line);$('grid').append(card);cards.push({card,badge});
+});
+function fromHash(){
+ const i=rows.findIndex(r=>r.region_id===location.hash.slice(1));
+ if(i>=0)select(i,false);else if(!loaded)select(Math.max(0,states.findIndex(q=>q.status==='pending')),false);
+}
+window.addEventListener('hashchange',fromHash);fromHash();
+</script>
+</html>
