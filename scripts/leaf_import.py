@@ -10,7 +10,22 @@ from pathlib import Path
 from PIL import Image
 from shapely.geometry import Polygon
 
-FIELDS = ["photo_id", "source_dataset", "rotation_applied", "spot_number", "polygon", "n_vertices", "width_px", "height_px", "edge_cut", "lesion_type", "confidence", "note", "corrected_at_selfcheck", "species"]
+FIELDS = [
+    "photo_id",
+    "source_dataset",
+    "rotation_applied",
+    "spot_number",
+    "polygon",
+    "n_vertices",
+    "width_px",
+    "height_px",
+    "edge_cut",
+    "lesion_type",
+    "confidence",
+    "note",
+    "corrected_at_selfcheck",
+    "species",
+]
 OUT = Path("leaf")
 
 

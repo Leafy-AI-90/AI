@@ -1,8 +1,9 @@
 """Micro scores with source stratified group bootstrap and paired ablation."""
 
 import csv
-from pathlib import Path
 from collections import defaultdict
+from pathlib import Path
+
 import numpy as np
 
 
