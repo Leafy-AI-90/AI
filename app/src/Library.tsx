@@ -13,10 +13,16 @@ import {
 import { Image } from "expo-image";
 import Slider from "@react-native-community/slider";
 import { type Scan } from "./csv";
-import { point, selectLeaf, type Selection } from "./segmentation";
+import {
+  point,
+  selectLeaf,
+  SelectionError,
+  type Prompt,
+  type Selection,
+} from "./segmentation";
 import { File, Paths } from "expo-file-system";
 import { type Models, type Job, infer, Cancelled } from "./model";
-import { photoFile, history, exportHistory } from "./history";
+import { inspectLegacy, photoFile, history, exportHistory } from "./history";
 import {
   Button,
   Header,
@@ -118,7 +124,16 @@ export function History({
                 s.card,
                 { padding: 10, borderRadius: 20, opacity: pressed ? 0.68 : 1 },
               ]}
-              onPress={() => select(r)}
+              onPress={() =>
+                inspectLegacy(r)
+                  .then(select)
+                  .catch(() =>
+                    Alert.alert(
+                      "Unable to check this photo",
+                      "Choose the original photo again.",
+                    ),
+                  )
+              }
             >
               <Image
                 source={photoFile(r.thumb).uri}
@@ -203,9 +218,15 @@ export function Result({
   >(null);
   const [status, setStatus] = useState("");
   const task = React.useRef<Job | null>(null);
-  const view = React.useRef({ width: 0, height: 0 });
+  const [view, setView] = useState({ width: 0, height: 0 });
+  const scale = Math.min(view.width / r.width, view.height / r.height);
   const ready = !!model.leaf && !!model.lesion;
-  const selectable = !!model.leaf && !r.mask;
+  const selectable = !!model.leaf && !r.mask && !r.warning;
+  const [showLeaf, setShowLeaf] = useState(true);
+  const [points, setPoints] = useState<Prompt[]>([]);
+  const [mode, setMode] = useState<"new" | "include" | "exclude">("new");
+  const correctable = model.leaf?.meta.instances || model.leaf?.meta.multiClick;
+
   useEffect(
     () => () => {
       if (task.current) task.current.cancelled = true;
@@ -223,15 +244,21 @@ export function Result({
   );
   async function choose(x: number, y: number) {
     if (!model.leaf || task.current) return;
-    const tap = point(
-      x,
-      y,
-      view.current.width,
-      view.current.height,
-      r.width,
-      r.height,
-    );
-    if (!tap) return;
+    const location = point(x, y, view.width, view.height, r.width, r.height);
+    if (!location) return;
+    const next: Prompt[] =
+      mode === "new" || !points.length
+        ? [location]
+        : [...points, { ...location, negative: mode === "exclude" }];
+    if (next.length > 16) {
+      Alert.alert("Start a new selection", "Up to 16 points are supported.");
+      return;
+    }
+    const [tap, ...corrections] = next;
+    setPoints(next);
+    setShowLeaf(false);
+    setMode("new");
+
     const job: Job = {
       cancelled: false,
       progress: (p) =>
@@ -248,6 +275,7 @@ export function Result({
         r.width,
         r.height,
         tap,
+        corrections,
       );
       const leaf = await selectLeaf(
         data,
@@ -267,7 +295,7 @@ export function Result({
       if (!job.cancelled)
         Alert.alert(
           "Could not select leaf",
-          e instanceof Error && e.message.startsWith("Tap inside")
+          e instanceof SelectionError
             ? e.message
             : "Check the leaf model and photo, then try again.",
         );
@@ -287,7 +315,7 @@ export function Result({
         disabled={!selectable || !!status}
         accessibilityLabel="Tap a leaf in the photo"
         onLayout={(e) => {
-          view.current = e.nativeEvent.layout;
+          setView(e.nativeEvent.layout);
         }}
         onPress={(e) =>
           choose(e.nativeEvent.locationX, e.nativeEvent.locationY)
@@ -303,29 +331,102 @@ export function Result({
           overflow: "hidden",
         }}
       >
-        <Image
-          source={photoFile(r.photo).uri}
-          style={StyleSheet.absoluteFill}
-          contentFit="contain"
-          cachePolicy="none"
-        />
-        {r.mask && mask && (
+        <View pointerEvents="none" style={StyleSheet.absoluteFill}>
           <Image
-            source={photoFile(r.mask).uri}
-            style={[StyleSheet.absoluteFill, { opacity }]}
-            contentFit="contain"
-            cachePolicy="none"
-          />
-        )}
-        {selected && (
-          <Image
-            source={selected.uri}
+            source={photoFile(r.photo).uri}
             style={StyleSheet.absoluteFill}
             contentFit="contain"
             cachePolicy="none"
           />
-        )}
+          {r.outline && showLeaf && !selected && (
+            <Image
+              source={photoFile(r.outline).uri}
+              style={StyleSheet.absoluteFill}
+              contentFit="contain"
+              cachePolicy="none"
+            />
+          )}
+          {r.mask && mask && (
+            <Image
+              source={photoFile(r.mask).uri}
+              style={[StyleSheet.absoluteFill, { opacity }]}
+              contentFit="contain"
+              cachePolicy="none"
+            />
+          )}
+          {selected && (
+            <Image
+              source={selected.uri}
+              style={StyleSheet.absoluteFill}
+              contentFit="contain"
+              cachePolicy="none"
+            />
+          )}
+          {correctable &&
+            !r.mask &&
+            points.map((p, i) => (
+              <View
+                key={i}
+                style={{
+                  position: "absolute",
+                  width: 14,
+                  height: 14,
+                  borderWidth: 2,
+                  borderColor: "#fff",
+                  borderRadius: 7,
+                  backgroundColor: p.negative ? "#c63770" : mint,
+                  left:
+                    (view.width - r.width * scale) / 2 +
+                    (p.x + 0.5) * scale -
+                    7,
+                  top:
+                    (view.height - r.height * scale) / 2 +
+                    (p.y + 0.5) * scale -
+                    7,
+                }}
+              />
+            ))}
+        </View>
       </Pressable>
+      {r.outline && !points.length && (
+        <View style={s.spread}>
+          <T>Confirmed leaf</T>
+          <Switch
+            accessibilityLabel="Show confirmed leaf"
+            value={showLeaf}
+            onValueChange={setShowLeaf}
+          />
+        </View>
+      )}
+      {correctable && points.length > 0 && !status && (
+        <View style={{ gap: 6 }}>
+          <T color={mint} size={14}>
+            {points.length} taps ·{" "}
+            {mode === "new"
+              ? "Next tap starts over"
+              : mode === "include"
+                ? "Tap inside the desired blade"
+                : "Tap the unwanted blade"}
+          </T>
+          <View style={s.row}>
+            {(["new", "include", "exclude"] as const).map((k) => (
+              <Pressable
+                key={k}
+                style={[s.pill, { borderColor: k === mode ? mint : panel }]}
+                onPress={() => setMode(k)}
+              >
+                <T size={14}>
+                  {k === "new"
+                    ? "Restart"
+                    : k === "include"
+                      ? "+ Include"
+                      : "− Exclude"}
+                </T>
+              </Pressable>
+            ))}
+          </View>
+        </View>
+      )}
       <View style={s.spread}>
         <T color={muted} size={13}>
           {date(r.time)}
@@ -375,6 +476,7 @@ export function Result({
         <View style={{ gap: 5 }}>
           <T size={20} bold>
             {status ||
+              r.warning ||
               (selected
                 ? "Check the outlined leaf"
                 : selectable
@@ -382,11 +484,13 @@ export function Result({
                   : "Leaf model required")}
           </T>
           <T color={muted} size={15}>
-            {!selectable
-              ? "Photo saved. Install both models to measure a leaf."
-              : selected
-                ? "Confirm only if the outline covers one visible leaf. Tap again to change it."
-                : "Tap inside the leaf you want to inspect."}
+            {r.warning
+              ? "Photo saved without analysis. Retake in even light and hold steady."
+              : !selectable
+                ? "Photo saved. Install both models to measure a leaf."
+                : selected
+                  ? "Confirm only if the outline covers one visible leaf. Tap again to change it."
+                  : "Tap inside the leaf you want to inspect."}
           </T>
           {status ? (
             <Button
@@ -396,7 +500,7 @@ export function Result({
                 if (task.current) task.current.cancelled = true;
               }}
             />
-          ) : !ready ? (
+          ) : r.warning ? null : !ready ? (
             <Button
               secondary
               icon="upload"

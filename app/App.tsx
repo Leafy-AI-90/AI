@@ -24,7 +24,7 @@ import {
   loadModel,
   Cancelled,
 } from "./src/model";
-import { savePhoto, analyse, remove } from "./src/history";
+import { confirmLeaf, savePhoto, analyse, remove } from "./src/history";
 import type { Scan } from "./src/csv";
 import {
   Button,
@@ -107,10 +107,20 @@ export default function App() {
           ? input
           : await savePhoto(input.uri, input.width, input.height, task);
       setScan(saved);
-      if (selection && model.leaf && model.lesion && !task.cancelled)
+      if (
+        selection &&
+        model.leaf &&
+        model.lesion &&
+        !saved.warning &&
+        !task.cancelled
+      ) {
+        saved = await confirmLeaf(saved, selection);
+        setScan(saved);
+        if (task.cancelled) throw new Cancelled();
         setScan(
           await analyse(saved, model.lesion, model.leaf, selection, task),
         );
+      }
     } catch (e) {
       if (!(e instanceof Cancelled))
         Alert.alert(

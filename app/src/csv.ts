@@ -1,4 +1,7 @@
 export interface Scan {
+  outline?: string | null;
+  checked?: number | null;
+  warning?: string | null;
   leafPixels?: number | null;
   leafVersion?: string | null;
   leafTrained?: string | null;

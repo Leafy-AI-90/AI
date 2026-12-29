@@ -1,3 +1,4 @@
+import { inspect, pixels } from "./pixels";
 import { Directory, File, Paths } from "expo-file-system";
 import { manipulateAsync, SaveFormat } from "expo-image-manipulator";
 import { openDatabaseAsync } from "expo-sqlite";
@@ -20,6 +21,9 @@ const db = (async () => {
     "PRAGMA table_info(scans)",
   );
   for (const [name, type] of Object.entries({
+    outline: "TEXT",
+    checked: "INTEGER",
+    warning: "TEXT",
     leafPixels: "INTEGER",
     leafVersion: "TEXT",
     leafTrained: "TEXT",
@@ -43,7 +47,7 @@ function erase(name: string | null) {
 }
 export async function remove(scan: Scan) {
   await (await db).runAsync("DELETE FROM scans WHERE id=?", scan.id);
-  [scan.photo, scan.thumb, scan.mask].forEach(erase);
+  [scan.photo, scan.thumb, scan.mask, scan.outline ?? null].forEach(erase);
 }
 export async function savePhoto(
   uri: string,
@@ -54,27 +58,40 @@ export async function savePhoto(
   const id = Date.now().toString(36);
   const ext = new File(uri).extension.toLowerCase();
   const photo = id + (/^\.[a-z0-9]{2,5}$/.test(ext) ? ext : ".jpg"),
-    thumb = id + "-small.jpg";
+    thumb = id + (pixels ? "-small.png" : "-small.jpg");
   const time = new Date().toISOString();
   try {
     new File(uri).copy(photoFile(photo));
-    const small = await manipulateAsync(
-      photoFile(photo).uri,
-      [{ resize: width > height ? { width: 240 } : { height: 240 } }],
-      { format: SaveFormat.JPEG, compress: 0.82 },
-    );
-    new File(small.uri).move(photoFile(thumb));
+    const info = await inspect(photoFile(photo).uri, true);
+    if (info) {
+      width = info.width;
+      height = info.height;
+    }
+    const warning = info?.warning ?? null;
+    const checked = info ? 1 : 0;
+    if (info?.thumb) {
+      photoFile(thumb).write(info.thumb);
+    } else {
+      const small = await manipulateAsync(
+        photoFile(photo).uri,
+        [{ resize: width > height ? { width: 240 } : { height: 240 } }],
+        { format: SaveFormat.JPEG, compress: 0.82 },
+      );
+      new File(small.uri).move(photoFile(thumb));
+    }
     if (job.cancelled) throw new Cancelled();
     await (
       await db
     ).runAsync(
-      "INSERT INTO scans(id,time,photo,thumb,width,height) VALUES(?,?,?,?,?,?)",
+      "INSERT INTO scans(id,time,photo,thumb,width,height,warning,checked) VALUES(?,?,?,?,?,?,?,?)",
       id,
       time,
       photo,
       thumb,
       width,
       height,
+      warning,
+      checked,
     );
     return {
       id,
@@ -83,6 +100,8 @@ export async function savePhoto(
       thumb,
       width,
       height,
+      warning,
+      checked,
       mask: null,
       count: null,
       area: null,
@@ -95,6 +114,42 @@ export async function savePhoto(
     erase(thumb);
     throw e;
   }
+}
+export async function inspectLegacy(scan: Scan) {
+  if (scan.mask || scan.checked || !pixels) return scan;
+  const info = await inspect(photoFile(scan.photo).uri);
+  if (!info) throw Error("Unable to check photo");
+  const { width, height, warning } = info;
+  await (
+    await db
+  ).runAsync(
+    "UPDATE scans SET width=?,height=?,warning=?,checked=1 WHERE id=?",
+    width,
+    height,
+    warning,
+    scan.id,
+  );
+  return { ...scan, width, height, warning, checked: 1 };
+}
+export async function confirmLeaf(scan: Scan, selection: Selection) {
+  const outline = scan.id + "-" + Date.now() + "-leaf.png";
+  try {
+    photoFile(outline).write(selection.png);
+    await (
+      await db
+    ).runAsync(
+      "UPDATE scans SET outline=?,tapX=?,tapY=? WHERE id=?",
+      outline,
+      selection.tap.x,
+      selection.tap.y,
+      scan.id,
+    );
+  } catch (e) {
+    erase(outline);
+    throw e;
+  }
+  erase(scan.outline ?? null);
+  return { ...scan, outline, tapX: selection.tap.x, tapY: selection.tap.y };
 }
 export async function analyse(
   scan: Scan,

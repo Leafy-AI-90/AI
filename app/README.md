@@ -1,5 +1,7 @@
 # Leafy AI
 
+**Android reliability development branch.** The downloads below are earlier builds. This branch has no public release.
+
 **[Download the leaf selection preview](https://leafy-ai-selection.workspace-249734.chatgpt.site/)** · Android 1.1.0 (4) · 64-bit Android 7 or newer
 
 [Previous Android build](https://leafy-ai-android.workspace-249734.chatgpt.site/) · 1.0.0 (3)
@@ -65,8 +67,11 @@ For `leafy-rgb-v2`, provide the following JSON fields.
 | overlap, blend | Shared tile pixels per axis from zero (default) through 7/8 of size. Normalize sums with `uniform` (default) or separable `hann` weights floored at 0.001 per axis before inclusive thresholding. Frame requires zero overlap. |
 | instances | Optional boolean for frame leaf graphs. Output [1,K,size,size] contains individual leaf probabilities. Select the highest scoring channel under the tap and retain all its visible regions. |
 | click | Optional second input name for frame leaf graphs. Float32 [1,2] normalized x,y pixel centres from top left. A click-conditioned graph must return the selected leaf. |
+| multiClick | Optional boolean, default false. With click and multiClick true the input becomes float32 [1,N,3], N from 1 to 16. Each row is normalized x, y, then 1 to include or 0 to exclude. Only enable it for graphs with this exact contract. |
 
-Unprompted single-channel leaf models select the tapped 8-connected region. Touching leaves can merge, and disconnected portions can be missed. For those cases use individual masks or a trained click-conditioned graph. No lesion graph runs before confirmation. CSV appends visible pixel count, affected percent, leaf metadata and zero-based native tap coordinates. The preview outline is temporary. The saved result includes the clipped lesion mask.
+Use **Include** or **Exclude**, then tap the photo. Instance models filter candidate channels by these constraints even without a prompt input. Scores within 0.05 of the best are ambiguous. **Restart** makes the next tap a new anchor. Single-click models keep their original input shape. A conflicting mask cannot be confirmed.
+
+Unprompted single-channel leaf models use four-connectivity, reject diagonal joins and screen for forked sections, narrow joins or unusually broad components. This conservative geometry check can reject a valid curved blade. It cannot identify touching leaves with a continuous silhouette and no detectable seam. For those cases use individual masks or a trained click-conditioned graph. No lesion graph runs before confirmation. CSV appends visible pixel count, affected percent, leaf metadata and zero-based native tap coordinates. The exact indexed leaf PNG is retained at confirmation, even if lesion inference is later cancelled. History can toggle it separately from the lesion overlay. Previous scans without a saved mask are not reconstructed. The saved result includes the clipped lesion mask.
 
 ## Legacy v1 lesion checkpoint exporter
 
@@ -88,6 +93,20 @@ The graph takes `rgb` in NCHW [1,3,256,256], RGB values in [0,1], and returns si
 
 Before research use, compare actual camera and library images against the training pipeline, including rotated photos, edge tiles, empty masks and joined lesions. Check FP16 differences near the threshold and verify results on the intended phones. Import and file format validation do not establish clinical or field accuracy.
 
+## Android reliability checks
+
+Use a fresh Android prebuild after changing native/LeafPixels.kt. The app config copies and registers the native module. It reads EXIF-oriented regions from private files and returns RGB bytes directly. Image display, normalized prompts, tap markers and stored masks use upright source coordinates. Frame models still resize according to their contract. iOS retains the Expo image path. On Android a downsampled preview also supplies the thumbnail. More than 75% near-black or near-white pixels or mean squared Laplacian below 18 blocks analysis and retains the photo with a warning. These are screening heuristics, not validated optical quality scores.
+
+With overlap the two accumulated float bands occupy at most 8 × image width × tile side bytes. At 4032 × 3024 and 256 px this is 7.875 MiB instead of 93.02 MiB. Non-overlapping tiles bypass both bands. The byte masks, display textures, graph and native runtime still require memory. This calculation does not measure process RSS.
+
+Run npm run check and npm test. For private gallery checks, extract the input JPEGs outside the repository and install Pillow on the test computer. The following command uses transient resized samples and degraded copies without modifying originals.
+
+```sh
+python tests/gallery_check.py "$GALLERY_DIR" | node --experimental-strip-types tests/gallery_check.mjs
+```
+
+For API 24/25 restart testing, use a disposable emulator. Install both packages, replace each independently, force-stop the app without clearing storage, disable networking and relaunch. Verify the same versions, history and mask toggles. Repeat after interrupting replacement. The installer validates staging, renames directories on the same filesystem, reopens the final location and preserves the previous slot for recovery. The v1 app may have already lost both copies. In that case reimport the original package. Never substitute a test graph for a trained model in field analysis.
+
 ## Repository boundaries
 
-Keep this development work on `app-leaf-selection` in `app/`. Do not commit captures, datasets, checkpoints, model ZIPs, native build outputs or signing keys. No research build step is required to compile the app.
+Keep this development work on `android-reliability-v1` in `app/`. Do not commit captures, datasets, checkpoints, model ZIPs, native build outputs or signing keys. No research build step is required to compile the app.

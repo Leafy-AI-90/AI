@@ -1,3 +1,8 @@
+import { moveAsync } from "expo-file-system/legacy";
+import { recover, promote, type SlotOps } from "./reliability";
+import { pixels } from "./pixels";
+import { toByteArray } from "base64-js";
+import { clickInput, type Prompt } from "./segmentation";
 import { Directory, File, Paths } from "expo-file-system";
 import {
   ImageManipulator,
@@ -60,16 +65,23 @@ async function open(dir: Directory, role: Role): Promise<Model> {
   return { meta, session };
 }
 
-export async function loadModel(role: Role) {
-  const { current, previous } = paths(role);
-  if (!current.exists && previous.exists)
-    new Directory(previous.uri).move(current);
-  return current.exists ? open(current, role) : null;
+function slots(role: Role): SlotOps<Model> {
+  const dirs: Record<string, Directory> = paths(role);
+  return {
+    exists: (k) => dirs[k].exists,
+    remove: (k) => dirs[k].delete(),
+    // Expo Directory.move copies only the directory entry on API 24/25.
+    // Legacy moveAsync uses File.renameTo on the same private filesystem.
+    rename: (a, b) => moveAsync({ from: dirs[a].uri, to: dirs[b].uri }),
+    load: (k) => open(dirs[k], role),
+  };
 }
-
+export async function loadModel(role: Role) {
+  return recover(slots(role));
+}
 // Only import the two expected files. No arbitrary path extraction from archives.
 export async function installModel(file: File, role: Role) {
-  const { current, previous, staging } = paths(role);
+  const { staging } = paths(role);
   const limit = 32 * 1024 * 1024;
   if (!file.size || file.size > limit)
     throw Error("Select a Leafy model ZIP under 32 MB.");
@@ -88,18 +100,9 @@ export async function installModel(file: File, role: Role) {
   try {
     for (const name of ["model.onnx", "metadata.json"])
       new File(staging, name).write(files[name]);
-    const loaded = await open(staging, role);
-    try {
-      if (previous.exists) previous.delete();
-      if (current.exists) new Directory(current.uri).move(previous);
-      new Directory(staging.uri).move(current);
-    } catch (e) {
-      if (!current.exists && previous.exists)
-        new Directory(previous.uri).move(current);
-      await loaded.session.release();
-      throw e;
-    }
-    return loaded;
+    const candidate = await open(staging, role);
+    await candidate.session.release();
+    return await promote(slots(role));
   } finally {
     if (staging.exists) staging.delete();
   }
@@ -134,24 +137,36 @@ export async function infer(
   w: number,
   h: number,
   tap?: Point,
+  corrections: Prompt[] = [],
 ) {
   const { Tensor } =
     require("onnxruntime-react-native") as typeof import("onnxruntime-react-native");
   const c = model.meta,
     n = c.size,
     full = c.mode === "frame";
-  const context = ImageManipulator.manipulate(uri);
+  const context = pixels ? null : ImageManipulator.manipulate(uri);
+  let source:
+    | Awaited<ReturnType<NonNullable<typeof pixels>["open"]>>
+    | undefined;
   const check = () => {
     if (job.cancelled) throw new Cancelled();
   };
   let ref: ImageRef | undefined;
   try {
-    if (full) context.resize({ width: n, height: n });
-    ref = await context.renderAsync();
-    if (ref.width !== (full ? n : w) || ref.height !== (full ? n : h))
-      throw Error("Unexpected photo dimensions");
-    const xs = starts(ref.width, c),
-      ys = starts(ref.height, c),
+    if (pixels) {
+      source = await pixels.open(uri);
+      if (source.width !== w || source.height !== h)
+        throw Error("Unexpected photo dimensions");
+    } else if (context) {
+      if (full) context.resize({ width: n, height: n });
+      ref = await context.renderAsync();
+      if (ref.width !== (full ? n : w) || ref.height !== (full ? n : h))
+        throw Error("Unexpected photo dimensions");
+    }
+    const rw = full ? n : w,
+      rh = full ? n : h;
+    const xs = starts(rw, c),
+      ys = starts(rh, c),
       total = xs.length * ys.length;
     const sum = full ? null : accumulator(w, h, c);
     let done = 0;
@@ -164,25 +179,43 @@ export async function infer(
         });
         await pause();
         check();
-        const data = await readTile(
-          ref,
-          {
-            originX: x,
-            originY: y,
-            width: Math.min(n, ref.width - x),
-            height: Math.min(n, ref.height - y),
-          },
-          c,
-        );
+        const width = Math.min(n, rw - x),
+          height = Math.min(n, rh - y);
+        const data =
+          source && pixels
+            ? prepare(
+                toByteArray(
+                  await pixels.read(
+                    source.id,
+                    x,
+                    y,
+                    full ? w : width,
+                    full ? h : height,
+                    width,
+                    height,
+                  ),
+                ),
+                3,
+                width,
+                height,
+                c,
+              )
+            : await readTile(
+                ref!,
+                { originX: x, originY: y, width, height },
+                c,
+              );
         const feeds: Record<string, import("onnxruntime-react-native").Tensor> =
           { [c.input]: new Tensor("float32", data, [1, 3, n, n]) };
         if (c.click) {
           if (!tap) throw Error("A point is required");
-          feeds[c.click] = new Tensor(
-            "float32",
-            Float32Array.of((tap.x + 0.5) / w, (tap.y + 0.5) / h),
-            [1, 2],
+          const clicks = clickInput(
+            c.multiClick ? [tap, ...corrections] : [tap],
+            w,
+            h,
+            c.multiClick,
           );
+          feeds[c.click] = new Tensor("float32", clicks.data, clicks.dims);
         }
         check();
         const result = (await model.session.run(feeds, [c.output]))[c.output];
@@ -198,7 +231,7 @@ export async function infer(
           (!c.instances && result.dims[1] !== 1)
         )
           throw Error("Incompatible probability output");
-        if (!sum) return frame(result.data, w, h, c, tap);
+        if (!sum) return frame(result.data, w, h, c, tap, corrections);
         sum.add(x, y, result.data);
         done++;
       }
@@ -206,6 +239,7 @@ export async function infer(
     return sum!.finish();
   } finally {
     ref?.release();
-    context.release();
+    context?.release();
+    if (source && pixels) await pixels.close(source.id);
   }
 }

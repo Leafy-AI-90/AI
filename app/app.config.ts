@@ -1,3 +1,5 @@
+import { copyFileSync } from "node:fs";
+import { join } from "node:path";
 import type { ExpoConfig, ConfigContext } from "expo/config";
 import {
   withProjectBuildGradle,
@@ -26,6 +28,16 @@ export default ({ config }: ConfigContext): ExpoConfig => {
   // Expo treats the binding as a legacy unimodule, skipping RN package registration.
   withMainApplication(app, (mod) => {
     const marker = "PackageList(this).packages.apply {";
+    const root = mod.modRequest.projectRoot;
+    copyFileSync(
+      join(root, "native/LeafPixels.kt"),
+      join(root, "android/app/src/main/java/sg/leafyai/field/LeafPixels.kt"),
+    );
+    if (!mod.modResults.contents.includes("add(LeafPixelsPackage())"))
+      mod.modResults.contents = mod.modResults.contents.replace(
+        marker,
+        marker + "\n              add(LeafPixelsPackage())",
+      );
     const pkg = "ai.onnxruntime.reactnative.OnnxruntimePackage";
     if (!mod.modResults.contents.includes(marker))
       throw Error("Missing Android package list");
