@@ -144,3 +144,57 @@ test("replace, verify final path, roll back failed move or failed reopen", async
     assert.equal(await recover(disk(files)), fail || !value ? "old" : "new");
   }
 });
+
+test("persist both files across a real directory rename and interrupted replacement", async (t) => {
+  const fs = await import("node:fs/promises");
+  const { existsSync, rmSync } = await import("node:fs");
+  const { tmpdir } = await import("node:os");
+  const { join } = await import("node:path");
+  const path = await fs.mkdtemp(join(tmpdir(), "leafy-slots-"));
+  t.after(() => fs.rm(path, { recursive: true, force: true }));
+  const slot = (k) => join(path, k);
+  const ops = () => ({
+    exists: (k) => existsSync(slot(k)),
+    rename: (a, b) => fs.rename(slot(a), slot(b)),
+    remove: (k) => rmSync(slot(k), { recursive: true }),
+    load: async (k) =>
+      Promise.all(
+        ["metadata.json", "model.onnx"].map((name) =>
+          fs.readFile(join(slot(k), name), "utf8"),
+        ),
+      ),
+  });
+  await fs.mkdir(slot("staging"));
+  await fs.writeFile(join(slot("staging"), "metadata.json"), "{}");
+  await fs.writeFile(join(slot("staging"), "model.onnx"), "opaque file bytes");
+  await promote(ops());
+  assert.deepEqual(await recover(ops()), ["{}", "opaque file bytes"]);
+  await ops().rename("current", "previous");
+  await fs.mkdir(slot("current"));
+  assert.deepEqual(await recover(ops()), ["{}", "opaque file bytes"]);
+});
+test("12 MP band wrapping matches analytical threshold across all tile seams", async () => {
+  const { starts } = await import("../src/segmentation.ts");
+  const w = 4032,
+    h = 3024;
+  const c = cfg({
+    mode: "tiles",
+    instances: false,
+    size: 256,
+    overlap: 64,
+    blend: "hann",
+  });
+  const sum = accumulator(w, h, c);
+  const tile = new Float32Array(c.size ** 2);
+  for (const y of starts(h, c))
+    for (const x of starts(w, c)) {
+      for (let i = 0; i < tile.length; i++)
+        tile[i] = (x + (i % 256) + y + (i >> 8)) % 3 ? 0.2 : 0.8;
+      sum.add(x, y, tile);
+    }
+  const data = sum.finish();
+  for (let j = 0; j < h; j++)
+    for (let i = 0; i < w; i++)
+      if (data[w * j + i] !== Number((i + j) % 3 === 0))
+        assert.fail("Incorrect pixel at " + i + "," + j);
+});
