@@ -1,0 +1,3 @@
+Photos 1 through 60 retain original annotations from Paddy_A_review.zip.
+Workspace cleanup removed later local files. Photos 61 through 82 received fresh visual annotations, which may differ from earlier local judgments. Photos 83 through 110 were reconstructed from recorded annotation commands and completed with visual review. Keep this provenance when comparing checkpoints.
+Photos 111 onward continue in worklist order. Saved PDD04447, next own row 405. Photos viewed 454, shared 50, own 404, outlines 2776, skipped 6681, uncertain 4, corrected 1011, next complete

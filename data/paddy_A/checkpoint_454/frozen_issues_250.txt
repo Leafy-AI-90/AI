@@ -1,0 +1,5 @@
+PDD02695_05 wide right edge includes adjacent stripe
+PDD02702_05 clips lower right dark branch
+PDD02703_06 includes bright upper leaf seam
+PDD02711_01 short lower right tip
+PDD02716_04 misses upper right dark end

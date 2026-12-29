@@ -1,0 +1,1 @@
+Photos 416 through 454. All 39 frames screened at native size with 4x candidate inspection. 240 outlines, 101 corrected rows, 210 skips, 0 unresolved. PDD04042 shows horizontal shifts. PDD04117 shows bottom strip corruption. PDD04147 and PDD04148 appear similar and remain in original worklist order. See audit450.txt for sample. No further photos assigned.

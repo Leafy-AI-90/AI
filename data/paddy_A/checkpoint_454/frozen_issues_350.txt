@@ -1,0 +1,5 @@
+Checkpoint 350. Possible clipping in frozen rows. No edits.
+PDD03265 spot 1 lower left tissue
+PDD03271 spot 3 upper right tip
+PDD03283 spot 3 lower right rim
+PDD03290 spot 15 lower left end

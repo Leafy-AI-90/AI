@@ -1,0 +1,11 @@
+Every fourth outline in photos 151 through 200. Visual flags, frozen rows unchanged.
+PDD02476_12 crosses foreground leaf
+PDD02488_06 includes yellow tissue on left
+PDD02488_14 includes bright strip above rim
+PDD02490_04 upper end extends beyond outline
+PDD02502_08 bridges two dark regions across orange tissue
+PDD02502_12 lower rim falls outside polygon
+PDD02525_03 bridges separated centres
+PDD02527_11 excludes left dark branch
+PDD02555_02 misses dark rim beside bright centre
+PDD02555_10 lower right dark rim outside
