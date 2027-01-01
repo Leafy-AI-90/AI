@@ -73,6 +73,36 @@ Use **Include** or **Exclude**, then tap the photo. Instance models filter candi
 
 Unprompted single-channel leaf models use four-connectivity, reject diagonal joins and screen for forked sections, narrow joins or unusually broad components. This conservative geometry check can reject a valid curved blade. It cannot identify touching leaves with a continuous silhouette and no detectable seam. For those cases use individual masks or a trained click-conditioned graph. No lesion graph runs before confirmation. CSV appends visible pixel count, affected percent, leaf metadata and zero-based native tap coordinates. The exact indexed leaf PNG is retained at confirmation, even if lesion inference is later cancelled. History can toggle it separately from the lesion overlay. Previous scans without a saved mask are not reconstructed. The saved result includes the clipped lesion mask.
 
+## Packages with several graphs
+
+`leafy-rgb-v3` packages hold several ONNX graphs, up to 256 MB unpacked. Any ordinary ZIP works, stored or deflated. Import reads it in small chunks, checks free storage and CRC values, loads each graph once, then replaces the slot. v1 and v2 packages keep their original contract and 32 MiB limit.
+
+Chat 95 archives import directly. Choose `MobileSAM95.zip` for the leaf slot and `Pair95.zip` for the lesion slot. The app recognises `encoder.onnx` with `decoder.onnx`, and uses only `LR_2027.onnx` from the pair. Import code accepted the original `Pair95.zip` in a desktop check. The original `MobileSAM95.zip` was not available for that check, so a rebuilt ZIP with the same two file names was used.
+
+To add voting models, put the graphs in one ZIP with this `metadata.json`. A pixel counts when at least `votes` models mark it. Graphs take `rgb` [1,3,256,256] in 0 to 1 and return raw `logits` [1,1,256,256]. `threshold` is a logit cutoff per model.
+
+```json
+{
+  "format": "leafy-rgb-v3",
+  "role": "lesion",
+  "version": "V4 vote",
+  "votes": 2,
+  "models": [
+    { "file": "V4.onnx", "threshold": 5.5 },
+    { "file": "V4_137.onnx", "threshold": 5.5 },
+    { "file": "V4_2027.onnx", "threshold": 5.5 }
+  ]
+}
+```
+
+Chat 95 rescue is not built. Import refuses a package with a `rescue` field. Optional fields are `trained`, `size`, `overlap`, `minPixels`, `leafWidth` and `photoSize`. Defaults live in `src/pack.ts`.
+
+The leaf step resizes the longest side to 1024 px, pads the rest, takes the best mask and fills enclosed holes before the outline appears. A second tap reuses the encoder result. Leaf graphs are released before the lesion scan. That scan reads only the box around the confirmed leaf and skips tiles outside it. Photos are analysed with a longest side of 1024 px, the scale used to check the lesion model. Only a leaf narrower than 137 px at that scale is analysed larger, up to original pixels.
+
+**Untested on a real phone.** These packages have run only in desktop checks. Import, speed, memory use, camera and Bluetooth still need a phone test. On 5 development photos at 1024 × 1024 px, this code with LR ASPP 2027 gave the same affected area as the Chat 95 desktop run. These photos were used during development, so that result shows matching code and says nothing about accuracy on new leaves. Two photos enlarged to 12 MP changed affected area by at most 0.2 percentage points.
+
+For a private test APK beside the released app, set `LEAFY_TEST=1` for both prebuild and Gradle. It installs as Leafy Test with ID `sg.leafyai.field.test`.
+
 ## Legacy v1 lesion checkpoint exporter
 
 Use a trusted checkpoint from native-resolution training. The exporter mirrors the feature taps, ImageNet normalization, PixelUnshuffle and Pyramid head in the research branch at `b017ee0`. It accepts a raw Pyramid state dict or a dict with `decoder` and `encoder` keys. For a decoder alone it uses TorchVision MobileNetV3-Large IMAGENET1K_V2 features through index 15. This can download encoder weights **on the export computer**. For offline export, supply `--encoder /path/to/features.pt` containing the matching features[:16] state dict, or use the combined checkpoint.

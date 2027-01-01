@@ -13,7 +13,7 @@ import { sensor } from "./ble";
 import type { Model, Models } from "./model";
 import { getDocumentAsync } from "expo-document-picker";
 import { File } from "expo-file-system";
-import { installModel } from "./model";
+import { installModel, release, StorageError } from "./model";
 
 export function useSensor() {
   const [device, setDevice] = useState<string | null>(null),
@@ -133,7 +133,8 @@ export function ModelPage({
   update: (m: Model) => void;
 }) {
   const { height } = useWindowDimensions();
-  const [busy, setBusy] = useState(false);
+  const [busy, setBusy] = useState(false),
+    [installing, setInstalling] = useState<"leaf" | "lesion" | null>(null);
   async function choose(role: "leaf" | "lesion") {
     setBusy(true);
     try {
@@ -143,19 +144,23 @@ export function ModelPage({
       });
       if (result.canceled) return;
       const file = new File(result.assets[0].uri);
+      setInstalling(role);
       try {
         const installed = await installModel(file, role);
         update(installed);
-        if (model[role]) void model[role].session.release().catch(() => {});
+        void release(model[role]).catch(() => {});
       } finally {
         if (file.exists) file.delete();
       }
-    } catch {
+    } catch (e) {
       Alert.alert(
         "Model could not be loaded",
-        "Choose a trusted leafy-model.zip made with the Leafy exporter. Check the model and metadata, then try again.",
+        e instanceof StorageError
+          ? e.message
+          : "Choose a trusted model ZIP for this step. Check the model and metadata, then try again.",
       );
     } finally {
+      setInstalling(null);
       setBusy(false);
     }
   }
@@ -174,16 +179,33 @@ export function ModelPage({
             </T>
             <T color={muted}>
               {m
-                ? m.version + " · " + m.trained + " · " + m.size + " px"
+                ? [
+                    m.version,
+                    m.trained,
+                    "models" in m
+                      ? m.models.length +
+                        (m.models.length === 1 ? " model" : " models")
+                      : null,
+                    m.size + " px",
+                  ]
+                    .filter(Boolean)
+                    .join(" · ")
                 : "Not installed"}
             </T>
-            <Button
-              secondary={!!m}
-              icon="upload"
-              disabled={busy}
-              title={(m ? "Replace " : "Install ") + role + " model"}
-              press={() => choose(role)}
-            />
+            {installing === role ? (
+              <View style={[s.row, s.center, { minHeight: 56 }]}>
+                <ActivityIndicator color={mint} />
+                <T color={muted}>Installing. Keep app open.</T>
+              </View>
+            ) : (
+              <Button
+                secondary={!!m}
+                icon="upload"
+                disabled={busy}
+                title={(m ? "Replace " : "Install ") + role + " model"}
+                press={() => choose(role)}
+              />
+            )}
           </View>
         );
       })}

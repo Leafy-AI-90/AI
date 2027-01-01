@@ -21,7 +21,8 @@ import {
   type Selection,
 } from "./segmentation";
 import { File, Paths } from "expo-file-system";
-import { type Models, type Job, infer, Cancelled } from "./model";
+import { type Models, type Job, inferLeaf, release, Cancelled } from "./model";
+import { summary } from "./pack";
 import { inspectLegacy, photoFile, history, exportHistory } from "./history";
 import {
   Button,
@@ -225,13 +226,16 @@ export function Result({
   const [showLeaf, setShowLeaf] = useState(true);
   const [points, setPoints] = useState<Prompt[]>([]);
   const [mode, setMode] = useState<"new" | "include" | "exclude">("new");
-  const correctable = model.leaf?.meta.instances || model.leaf?.meta.multiClick;
+  const leaf = model.leaf,
+    single = leaf && "session" in leaf ? leaf.meta : null;
+  const correctable = single?.instances || single?.multiClick;
 
   useEffect(
     () => () => {
       if (task.current) task.current.cancelled = true;
+      if (leaf && "engine" in leaf) void release(leaf).catch(() => {});
     },
-    [],
+    [leaf],
   );
   useEffect(
     () => () => {
@@ -268,7 +272,7 @@ export function Result({
     setSelected(null);
     setStatus("Finding leaf…");
     try {
-      const data = await infer(
+      const data = await inferLeaf(
         photoFile(r.photo).uri,
         model.leaf,
         job,
@@ -282,7 +286,7 @@ export function Result({
         r.width,
         r.height,
         tap,
-        model.leaf.meta.instances || !!model.leaf.meta.click,
+        !single || single.instances || !!single.click,
         () => {
           if (job.cancelled) throw new Cancelled();
         },
@@ -525,19 +529,23 @@ export function Result({
           />
         </View>
         <View style={s.rule} />
-        <View style={s.spread}>
-          <T>Affected leaf area</T>
-          <T color={muted} bold>
-            {r.affected == null ? "—" : r.affected.toFixed(2) + "%"}
+        {r.affected != null && r.count !== null ? (
+          <T bold size={18}>
+            {summary(r.affected, r.count)}
           </T>
-        </View>
+        ) : (
+          <View style={s.spread}>
+            <T>Suspected affected area</T>
+            <T color={muted} bold>
+              —
+            </T>
+          </View>
+        )}
         <T color={muted} size={14}>
           {r.leafPixels
             ? r.leafPixels.toLocaleString() +
               " visible leaf pixels · Leaf model " +
-              r.leafVersion +
-              " · " +
-              r.leafTrained
+              [r.leafVersion, r.leafTrained].filter(Boolean).join(" · ")
             : r.mask
               ? "Legacy scan without a selected leaf."
               : "Requires both models and a confirmed leaf."}

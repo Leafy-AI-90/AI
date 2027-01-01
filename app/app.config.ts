@@ -1,4 +1,4 @@
-import { copyFileSync } from "node:fs";
+import { copyFileSync, mkdirSync } from "node:fs";
 import { join } from "node:path";
 import type { ExpoConfig, ConfigContext } from "expo/config";
 import {
@@ -9,6 +9,12 @@ import {
 
 export default ({ config }: ConfigContext): ExpoConfig => {
   const app = config as ExpoConfig;
+  // Private test build installs beside the released app and keeps its scans safe.
+  if (process.env.LEAFY_TEST === "1") {
+    app.name = "Leafy Test";
+    app.scheme = "leafyaitest";
+    app.android!.package = "sg.leafyai.field.test";
+  }
   if (process.env.LEAFY_DEV !== "1") {
     app.android!.blockedPermissions!.push("android.permission.INTERNET");
   }
@@ -29,14 +35,17 @@ export default ({ config }: ConfigContext): ExpoConfig => {
   withMainApplication(app, (mod) => {
     const marker = "PackageList(this).packages.apply {";
     const root = mod.modRequest.projectRoot;
+    const folder = join(root, "android/app/src/main/java/sg/leafyai/field");
+    mkdirSync(folder, { recursive: true });
     copyFileSync(
       join(root, "native/LeafPixels.kt"),
-      join(root, "android/app/src/main/java/sg/leafyai/field/LeafPixels.kt"),
+      join(folder, "LeafPixels.kt"),
     );
-    if (!mod.modResults.contents.includes("add(LeafPixelsPackage())"))
+    const bridge = "add(sg.leafyai.field.LeafPixelsPackage())";
+    if (!mod.modResults.contents.includes(bridge))
       mod.modResults.contents = mod.modResults.contents.replace(
         marker,
-        marker + "\n              add(LeafPixelsPackage())",
+        marker + "\n              " + bridge,
       );
     const pkg = "ai.onnxruntime.reactnative.OnnxruntimePackage";
     if (!mod.modResults.contents.includes(marker))

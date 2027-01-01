@@ -4,7 +4,13 @@ import { manipulateAsync, SaveFormat } from "expo-image-manipulator";
 import { openDatabaseAsync } from "expo-sqlite";
 import * as Sharing from "expo-sharing";
 import { type Scan, csv } from "./csv";
-import { type Model, type Job, infer, Cancelled } from "./model";
+import {
+  type Model,
+  type Job,
+  inferRegions,
+  release,
+  Cancelled,
+} from "./model";
 
 import { measure } from "./tiles";
 import { intersect, percent, type Selection } from "./segmentation";
@@ -151,6 +157,12 @@ export async function confirmLeaf(scan: Scan, selection: Selection) {
   erase(scan.outline ?? null);
   return { ...scan, outline, tapX: selection.tap.x, tapY: selection.tap.y };
 }
+// One number describes a single graph. Several graphs each keep their own.
+function cutoff({ meta }: Model) {
+  if ("threshold" in meta) return meta.threshold;
+  if (meta.role === "leaf") return 0;
+  return meta.models.length === 1 ? meta.models[0].threshold : null;
+}
 export async function analyse(
   scan: Scan,
   model: Model,
@@ -158,12 +170,15 @@ export async function analyse(
   selection: Selection,
   job: Job,
 ): Promise<Scan> {
-  const raw = await infer(
+  // Large leaf packages reload on the next photo. Older models stay loaded.
+  if ("engine" in leaf) await release(leaf);
+  const raw = await inferRegions(
     photoFile(scan.photo).uri,
     model,
     job,
     scan.width,
     scan.height,
+    selection.mask,
   );
   const { png, count, area } = await measure(
     intersect(raw, selection.mask),
@@ -178,13 +193,14 @@ export async function analyse(
     affected: percent(area, selection.pixels),
     leafVersion: leaf.meta.version,
     leafTrained: leaf.meta.trained,
-    leafThreshold: leaf.meta.threshold,
+    leafThreshold: cutoff(leaf),
     tapX: selection.tap.x,
     tapY: selection.tap.y,
   };
   if (job.cancelled) throw new Cancelled();
   const mask = scan.id + "-" + Date.now() + "-mask.png";
-  const { version, trained, threshold } = model.meta;
+  const { version, trained } = model.meta;
+  const threshold = cutoff(model);
   try {
     photoFile(mask).write(png);
     await (
