@@ -367,7 +367,8 @@ export async function inferRegions(
   h: number,
   leaf: Uint8Array,
 ) {
-  if ("session" in model) return infer(uri, model, job, w, h);
+  if ("session" in model)
+    return { mask: await infer(uri, model, job, w, h), pale: false };
   if (!("runtime" in model)) throw Error("Expected a lesion model");
   return withPhoto(uri, w, h, async (photo) => {
     const found = await findRegions(
@@ -377,7 +378,7 @@ export async function inferRegions(
       leaf,
       hooks(job, "Checking leaf"),
     );
-    return found.mask;
+    return { mask: found.mask, pale: found.pale };
   });
 }
 function hooks(job: Job, step: string): Hooks {

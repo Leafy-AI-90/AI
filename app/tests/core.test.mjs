@@ -86,7 +86,7 @@ test("missing data stays empty, real zeros are preserved and CSV escapes model v
     threshold: null,
   };
   const data = csv([r, { ...r, count: 0, area: 0, version: 'a,"b"' }]);
-  assert.ok(data.includes('"20",,,,,,,,,,,,\r\n'));
+  assert.ok(data.includes('"20",,,,,,,,,,,,,\r\n'));
   assert.ok(data.includes('"0","0","a,""b"""'));
   assert.ok(!data.includes("severity"));
 });

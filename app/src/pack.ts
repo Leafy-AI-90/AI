@@ -23,6 +23,12 @@ export type RegionPack = Common & {
   models: RegionModel[];
   // Number of models that must agree on a pixel.
   votes: number;
+  // Optional second family. Its separate marks are added to agreed marks.
+  rescue?: { models: RegionModel[]; votes: number };
+  // Optional share from 0 to 1 for trimming brown rim off each mark.
+  trim?: number;
+  // Warn about large pale patches that the models tend to miss.
+  pale?: boolean;
   overlap: number;
   minPixels: number;
   // Leaves wider than this many pixels are shrunk to it before analysis, but
@@ -53,6 +59,16 @@ const fileName = (v: unknown) =>
 const int = (v: unknown, lo: number, hi: number) =>
   Number.isInteger(v) && (v as number) >= lo && (v as number) <= hi;
 
+const family = (c: { models?: unknown; votes?: unknown } | null) =>
+  !!c &&
+  Array.isArray(c.models) &&
+  int(c.models.length, 1, 8) &&
+  c.models.every(
+    (x: RegionModel) => x && fileName(x.file) && Number.isFinite(x.threshold),
+  ) &&
+  new Set(c.models.map((x: RegionModel) => x.file)).size === c.models.length &&
+  int(c.votes, 1, c.models.length);
+
 export function parsePack(raw: string, role: Role): PackMeta {
   const m = JSON.parse(raw);
   const c = { ...(role === "leaf" ? leafDefaults : regionDefaults), ...m };
@@ -80,28 +96,27 @@ export function parsePack(raw: string, role: Role): PackMeta {
       c.pad.every(Number.isFinite);
   else
     ok &&=
-      Array.isArray(c.models) &&
-      int(c.models.length, 1, 8) &&
-      c.models.every(
-        (x: RegionModel) =>
-          x && fileName(x.file) && Number.isFinite(x.threshold),
-      ) &&
-      new Set(c.models.map((x: RegionModel) => x.file)).size ===
-        c.models.length &&
-      int(c.votes, 1, c.models.length) &&
+      family(c) &&
+      (c.rescue === undefined ||
+        (family(c.rescue) &&
+          c.models.length + c.rescue.models.length <= 8 &&
+          !c.rescue.models.some((x: RegionModel) =>
+            c.models.some((y: RegionModel) => y.file === x.file),
+          ))) &&
+      (c.trim === undefined ||
+        (Number.isFinite(c.trim) && c.trim > 0 && c.trim < 1)) &&
+      (c.pale === undefined || typeof c.pale === "boolean") &&
       int(c.overlap, 0, Math.floor(c.size * 0.875)) &&
       int(c.minPixels, 1, 10000) &&
       int(c.leafWidth, 16, 8192) &&
-      int(c.photoSize, 256, 8192) &&
-      // Rescue is not built yet. Refuse it instead of giving other results.
-      c.rescue === undefined;
+      int(c.photoSize, 256, 8192);
   if (!ok) throw Error("Incompatible model metadata");
   return c;
 }
 export function graphs(c: PackMeta) {
   return c.role === "leaf"
     ? [c.encoder, c.decoder]
-    : c.models.map((m) => m.file);
+    : [...c.models, ...(c.rescue?.models ?? [])].map((m) => m.file);
 }
 // Chat 95 archives carry graphs without metadata, so supply it by file name.
 export function knownPack(names: string[], role: Role): string | null {

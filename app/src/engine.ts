@@ -8,8 +8,11 @@ import {
   tileInput,
   toPhoto,
   type LeafPack,
+  type Plan,
   type RegionPack,
 } from "./pack.ts";
+import { palePatch, trimMarks } from "./colour.ts";
+import { addRescue } from "./rescue.ts";
 import type { Point } from "./segmentation.ts";
 import { pause } from "./tiles.ts";
 
@@ -110,6 +113,17 @@ export function leafEngine(rt: Runtime, c: LeafPack) {
   };
 }
 
+function leafInBox(leaf: Uint8Array, w: number, { box, source }: Plan) {
+  const out = new Uint8Array(box.w * box.h);
+  for (let y = 0; y < box.h; y++) {
+    const row =
+      (source.y + Math.floor(((y + 0.5) * source.h) / box.h)) * w + source.x;
+    for (let x = 0; x < box.w; x++)
+      out[y * box.w + x] =
+        leaf[row + Math.floor(((x + 0.5) * source.w) / box.w)];
+  }
+  return out;
+}
 export async function findRegions(
   rt: Runtime,
   c: RegionPack,
@@ -119,34 +133,47 @@ export async function findRegions(
 ) {
   const p = plan(leaf, photo.w, photo.h, c);
   const rgb = await photo.read(p.source, p.box.w, p.box.h);
-  const tally = new Uint8Array(p.box.w * p.box.h),
-    sum = averager(p, c.size),
+  const sum = averager(p, c.size),
     data = new Float32Array(3 * c.size * c.size);
-  const total = p.tiles.length * c.models.length;
+  const total =
+    p.tiles.length * (c.models.length + (c.rescue?.models.length ?? 0));
   let done = 0;
-  for (const m of c.models) {
-    hooks.progress(done, total);
-    hooks.check();
-    const session = await rt.create(m.file);
-    try {
-      for (const t of p.tiles) {
-        await pause();
-        hooks.check();
-        const rgbTile = new rt.Tensor(
-          "float32",
-          tileInput(rgb, p, t, c.size, data),
-          [1, 3, c.size, c.size],
-        );
-        const { logits } = await session.run({ rgb: rgbTile });
-        sum.add(t, floats(logits, c.size * c.size));
-        hooks.progress(++done, total);
+  // Agreed pixels for one family of models.
+  async function agreed(group: Pick<RegionPack, "models" | "votes">) {
+    const tally = new Uint8Array(p.box.w * p.box.h);
+    for (const m of group.models) {
+      hooks.progress(done, total);
+      hooks.check();
+      const session = await rt.create(m.file);
+      try {
+        for (const t of p.tiles) {
+          await pause();
+          hooks.check();
+          const rgbTile = new rt.Tensor(
+            "float32",
+            tileInput(rgb, p, t, c.size, data),
+            [1, 3, c.size, c.size],
+          );
+          const { logits } = await session.run({ rgb: rgbTile });
+          sum.add(t, floats(logits, c.size * c.size));
+          hooks.progress(++done, total);
+        }
+      } finally {
+        await session.release();
       }
-    } finally {
-      await session.release();
+      const mask = sum.finish(m.threshold, c.minPixels);
+      for (let i = 0; i < mask.length; i++) tally[i] += mask[i];
     }
-    const mask = sum.finish(m.threshold, c.minPixels);
-    for (let i = 0; i < mask.length; i++) tally[i] += mask[i];
+    return tally.map((n) => Number(n >= group.votes));
   }
+  let marks = await agreed(c);
+  if (c.rescue)
+    marks = addRescue(marks, await agreed(c.rescue), p.box.w, p.box.h);
   hooks.check();
-  return { mask: toPhoto(tally, c.votes, p, leaf, photo.w), plan: p };
+  const { box } = p;
+  if (c.trim !== undefined) marks = trimMarks(rgb, marks, box.w, box.h, c.trim);
+  const pale =
+    !!c.pale && palePatch(rgb, leafInBox(leaf, photo.w, p), box.w, box.h);
+  hooks.check();
+  return { mask: toPhoto(marks, 1, p, leaf, photo.w), plan: p, pale };
 }

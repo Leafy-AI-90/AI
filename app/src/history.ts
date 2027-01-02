@@ -13,6 +13,7 @@ import {
 } from "./model";
 
 import { measure } from "./tiles";
+import { paleNotice } from "./colour";
 import { intersect, percent, type Selection } from "./segmentation";
 const dir = new Directory(Paths.document, "scans");
 export const photoFile = (name: string) => new File(dir, name);
@@ -30,6 +31,7 @@ const db = (async () => {
     outline: "TEXT",
     checked: "INTEGER",
     warning: "TEXT",
+    notice: "TEXT",
     leafPixels: "INTEGER",
     leafVersion: "TEXT",
     leafTrained: "TEXT",
@@ -181,7 +183,7 @@ export async function analyse(
     selection.mask,
   );
   const { png, count, area } = await measure(
-    intersect(raw, selection.mask),
+    intersect(raw.mask, selection.mask),
     scan.width,
     scan.height,
     () => {
@@ -196,6 +198,7 @@ export async function analyse(
     leafThreshold: cutoff(leaf),
     tapX: selection.tap.x,
     tapY: selection.tap.y,
+    notice: raw.pale ? paleNotice : null,
   };
   if (job.cancelled) throw new Cancelled();
   const mask = scan.id + "-" + Date.now() + "-mask.png";
@@ -206,7 +209,7 @@ export async function analyse(
     await (
       await db
     ).runAsync(
-      "UPDATE scans SET mask=?,count=?,area=?,version=?,trained=?,threshold=?,leafPixels=?,affected=?,leafVersion=?,leafTrained=?,leafThreshold=?,tapX=?,tapY=? WHERE id=?",
+      "UPDATE scans SET mask=?,count=?,area=?,version=?,trained=?,threshold=?,leafPixels=?,affected=?,leafVersion=?,leafTrained=?,leafThreshold=?,tapX=?,tapY=?,notice=? WHERE id=?",
       mask,
       count,
       area,

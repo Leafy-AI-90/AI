@@ -16,6 +16,8 @@ import {
   summary,
 } from "../src/pack.ts";
 import { findRegions, leafEngine } from "../src/engine.ts";
+import { palePatch, trimMarks } from "../src/colour.ts";
+import { addRescue } from "../src/rescue.ts";
 import { parseConfig } from "../src/segmentation.ts";
 
 const regions = (o = {}) =>
@@ -51,6 +53,10 @@ test("v3 metadata, Chat 95 archives and older formats", () => {
     { models: [{ file: "../a.onnx", threshold: 4 }] },
     { votes: 2 },
     { rescue: {} },
+    { trim: 1 },
+    { pale: 1 },
+    { rescue: { models: [{ file: "b.onnx", threshold: 4 }], votes: 2 } },
+    { rescue: { models: [{ file: "a.onnx", threshold: 4 }], votes: 1 } },
     { trained: "2026-02-30" },
     { role: "leaf" },
     { format: "leafy-rgb-v2" },
@@ -282,4 +288,79 @@ test("result wording", () => {
     summary(0, 0),
     "No marks detected. This does not confirm leaf is healthy.",
   );
+});
+
+test("rescue adds separate marks whole and ignores marks near primary", () => {
+  const w = 80,
+    h = 60,
+    draw = (...boxes) => {
+      const m = new Uint8Array(w * h);
+      for (const [x, y, a, b] of boxes)
+        for (let j = y; j < y + b; j++) m.fill(1, j * w + x, j * w + x + a);
+      return m;
+    };
+  const primary = draw([10, 10, 6, 6]);
+  // Near mark sits 6 px away. Far mark is split by a 2 px break.
+  const near = draw([22, 10, 5, 5]),
+    far = draw([50, 30, 8, 8], [60, 30, 8, 8]);
+  const both = near.map((v, i) => v | far[i]);
+  const out = addRescue(primary, both, w, h);
+  assert.equal(out[12 * w + 24], 0);
+  assert.equal(out[12 * w + 12], 1);
+  assert.equal(out[34 * w + 59], 1);
+  assert.equal(out[34 * w + 52], 1);
+  assert.deepEqual(addRescue(primary, near, w, h), primary);
+  const c = regions({
+    rescue: { models: [{ file: "b.onnx", threshold: 4 }], votes: 1 },
+  });
+  assert.deepEqual(graphs(c), ["a.onnx", "b.onnx"]);
+});
+
+test("trim keeps dark core, drops rim and never removes a mark", () => {
+  const w = 90,
+    h = 70,
+    rgb = new Uint8Array(3 * w * h),
+    marks = new Uint8Array(w * h);
+  const paint = (x, y, a, b, colour, mark) => {
+    for (let j = y; j < y + b; j++)
+      for (let i = x; i < x + a; i++) {
+        rgb.set(colour, 3 * (j * w + i));
+        if (mark) marks[j * w + i] = 1;
+      }
+  };
+  paint(0, 0, w, h, [110, 150, 60]);
+  paint(20, 20, 30, 20, [125, 140, 60], true);
+  paint(24, 24, 22, 12, [50, 25, 20], true);
+  const out = trimMarks(rgb, marks, w, h, 0.4);
+  assert.equal(
+    out.reduce((a, v) => a + v, 0),
+    22 * 12,
+  );
+  assert.equal(out[30 * w + 30], 1);
+  assert.equal(out[21 * w + 21], 0);
+  // Mark with no contrast stays whole.
+  paint(0, 0, w, h, [110, 150, 60]);
+  assert.deepEqual(trimMarks(rgb, marks, w, h, 0.4), marks);
+});
+test("pale notice needs a large pale patch inside the leaf", () => {
+  const w = 120,
+    h = 100,
+    leaf = new Uint8Array(w * h).fill(1);
+  for (let x = 0; x < w; x++)
+    for (const y of [0, 1, h - 2, h - 1]) leaf[y * w + x] = 0;
+  const photo = (x, y, a, b) => {
+    const rgb = new Uint8Array(3 * w * h);
+    for (let j = 0; j < h; j++)
+      for (let i = 0; i < w; i++)
+        rgb.set(
+          i >= x && i < x + a && j >= y && j < y + b
+            ? [235, 185, 145]
+            : [90, 130, 60],
+          3 * (j * w + i),
+        );
+    return rgb;
+  };
+  assert.equal(palePatch(photo(40, 35, 40, 30), leaf, w, h), true);
+  assert.equal(palePatch(photo(40, 35, 12, 12), leaf, w, h), false);
+  assert.equal(palePatch(photo(0, 2, 120, 8), leaf, w, h), false);
 });

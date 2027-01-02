@@ -541,6 +541,7 @@ export function Result({
             </T>
           </View>
         )}
+        {r.notice ? <T size={15}>{r.notice}</T> : null}
         <T color={muted} size={14}>
           {r.leafPixels
             ? r.leafPixels.toLocaleString() +

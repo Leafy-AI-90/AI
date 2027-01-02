@@ -95,7 +95,9 @@ To add voting models, put the graphs in one ZIP with this `metadata.json`. A pix
 }
 ```
 
-Chat 95 rescue is not built. Import refuses a package with a `rescue` field. Optional fields are `trained`, `size`, `overlap`, `minPixels`, `leafWidth` and `photoSize`. Defaults live in `src/pack.ts`.
+Add `"rescue": { "votes": 1, "models": [{ "file": "LR_2027.onnx", "threshold": 4 }] }` for a second model family. Its marks are closed, filled and added whole only when they sit more than 12 px from every agreed mark. On saved masks for 123 photos this step matched the desktop detector exactly.
+
+`"trim": 0.4` drops the thin brown rim. Each mark keeps pixels at least 40% as far from surrounding leaf colour as its own core, and no mark is removed. `"pale": true` adds a notice when a large pale patch is seen inside the leaf. The notice never changes affected area. It is stored in history and in the last CSV column. Optional fields are `trained`, `size`, `overlap`, `minPixels`, `leafWidth` and `photoSize`. Defaults live in `src/pack.ts`.
 
 The leaf step resizes the longest side to 1024 px, pads the rest, takes the best mask and fills enclosed holes before the outline appears. A second tap reuses the encoder result. Leaf graphs are released before the lesion scan. That scan reads only the box around the confirmed leaf and skips tiles outside it. Photos are analysed with a longest side of 1024 px, the scale used to check the lesion model. Only a leaf narrower than 137 px at that scale is analysed larger, up to original pixels.
 

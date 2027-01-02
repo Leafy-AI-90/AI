@@ -2,6 +2,7 @@ export interface Scan {
   outline?: string | null;
   checked?: number | null;
   warning?: string | null;
+  notice?: string | null;
   leafPixels?: number | null;
   leafVersion?: string | null;
   leafTrained?: string | null;
@@ -46,6 +47,7 @@ export function csv(rows: Scan[]) {
     "leaf_threshold",
     "tap_x",
     "tap_y",
+    "notice",
   ];
   return (
     fields.join(",") +
@@ -69,6 +71,7 @@ export function csv(rows: Scan[]) {
           r.leafThreshold ?? null,
           r.tapX ?? null,
           r.tapY ?? null,
+          r.notice ?? null,
         ]
           .map(escape)
           .join(","),
